@@ -88,7 +88,7 @@ def create_salarystructure(payload: SalaryStructureCreateSchema):
 def update_salarystructure(item_id: int, payload: SalaryStructureUpdateSchema):
     """Update existing SalaryStructure record fields."""
     svc = SalaryStructureService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_salarystructure(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SalaryStructure with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_payslip(payload: PaySlipCreateSchema):
 def update_payslip(item_id: int, payload: PaySlipUpdateSchema):
     """Update existing PaySlip record fields."""
     svc = PaySlipService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_payslip(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PaySlip with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_taxdeduction(payload: TaxDeductionCreateSchema):
 def update_taxdeduction(item_id: int, payload: TaxDeductionUpdateSchema):
     """Update existing TaxDeduction record fields."""
     svc = TaxDeductionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_taxdeduction(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TaxDeduction with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_epfrecord(payload: EPFRecordCreateSchema):
 def update_epfrecord(item_id: int, payload: EPFRecordUpdateSchema):
     """Update existing EPFRecord record fields."""
     svc = EPFRecordService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_epfrecord(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"EPFRecord with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_esicrecord(payload: ESICRecordCreateSchema):
 def update_esicrecord(item_id: int, payload: ESICRecordUpdateSchema):
     """Update existing ESICRecord record fields."""
     svc = ESICRecordService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_esicrecord(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ESICRecord with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_gratuitycalculation(payload: GratuityCalculationCreateSchema):
 def update_gratuitycalculation(item_id: int, payload: GratuityCalculationUpdateSchema):
     """Update existing GratuityCalculation record fields."""
     svc = GratuityCalculationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_gratuitycalculation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"GratuityCalculation with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_bonusallocation(payload: BonusAllocationCreateSchema):
 def update_bonusallocation(item_id: int, payload: BonusAllocationUpdateSchema):
     """Update existing BonusAllocation record fields."""
     svc = BonusAllocationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_bonusallocation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BonusAllocation with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_leaveencashment(payload: LeaveEncashmentCreateSchema):
 def update_leaveencashment(item_id: int, payload: LeaveEncashmentUpdateSchema):
     """Update existing LeaveEncashment record fields."""
     svc = LeaveEncashmentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_leaveencashment(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LeaveEncashment with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_expenseclaim(payload: ExpenseClaimCreateSchema):
 def update_expenseclaim(item_id: int, payload: ExpenseClaimUpdateSchema):
     """Update existing ExpenseClaim record fields."""
     svc = ExpenseClaimService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_expenseclaim(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ExpenseClaim with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_loanadvance(payload: LoanAdvanceCreateSchema):
 def update_loanadvance(item_id: int, payload: LoanAdvanceUpdateSchema):
     """Update existing LoanAdvance record fields."""
     svc = LoanAdvanceService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_loanadvance(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LoanAdvance with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_shiftallowance(payload: ShiftAllowanceCreateSchema):
 def update_shiftallowance(item_id: int, payload: ShiftAllowanceUpdateSchema):
     """Update existing ShiftAllowance record fields."""
     svc = ShiftAllowanceService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_shiftallowance(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ShiftAllowance with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_overtimerecord(payload: OvertimeRecordCreateSchema):
 def update_overtimerecord(item_id: int, payload: OvertimeRecordUpdateSchema):
     """Update existing OvertimeRecord record fields."""
     svc = OvertimeRecordService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_overtimerecord(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"OvertimeRecord with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_appraisalreview(payload: AppraisalReviewCreateSchema):
 def update_appraisalreview(item_id: int, payload: AppraisalReviewUpdateSchema):
     """Update existing AppraisalReview record fields."""
     svc = AppraisalReviewService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_appraisalreview(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AppraisalReview with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_skillcompetency(payload: SkillCompetencyCreateSchema):
 def update_skillcompetency(item_id: int, payload: SkillCompetencyUpdateSchema):
     """Update existing SkillCompetency record fields."""
     svc = SkillCompetencyService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_skillcompetency(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SkillCompetency with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_benefitplan(payload: BenefitPlanCreateSchema):
 def update_benefitplan(item_id: int, payload: BenefitPlanUpdateSchema):
     """Update existing BenefitPlan record fields."""
     svc = BenefitPlanService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_benefitplan(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BenefitPlan with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_fullfinalsettlement(payload: FullFinalSettlementCreateSchema):
 def update_fullfinalsettlement(item_id: int, payload: FullFinalSettlementUpdateSchema):
     """Update existing FullFinalSettlement record fields."""
     svc = FullFinalSettlementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_fullfinalsettlement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FullFinalSettlement with ID {item_id} not found")
