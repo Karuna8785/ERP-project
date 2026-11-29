@@ -88,7 +88,7 @@ def create_jobopening(payload: JobOpeningCreateSchema):
 def update_jobopening(item_id: int, payload: JobOpeningUpdateSchema):
     """Update existing JobOpening record fields."""
     svc = JobOpeningService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_jobopening(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"JobOpening with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_candidateprofile(payload: CandidateProfileCreateSchema):
 def update_candidateprofile(item_id: int, payload: CandidateProfileUpdateSchema):
     """Update existing CandidateProfile record fields."""
     svc = CandidateProfileService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_candidateprofile(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CandidateProfile with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_interviewschedule(payload: InterviewScheduleCreateSchema):
 def update_interviewschedule(item_id: int, payload: InterviewScheduleUpdateSchema):
     """Update existing InterviewSchedule record fields."""
     svc = InterviewScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_interviewschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"InterviewSchedule with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_offerletter(payload: OfferLetterCreateSchema):
 def update_offerletter(item_id: int, payload: OfferLetterUpdateSchema):
     """Update existing OfferLetter record fields."""
     svc = OfferLetterService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_offerletter(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"OfferLetter with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_onboardingchecklist(payload: OnboardingChecklistCreateSchema):
 def update_onboardingchecklist(item_id: int, payload: OnboardingChecklistUpdateSchema):
     """Update existing OnboardingChecklist record fields."""
     svc = OnboardingChecklistService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_onboardingchecklist(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"OnboardingChecklist with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_employeetrainingcourse(payload: EmployeeTrainingCourseCreateSchema):
 def update_employeetrainingcourse(item_id: int, payload: EmployeeTrainingCourseUpdateSchema):
     """Update existing EmployeeTrainingCourse record fields."""
     svc = EmployeeTrainingCourseService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_employeetrainingcourse(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"EmployeeTrainingCourse with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_certificationrecord(payload: CertificationRecordCreateSchema):
 def update_certificationrecord(item_id: int, payload: CertificationRecordUpdateSchema):
     """Update existing CertificationRecord record fields."""
     svc = CertificationRecordService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_certificationrecord(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CertificationRecord with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_successionplan(payload: SuccessionPlanCreateSchema):
 def update_successionplan(item_id: int, payload: SuccessionPlanUpdateSchema):
     """Update existing SuccessionPlan record fields."""
     svc = SuccessionPlanService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_successionplan(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SuccessionPlan with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_performanceobjective(payload: PerformanceObjectiveCreateSchema):
 def update_performanceobjective(item_id: int, payload: PerformanceObjectiveUpdateSchema):
     """Update existing PerformanceObjective record fields."""
     svc = PerformanceObjectiveService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_performanceobjective(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PerformanceObjective with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_peerreviewfeedback(payload: PeerReviewFeedbackCreateSchema):
 def update_peerreviewfeedback(item_id: int, payload: PeerReviewFeedbackUpdateSchema):
     """Update existing PeerReviewFeedback record fields."""
     svc = PeerReviewFeedbackService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_peerreviewfeedback(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PeerReviewFeedback with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_disciplinaryaction(payload: DisciplinaryActionCreateSchema):
 def update_disciplinaryaction(item_id: int, payload: DisciplinaryActionUpdateSchema):
     """Update existing DisciplinaryAction record fields."""
     svc = DisciplinaryActionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_disciplinaryaction(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DisciplinaryAction with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_healthsafetyincident(payload: HealthSafetyIncidentCreateSchema):
 def update_healthsafetyincident(item_id: int, payload: HealthSafetyIncidentUpdateSchema):
     """Update existing HealthSafetyIncident record fields."""
     svc = HealthSafetyIncidentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_healthsafetyincident(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"HealthSafetyIncident with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_exitinterview(payload: ExitInterviewCreateSchema):
 def update_exitinterview(item_id: int, payload: ExitInterviewUpdateSchema):
     """Update existing ExitInterview record fields."""
     svc = ExitInterviewService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_exitinterview(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ExitInterview with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_orghierarchynode(payload: OrgHierarchyNodeCreateSchema):
 def update_orghierarchynode(item_id: int, payload: OrgHierarchyNodeUpdateSchema):
     """Update existing OrgHierarchyNode record fields."""
     svc = OrgHierarchyNodeService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_orghierarchynode(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"OrgHierarchyNode with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_compensationband(payload: CompensationBandCreateSchema):
 def update_compensationband(item_id: int, payload: CompensationBandUpdateSchema):
     """Update existing CompensationBand record fields."""
     svc = CompensationBandService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_compensationband(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CompensationBand with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_employeesurvey(payload: EmployeeSurveyCreateSchema):
 def update_employeesurvey(item_id: int, payload: EmployeeSurveyUpdateSchema):
     """Update existing EmployeeSurvey record fields."""
     svc = EmployeeSurveyService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_employeesurvey(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"EmployeeSurvey with ID {item_id} not found")
