@@ -88,7 +88,7 @@ def create_patentapplication(payload: PatentApplicationCreateSchema):
 def update_patentapplication(item_id: int, payload: PatentApplicationUpdateSchema):
     """Update existing PatentApplication record fields."""
     svc = PatentApplicationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_patentapplication(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PatentApplication with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_trademarkregistration(payload: TrademarkRegistrationCreateSchema):
 def update_trademarkregistration(item_id: int, payload: TrademarkRegistrationUpdateSchema):
     """Update existing TrademarkRegistration record fields."""
     svc = TrademarkRegistrationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_trademarkregistration(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TrademarkRegistration with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_copyrightfiling(payload: CopyrightFilingCreateSchema):
 def update_copyrightfiling(item_id: int, payload: CopyrightFilingUpdateSchema):
     """Update existing CopyrightFiling record fields."""
     svc = CopyrightFilingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_copyrightfiling(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CopyrightFiling with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_tradesecretinventory(payload: TradeSecretInventoryCreateSchema):
 def update_tradesecretinventory(item_id: int, payload: TradeSecretInventoryUpdateSchema):
     """Update existing TradeSecretInventory record fields."""
     svc = TradeSecretInventoryService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_tradesecretinventory(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TradeSecretInventory with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_inventiondisclosure(payload: InventionDisclosureCreateSchema):
 def update_inventiondisclosure(item_id: int, payload: InventionDisclosureUpdateSchema):
     """Update existing InventionDisclosure record fields."""
     svc = InventionDisclosureService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_inventiondisclosure(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"InventionDisclosure with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_patentofficeaction(payload: PatentOfficeActionCreateSchema):
 def update_patentofficeaction(item_id: int, payload: PatentOfficeActionUpdateSchema):
     """Update existing PatentOfficeAction record fields."""
     svc = PatentOfficeActionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_patentofficeaction(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PatentOfficeAction with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_iproyaltyagreement(payload: IPRoyaltyAgreementCreateSchema):
 def update_iproyaltyagreement(item_id: int, payload: IPRoyaltyAgreementUpdateSchema):
     """Update existing IPRoyaltyAgreement record fields."""
     svc = IPRoyaltyAgreementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_iproyaltyagreement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"IPRoyaltyAgreement with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_licensegrantright(payload: LicenseGrantRightCreateSchema):
 def update_licensegrantright(item_id: int, payload: LicenseGrantRightUpdateSchema):
     """Update existing LicenseGrantRight record fields."""
     svc = LicenseGrantRightService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_licensegrantright(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LicenseGrantRight with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_priorartsearch(payload: PriorArtSearchCreateSchema):
 def update_priorartsearch(item_id: int, payload: PriorArtSearchUpdateSchema):
     """Update existing PriorArtSearch record fields."""
     svc = PriorArtSearchService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_priorartsearch(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PriorArtSearch with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_infringementmonitoring(payload: InfringementMonitoringCreateSchema):
 def update_infringementmonitoring(item_id: int, payload: InfringementMonitoringUpdateSchema):
     """Update existing InfringementMonitoring record fields."""
     svc = InfringementMonitoringService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_infringementmonitoring(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"InfringementMonitoring with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_externalpatentcounsel(payload: ExternalPatentCounselCreateSchema):
 def update_externalpatentcounsel(item_id: int, payload: ExternalPatentCounselUpdateSchema):
     """Update existing ExternalPatentCounsel record fields."""
     svc = ExternalPatentCounselService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_externalpatentcounsel(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ExternalPatentCounsel with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_annuityfeeschedule(payload: AnnuityFeeScheduleCreateSchema):
 def update_annuityfeeschedule(item_id: int, payload: AnnuityFeeScheduleUpdateSchema):
     """Update existing AnnuityFeeSchedule record fields."""
     svc = AnnuityFeeScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_annuityfeeschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AnnuityFeeSchedule with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_jointdevelopmentpact(payload: JointDevelopmentPactCreateSchema):
 def update_jointdevelopmentpact(item_id: int, payload: JointDevelopmentPactUpdateSchema):
     """Update existing JointDevelopmentPact record fields."""
     svc = JointDevelopmentPactService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_jointdevelopmentpact(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"JointDevelopmentPact with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_patentfamilymapping(payload: PatentFamilyMappingCreateSchema):
 def update_patentfamilymapping(item_id: int, payload: PatentFamilyMappingUpdateSchema):
     """Update existing PatentFamilyMapping record fields."""
     svc = PatentFamilyMappingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_patentfamilymapping(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PatentFamilyMapping with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_commercialvaluation(payload: CommercialValuationCreateSchema):
 def update_commercialvaluation(item_id: int, payload: CommercialValuationUpdateSchema):
     """Update existing CommercialValuation record fields."""
     svc = CommercialValuationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_commercialvaluation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CommercialValuation with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_technologytransfer(payload: TechnologyTransferCreateSchema):
 def update_technologytransfer(item_id: int, payload: TechnologyTransferUpdateSchema):
     """Update existing TechnologyTransfer record fields."""
     svc = TechnologyTransferService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_technologytransfer(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TechnologyTransfer with ID {item_id} not found")
