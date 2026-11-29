@@ -88,7 +88,7 @@ def create_serviceworkorder(payload: ServiceWorkOrderCreateSchema):
 def update_serviceworkorder(item_id: int, payload: ServiceWorkOrderUpdateSchema):
     """Update existing ServiceWorkOrder record fields."""
     svc = ServiceWorkOrderService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_serviceworkorder(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ServiceWorkOrder with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_technicianprofile(payload: TechnicianProfileCreateSchema):
 def update_technicianprofile(item_id: int, payload: TechnicianProfileUpdateSchema):
     """Update existing TechnicianProfile record fields."""
     svc = TechnicianProfileService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_technicianprofile(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TechnicianProfile with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_skillcertification(payload: SkillCertificationCreateSchema):
 def update_skillcertification(item_id: int, payload: SkillCertificationUpdateSchema):
     """Update existing SkillCertification record fields."""
     svc = SkillCertificationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_skillcertification(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SkillCertification with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_dispatchassignment(payload: DispatchAssignmentCreateSchema):
 def update_dispatchassignment(item_id: int, payload: DispatchAssignmentUpdateSchema):
     """Update existing DispatchAssignment record fields."""
     svc = DispatchAssignmentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_dispatchassignment(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DispatchAssignment with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_routewayfinding(payload: RouteWayfindingCreateSchema):
 def update_routewayfinding(item_id: int, payload: RouteWayfindingUpdateSchema):
     """Update existing RouteWayfinding record fields."""
     svc = RouteWayfindingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_routewayfinding(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RouteWayfinding with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_partsrequirement(payload: PartsRequirementCreateSchema):
 def update_partsrequirement(item_id: int, payload: PartsRequirementUpdateSchema):
     """Update existing PartsRequirement record fields."""
     svc = PartsRequirementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_partsrequirement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PartsRequirement with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_vaninventorystock(payload: VanInventoryStockCreateSchema):
 def update_vaninventorystock(item_id: int, payload: VanInventoryStockUpdateSchema):
     """Update existing VanInventoryStock record fields."""
     svc = VanInventoryStockService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_vaninventorystock(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"VanInventoryStock with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_servicereportsignature(payload: ServiceReportSignatureCreateSchema):
 def update_servicereportsignature(item_id: int, payload: ServiceReportSignatureUpdateSchema):
     """Update existing ServiceReportSignature record fields."""
     svc = ServiceReportSignatureService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_servicereportsignature(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ServiceReportSignature with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_customerfeedbackrating(payload: CustomerFeedbackRatingCreateSchema):
 def update_customerfeedbackrating(item_id: int, payload: CustomerFeedbackRatingUpdateSchema):
     """Update existing CustomerFeedbackRating record fields."""
     svc = CustomerFeedbackRatingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customerfeedbackrating(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomerFeedbackRating with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_emergencycallout(payload: EmergencyCalloutCreateSchema):
 def update_emergencycallout(item_id: int, payload: EmergencyCalloutUpdateSchema):
     """Update existing EmergencyCallout record fields."""
     svc = EmergencyCalloutService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_emergencycallout(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"EmergencyCallout with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_maintenancechecklist(payload: MaintenanceChecklistCreateSchema):
 def update_maintenancechecklist(item_id: int, payload: MaintenanceChecklistUpdateSchema):
     """Update existing MaintenanceChecklist record fields."""
     svc = MaintenanceChecklistService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_maintenancechecklist(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MaintenanceChecklist with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_warrantyentitlement(payload: WarrantyEntitlementCreateSchema):
 def update_warrantyentitlement(item_id: int, payload: WarrantyEntitlementUpdateSchema):
     """Update existing WarrantyEntitlement record fields."""
     svc = WarrantyEntitlementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_warrantyentitlement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"WarrantyEntitlement with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_servicelevelbreachalert(payload: ServiceLevelBreachAlertCreateSchema)
 def update_servicelevelbreachalert(item_id: int, payload: ServiceLevelBreachAlertUpdateSchema):
     """Update existing ServiceLevelBreachAlert record fields."""
     svc = ServiceLevelBreachAlertService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_servicelevelbreachalert(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ServiceLevelBreachAlert with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_timeonsitelog(payload: TimeOnSiteLogCreateSchema):
 def update_timeonsitelog(item_id: int, payload: TimeOnSiteLogUpdateSchema):
     """Update existing TimeOnSiteLog record fields."""
     svc = TimeOnSiteLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_timeonsitelog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TimeOnSiteLog with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_equipmentassethistory(payload: EquipmentAssetHistoryCreateSchema):
 def update_equipmentassethistory(item_id: int, payload: EquipmentAssetHistoryUpdateSchema):
     """Update existing EquipmentAssetHistory record fields."""
     svc = EquipmentAssetHistoryService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_equipmentassethistory(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"EquipmentAssetHistory with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_fieldexpenseclaim(payload: FieldExpenseClaimCreateSchema):
 def update_fieldexpenseclaim(item_id: int, payload: FieldExpenseClaimUpdateSchema):
     """Update existing FieldExpenseClaim record fields."""
     svc = FieldExpenseClaimService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_fieldexpenseclaim(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FieldExpenseClaim with ID {item_id} not found")
