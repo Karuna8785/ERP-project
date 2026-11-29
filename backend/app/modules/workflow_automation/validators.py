@@ -2,7 +2,7 @@
 BPMN Business Process Automation - Enterprise Business Rule Validators
 """
 import re
-from typing import Optional, List, Dict, Any
+from typing import Optional, List, Dict, Any, Tuple
 
 class WorkflowAutomationValidator:
     """Validation engine ensuring compliance with business integrity constraints."""
