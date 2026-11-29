@@ -88,7 +88,7 @@ def create_pricelistmaster(payload: PriceListMasterCreateSchema):
 def update_pricelistmaster(item_id: int, payload: PriceListMasterUpdateSchema):
     """Update existing PriceListMaster record fields."""
     svc = PriceListMasterService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_pricelistmaster(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PriceListMaster with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_tieredvolumediscount(payload: TieredVolumeDiscountCreateSchema):
 def update_tieredvolumediscount(item_id: int, payload: TieredVolumeDiscountUpdateSchema):
     """Update existing TieredVolumeDiscount record fields."""
     svc = TieredVolumeDiscountService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_tieredvolumediscount(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TieredVolumeDiscount with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_promotionalcampaign(payload: PromotionalCampaignCreateSchema):
 def update_promotionalcampaign(item_id: int, payload: PromotionalCampaignUpdateSchema):
     """Update existing PromotionalCampaign record fields."""
     svc = PromotionalCampaignService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_promotionalcampaign(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PromotionalCampaign with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_customerrebateagreement(payload: CustomerRebateAgreementCreateSchema)
 def update_customerrebateagreement(item_id: int, payload: CustomerRebateAgreementUpdateSchema):
     """Update existing CustomerRebateAgreement record fields."""
     svc = CustomerRebateAgreementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customerrebateagreement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomerRebateAgreement with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_couponcoderegistry(payload: CouponCodeRegistryCreateSchema):
 def update_couponcoderegistry(item_id: int, payload: CouponCodeRegistryUpdateSchema):
     """Update existing CouponCodeRegistry record fields."""
     svc = CouponCodeRegistryService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_couponcoderegistry(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CouponCodeRegistry with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_competitorpricemonitor(payload: CompetitorPriceMonitorCreateSchema):
 def update_competitorpricemonitor(item_id: int, payload: CompetitorPriceMonitorUpdateSchema):
     """Update existing CompetitorPriceMonitor record fields."""
     svc = CompetitorPriceMonitorService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_competitorpricemonitor(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CompetitorPriceMonitor with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_marginfloorthreshold(payload: MarginFloorThresholdCreateSchema):
 def update_marginfloorthreshold(item_id: int, payload: MarginFloorThresholdUpdateSchema):
     """Update existing MarginFloorThreshold record fields."""
     svc = MarginFloorThresholdService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_marginfloorthreshold(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MarginFloorThreshold with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_currencyexchangeraterule(payload: CurrencyExchangeRateRuleCreateSchem
 def update_currencyexchangeraterule(item_id: int, payload: CurrencyExchangeRateRuleUpdateSchema):
     """Update existing CurrencyExchangeRateRule record fields."""
     svc = CurrencyExchangeRateRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_currencyexchangeraterule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CurrencyExchangeRateRule with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_dynamicsurgemultiplier(payload: DynamicSurgeMultiplierCreateSchema):
 def update_dynamicsurgemultiplier(item_id: int, payload: DynamicSurgeMultiplierUpdateSchema):
     """Update existing DynamicSurgeMultiplier record fields."""
     svc = DynamicSurgeMultiplierService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_dynamicsurgemultiplier(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DynamicSurgeMultiplier with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_bundlepackagerule(payload: BundlePackageRuleCreateSchema):
 def update_bundlepackagerule(item_id: int, payload: BundlePackageRuleUpdateSchema):
     """Update existing BundlePackageRule record fields."""
     svc = BundlePackageRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_bundlepackagerule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BundlePackageRule with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_channelpriceoverride(payload: ChannelPriceOverrideCreateSchema):
 def update_channelpriceoverride(item_id: int, payload: ChannelPriceOverrideUpdateSchema):
     """Update existing ChannelPriceOverride record fields."""
     svc = ChannelPriceOverrideService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_channelpriceoverride(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ChannelPriceOverride with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_pricechangeapproval(payload: PriceChangeApprovalCreateSchema):
 def update_pricechangeapproval(item_id: int, payload: PriceChangeApprovalUpdateSchema):
     """Update existing PriceChangeApproval record fields."""
     svc = PriceChangeApprovalService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_pricechangeapproval(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PriceChangeApproval with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_promotionalperformance(payload: PromotionalPerformanceCreateSchema):
 def update_promotionalperformance(item_id: int, payload: PromotionalPerformanceUpdateSchema):
     """Update existing PromotionalPerformance record fields."""
     svc = PromotionalPerformanceService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_promotionalperformance(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PromotionalPerformance with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_markdownschedule(payload: MarkdownScheduleCreateSchema):
 def update_markdownschedule(item_id: int, payload: MarkdownScheduleUpdateSchema):
     """Update existing MarkdownSchedule record fields."""
     svc = MarkdownScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_markdownschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MarkdownSchedule with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_loyaltypointsrule(payload: LoyaltyPointsRuleCreateSchema):
 def update_loyaltypointsrule(item_id: int, payload: LoyaltyPointsRuleUpdateSchema):
     """Update existing LoyaltyPointsRule record fields."""
     svc = LoyaltyPointsRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_loyaltypointsrule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LoyaltyPointsRule with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_priceexceptionaudit(payload: PriceExceptionAuditCreateSchema):
 def update_priceexceptionaudit(item_id: int, payload: PriceExceptionAuditUpdateSchema):
     """Update existing PriceExceptionAudit record fields."""
     svc = PriceExceptionAuditService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_priceexceptionaudit(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PriceExceptionAudit with ID {item_id} not found")
