@@ -88,7 +88,7 @@ def create_customsdeclarationform(payload: CustomsDeclarationFormCreateSchema):
 def update_customsdeclarationform(item_id: int, payload: CustomsDeclarationFormUpdateSchema):
     """Update existing CustomsDeclarationForm record fields."""
     svc = CustomsDeclarationFormService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customsdeclarationform(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomsDeclarationForm with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_harmonizedtariffschedule(payload: HarmonizedTariffScheduleCreateSchem
 def update_harmonizedtariffschedule(item_id: int, payload: HarmonizedTariffScheduleUpdateSchema):
     """Update existing HarmonizedTariffSchedule record fields."""
     svc = HarmonizedTariffScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_harmonizedtariffschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"HarmonizedTariffSchedule with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_countryoforigincert(payload: CountryOfOriginCertCreateSchema):
 def update_countryoforigincert(item_id: int, payload: CountryOfOriginCertUpdateSchema):
     """Update existing CountryOfOriginCert record fields."""
     svc = CountryOfOriginCertService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_countryoforigincert(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CountryOfOriginCert with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_exportcontrolclassification(payload: ExportControlClassificationCreat
 def update_exportcontrolclassification(item_id: int, payload: ExportControlClassificationUpdateSchema):
     """Update existing ExportControlClassification record fields."""
     svc = ExportControlClassificationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_exportcontrolclassification(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ExportControlClassification with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_sanctionpartyscreening(payload: SanctionPartyScreeningCreateSchema):
 def update_sanctionpartyscreening(item_id: int, payload: SanctionPartyScreeningUpdateSchema):
     """Update existing SanctionPartyScreening record fields."""
     svc = SanctionPartyScreeningService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_sanctionpartyscreening(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SanctionPartyScreening with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_importdutyassessment(payload: ImportDutyAssessmentCreateSchema):
 def update_importdutyassessment(item_id: int, payload: ImportDutyAssessmentUpdateSchema):
     """Update existing ImportDutyAssessment record fields."""
     svc = ImportDutyAssessmentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_importdutyassessment(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ImportDutyAssessment with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_freetradeagreementclaim(payload: FreeTradeAgreementClaimCreateSchema)
 def update_freetradeagreementclaim(item_id: int, payload: FreeTradeAgreementClaimUpdateSchema):
     """Update existing FreeTradeAgreementClaim record fields."""
     svc = FreeTradeAgreementClaimService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_freetradeagreementclaim(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FreeTradeAgreementClaim with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_bondedwarehouselog(payload: BondedWarehouseLogCreateSchema):
 def update_bondedwarehouselog(item_id: int, payload: BondedWarehouseLogUpdateSchema):
     """Update existing BondedWarehouseLog record fields."""
     svc = BondedWarehouseLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_bondedwarehouselog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BondedWarehouseLog with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_antidumpingmeasure(payload: AntiDumpingMeasureCreateSchema):
 def update_antidumpingmeasure(item_id: int, payload: AntiDumpingMeasureUpdateSchema):
     """Update existing AntiDumpingMeasure record fields."""
     svc = AntiDumpingMeasureService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_antidumpingmeasure(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AntiDumpingMeasure with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_carnetguarantee(payload: CarnetGuaranteeCreateSchema):
 def update_carnetguarantee(item_id: int, payload: CarnetGuaranteeUpdateSchema):
     """Update existing CarnetGuarantee record fields."""
     svc = CarnetGuaranteeService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_carnetguarantee(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CarnetGuarantee with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_customsbrokerengagement(payload: CustomsBrokerEngagementCreateSchema)
 def update_customsbrokerengagement(item_id: int, payload: CustomsBrokerEngagementUpdateSchema):
     """Update existing CustomsBrokerEngagement record fields."""
     svc = CustomsBrokerEngagementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customsbrokerengagement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomsBrokerEngagement with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_letterofcreditcustoms(payload: LetterOfCreditCustomsCreateSchema):
 def update_letterofcreditcustoms(item_id: int, payload: LetterOfCreditCustomsUpdateSchema):
     """Update existing LetterOfCreditCustoms record fields."""
     svc = LetterOfCreditCustomsService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_letterofcreditcustoms(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LetterOfCreditCustoms with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_tariffpreferencerule(payload: TariffPreferenceRuleCreateSchema):
 def update_tariffpreferencerule(item_id: int, payload: TariffPreferenceRuleUpdateSchema):
     """Update existing TariffPreferenceRule record fields."""
     svc = TariffPreferenceRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_tariffpreferencerule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TariffPreferenceRule with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_tradedisputefiling(payload: TradeDisputeFilingCreateSchema):
 def update_tradedisputefiling(item_id: int, payload: TradeDisputeFilingUpdateSchema):
     """Update existing TradeDisputeFiling record fields."""
     svc = TradeDisputeFilingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_tradedisputefiling(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TradeDisputeFiling with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_inspectionreleaseorder(payload: InspectionReleaseOrderCreateSchema):
 def update_inspectionreleaseorder(item_id: int, payload: InspectionReleaseOrderUpdateSchema):
     """Update existing InspectionReleaseOrder record fields."""
     svc = InspectionReleaseOrderService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_inspectionreleaseorder(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"InspectionReleaseOrder with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_dutydrawbackclaim(payload: DutyDrawbackClaimCreateSchema):
 def update_dutydrawbackclaim(item_id: int, payload: DutyDrawbackClaimUpdateSchema):
     """Update existing DutyDrawbackClaim record fields."""
     svc = DutyDrawbackClaimService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_dutydrawbackclaim(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DutyDrawbackClaim with ID {item_id} not found")
