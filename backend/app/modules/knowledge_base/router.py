@@ -88,7 +88,7 @@ def create_knowledgebasearticle(payload: KnowledgeBaseArticleCreateSchema):
 def update_knowledgebasearticle(item_id: int, payload: KnowledgeBaseArticleUpdateSchema):
     """Update existing KnowledgeBaseArticle record fields."""
     svc = KnowledgeBaseArticleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_knowledgebasearticle(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"KnowledgeBaseArticle with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_standardoperatingprocedure(payload: StandardOperatingProcedureCreateS
 def update_standardoperatingprocedure(item_id: int, payload: StandardOperatingProcedureUpdateSchema):
     """Update existing StandardOperatingProcedure record fields."""
     svc = StandardOperatingProcedureService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_standardoperatingprocedure(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"StandardOperatingProcedure with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_knowledgecategorytopic(payload: KnowledgeCategoryTopicCreateSchema):
 def update_knowledgecategorytopic(item_id: int, payload: KnowledgeCategoryTopicUpdateSchema):
     """Update existing KnowledgeCategoryTopic record fields."""
     svc = KnowledgeCategoryTopicService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_knowledgecategorytopic(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"KnowledgeCategoryTopic with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_contentreviewworkflow(payload: ContentReviewWorkflowCreateSchema):
 def update_contentreviewworkflow(item_id: int, payload: ContentReviewWorkflowUpdateSchema):
     """Update existing ContentReviewWorkflow record fields."""
     svc = ContentReviewWorkflowService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_contentreviewworkflow(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ContentReviewWorkflow with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_articlefeedbackvote(payload: ArticleFeedbackVoteCreateSchema):
 def update_articlefeedbackvote(item_id: int, payload: ArticleFeedbackVoteUpdateSchema):
     """Update existing ArticleFeedbackVote record fields."""
     svc = ArticleFeedbackVoteService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_articlefeedbackvote(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ArticleFeedbackVote with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_searchqueryanalytics(payload: SearchQueryAnalyticsCreateSchema):
 def update_searchqueryanalytics(item_id: int, payload: SearchQueryAnalyticsUpdateSchema):
     """Update existing SearchQueryAnalytics record fields."""
     svc = SearchQueryAnalyticsService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_searchqueryanalytics(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SearchQueryAnalytics with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_technicalfaqitem(payload: TechnicalFaqItemCreateSchema):
 def update_technicalfaqitem(item_id: int, payload: TechnicalFaqItemUpdateSchema):
     """Update existing TechnicalFaqItem record fields."""
     svc = TechnicalFaqItemService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_technicalfaqitem(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TechnicalFaqItem with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_troubleshootingguide(payload: TroubleshootingGuideCreateSchema):
 def update_troubleshootingguide(item_id: int, payload: TroubleshootingGuideUpdateSchema):
     """Update existing TroubleshootingGuide record fields."""
     svc = TroubleshootingGuideService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_troubleshootingguide(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TroubleshootingGuide with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_translationlocalization(payload: TranslationLocalizationCreateSchema)
 def update_translationlocalization(item_id: int, payload: TranslationLocalizationUpdateSchema):
     """Update existing TranslationLocalization record fields."""
     svc = TranslationLocalizationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_translationlocalization(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TranslationLocalization with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_articleattachmentfile(payload: ArticleAttachmentFileCreateSchema):
 def update_articleattachmentfile(item_id: int, payload: ArticleAttachmentFileUpdateSchema):
     """Update existing ArticleAttachmentFile record fields."""
     svc = ArticleAttachmentFileService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_articleattachmentfile(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ArticleAttachmentFile with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_internalwikipage(payload: InternalWikiPageCreateSchema):
 def update_internalwikipage(item_id: int, payload: InternalWikiPageUpdateSchema):
     """Update existing InternalWikiPage record fields."""
     svc = InternalWikiPageService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_internalwikipage(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"InternalWikiPage with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_knowledgegraphnode(payload: KnowledgeGraphNodeCreateSchema):
 def update_knowledgegraphnode(item_id: int, payload: KnowledgeGraphNodeUpdateSchema):
     """Update existing KnowledgeGraphNode record fields."""
     svc = KnowledgeGraphNodeService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_knowledgegraphnode(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"KnowledgeGraphNode with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_revisionhistorylog(payload: RevisionHistoryLogCreateSchema):
 def update_revisionhistorylog(item_id: int, payload: RevisionHistoryLogUpdateSchema):
     """Update existing RevisionHistoryLog record fields."""
     svc = RevisionHistoryLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_revisionhistorylog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RevisionHistoryLog with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_expertauthordirectory(payload: ExpertAuthorDirectoryCreateSchema):
 def update_expertauthordirectory(item_id: int, payload: ExpertAuthorDirectoryUpdateSchema):
     """Update existing ExpertAuthorDirectory record fields."""
     svc = ExpertAuthorDirectoryService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_expertauthordirectory(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ExpertAuthorDirectory with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_deprecatednotice(payload: DeprecatedNoticeCreateSchema):
 def update_deprecatednotice(item_id: int, payload: DeprecatedNoticeUpdateSchema):
     """Update existing DeprecatedNotice record fields."""
     svc = DeprecatedNoticeService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_deprecatednotice(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DeprecatedNotice with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_accessvisibilitytier(payload: AccessVisibilityTierCreateSchema):
 def update_accessvisibilitytier(item_id: int, payload: AccessVisibilityTierUpdateSchema):
     """Update existing AccessVisibilityTier record fields."""
     svc = AccessVisibilityTierService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_accessvisibilitytier(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AccessVisibilityTier with ID {item_id} not found")
