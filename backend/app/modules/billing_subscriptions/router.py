@@ -88,7 +88,7 @@ def create_subscriptionplan(payload: SubscriptionPlanCreateSchema):
 def update_subscriptionplan(item_id: int, payload: SubscriptionPlanUpdateSchema):
     """Update existing SubscriptionPlan record fields."""
     svc = SubscriptionPlanService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_subscriptionplan(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SubscriptionPlan with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_customersubscription(payload: CustomerSubscriptionCreateSchema):
 def update_customersubscription(item_id: int, payload: CustomerSubscriptionUpdateSchema):
     """Update existing CustomerSubscription record fields."""
     svc = CustomerSubscriptionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customersubscription(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomerSubscription with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_billingintervalschedule(payload: BillingIntervalScheduleCreateSchema)
 def update_billingintervalschedule(item_id: int, payload: BillingIntervalScheduleUpdateSchema):
     """Update existing BillingIntervalSchedule record fields."""
     svc = BillingIntervalScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_billingintervalschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BillingIntervalSchedule with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_meteredusageevent(payload: MeteredUsageEventCreateSchema):
 def update_meteredusageevent(item_id: int, payload: MeteredUsageEventUpdateSchema):
     """Update existing MeteredUsageEvent record fields."""
     svc = MeteredUsageEventService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_meteredusageevent(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MeteredUsageEvent with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_invoicechargeitem(payload: InvoiceChargeItemCreateSchema):
 def update_invoicechargeitem(item_id: int, payload: InvoiceChargeItemUpdateSchema):
     """Update existing InvoiceChargeItem record fields."""
     svc = InvoiceChargeItemService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_invoicechargeitem(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"InvoiceChargeItem with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_discountcoupon(payload: DiscountCouponCreateSchema):
 def update_discountcoupon(item_id: int, payload: DiscountCouponUpdateSchema):
     """Update existing DiscountCoupon record fields."""
     svc = DiscountCouponService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_discountcoupon(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DiscountCoupon with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_paymentmethodprofile(payload: PaymentMethodProfileCreateSchema):
 def update_paymentmethodprofile(item_id: int, payload: PaymentMethodProfileUpdateSchema):
     """Update existing PaymentMethodProfile record fields."""
     svc = PaymentMethodProfileService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_paymentmethodprofile(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PaymentMethodProfile with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_dunningsequence(payload: DunningSequenceCreateSchema):
 def update_dunningsequence(item_id: int, payload: DunningSequenceUpdateSchema):
     """Update existing DunningSequence record fields."""
     svc = DunningSequenceService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_dunningsequence(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DunningSequence with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_revenuecontractasc606(payload: RevenueContractASC606CreateSchema):
 def update_revenuecontractasc606(item_id: int, payload: RevenueContractASC606UpdateSchema):
     """Update existing RevenueContractASC606 record fields."""
     svc = RevenueContractASC606Service()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_revenuecontractasc606(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RevenueContractASC606 with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_performanceobligation(payload: PerformanceObligationCreateSchema):
 def update_performanceobligation(item_id: int, payload: PerformanceObligationUpdateSchema):
     """Update existing PerformanceObligation record fields."""
     svc = PerformanceObligationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_performanceobligation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PerformanceObligation with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_deferredrevenueamortization(payload: DeferredRevenueAmortizationCreat
 def update_deferredrevenueamortization(item_id: int, payload: DeferredRevenueAmortizationUpdateSchema):
     """Update existing DeferredRevenueAmortization record fields."""
     svc = DeferredRevenueAmortizationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_deferredrevenueamortization(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DeferredRevenueAmortization with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_creditbalanceadjustment(payload: CreditBalanceAdjustmentCreateSchema)
 def update_creditbalanceadjustment(item_id: int, payload: CreditBalanceAdjustmentUpdateSchema):
     """Update existing CreditBalanceAdjustment record fields."""
     svc = CreditBalanceAdjustmentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_creditbalanceadjustment(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CreditBalanceAdjustment with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_churnnotice(payload: ChurnNoticeCreateSchema):
 def update_churnnotice(item_id: int, payload: ChurnNoticeUpdateSchema):
     """Update existing ChurnNotice record fields."""
     svc = ChurnNoticeService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_churnnotice(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ChurnNotice with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_usagetiertiering(payload: UsageTierTieringCreateSchema):
 def update_usagetiertiering(item_id: int, payload: UsageTierTieringUpdateSchema):
     """Update existing UsageTierTiering record fields."""
     svc = UsageTierTieringService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_usagetiertiering(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"UsageTierTiering with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_taxjurisdictionrule(payload: TaxJurisdictionRuleCreateSchema):
 def update_taxjurisdictionrule(item_id: int, payload: TaxJurisdictionRuleUpdateSchema):
     """Update existing TaxJurisdictionRule record fields."""
     svc = TaxJurisdictionRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_taxjurisdictionrule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TaxJurisdictionRule with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_billingreconciliation(payload: BillingReconciliationCreateSchema):
 def update_billingreconciliation(item_id: int, payload: BillingReconciliationUpdateSchema):
     """Update existing BillingReconciliation record fields."""
     svc = BillingReconciliationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_billingreconciliation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BillingReconciliation with ID {item_id} not found")
