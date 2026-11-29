@@ -88,7 +88,7 @@ def create_projectcharter(payload: ProjectCharterCreateSchema):
 def update_projectcharter(item_id: int, payload: ProjectCharterUpdateSchema):
     """Update existing ProjectCharter record fields."""
     svc = ProjectCharterService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_projectcharter(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ProjectCharter with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_wbsphase(payload: WBSPhaseCreateSchema):
 def update_wbsphase(item_id: int, payload: WBSPhaseUpdateSchema):
     """Update existing WBSPhase record fields."""
     svc = WBSPhaseService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_wbsphase(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"WBSPhase with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_milestonedeliverable(payload: MilestoneDeliverableCreateSchema):
 def update_milestonedeliverable(item_id: int, payload: MilestoneDeliverableUpdateSchema):
     """Update existing MilestoneDeliverable record fields."""
     svc = MilestoneDeliverableService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_milestonedeliverable(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MilestoneDeliverable with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_projecttask(payload: ProjectTaskCreateSchema):
 def update_projecttask(item_id: int, payload: ProjectTaskUpdateSchema):
     """Update existing ProjectTask record fields."""
     svc = ProjectTaskService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_projecttask(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ProjectTask with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_resourceallocation(payload: ResourceAllocationCreateSchema):
 def update_resourceallocation(item_id: int, payload: ResourceAllocationUpdateSchema):
     """Update existing ResourceAllocation record fields."""
     svc = ResourceAllocationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_resourceallocation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ResourceAllocation with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_timesheetlog(payload: TimesheetLogCreateSchema):
 def update_timesheetlog(item_id: int, payload: TimesheetLogUpdateSchema):
     """Update existing TimesheetLog record fields."""
     svc = TimesheetLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_timesheetlog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TimesheetLog with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_expensereimbursement(payload: ExpenseReimbursementCreateSchema):
 def update_expensereimbursement(item_id: int, payload: ExpenseReimbursementUpdateSchema):
     """Update existing ExpenseReimbursement record fields."""
     svc = ExpenseReimbursementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_expensereimbursement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ExpenseReimbursement with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_projectbudget(payload: ProjectBudgetCreateSchema):
 def update_projectbudget(item_id: int, payload: ProjectBudgetUpdateSchema):
     """Update existing ProjectBudget record fields."""
     svc = ProjectBudgetService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_projectbudget(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ProjectBudget with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_earnedvaluesnapshot(payload: EarnedValueSnapshotCreateSchema):
 def update_earnedvaluesnapshot(item_id: int, payload: EarnedValueSnapshotUpdateSchema):
     """Update existing EarnedValueSnapshot record fields."""
     svc = EarnedValueSnapshotService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_earnedvaluesnapshot(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"EarnedValueSnapshot with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_changeorderrequest(payload: ChangeOrderRequestCreateSchema):
 def update_changeorderrequest(item_id: int, payload: ChangeOrderRequestUpdateSchema):
     """Update existing ChangeOrderRequest record fields."""
     svc = ChangeOrderRequestService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_changeorderrequest(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ChangeOrderRequest with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_projectrisklog(payload: ProjectRiskLogCreateSchema):
 def update_projectrisklog(item_id: int, payload: ProjectRiskLogUpdateSchema):
     """Update existing ProjectRiskLog record fields."""
     svc = ProjectRiskLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_projectrisklog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ProjectRiskLog with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_stakeholderregister(payload: StakeholderRegisterCreateSchema):
 def update_stakeholderregister(item_id: int, payload: StakeholderRegisterUpdateSchema):
     """Update existing StakeholderRegister record fields."""
     svc = StakeholderRegisterService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_stakeholderregister(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"StakeholderRegister with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_milestonebillinginvoice(payload: MilestoneBillingInvoiceCreateSchema)
 def update_milestonebillinginvoice(item_id: int, payload: MilestoneBillingInvoiceUpdateSchema):
     """Update existing MilestoneBillingInvoice record fields."""
     svc = MilestoneBillingInvoiceService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_milestonebillinginvoice(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MilestoneBillingInvoice with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_vendorsubcontract(payload: VendorSubcontractCreateSchema):
 def update_vendorsubcontract(item_id: int, payload: VendorSubcontractUpdateSchema):
     """Update existing VendorSubcontract record fields."""
     svc = VendorSubcontractService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_vendorsubcontract(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"VendorSubcontract with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_statusreport(payload: StatusReportCreateSchema):
 def update_statusreport(item_id: int, payload: StatusReportUpdateSchema):
     """Update existing StatusReport record fields."""
     svc = StatusReportService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_statusreport(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"StatusReport with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_projectclosurereview(payload: ProjectClosureReviewCreateSchema):
 def update_projectclosurereview(item_id: int, payload: ProjectClosureReviewUpdateSchema):
     """Update existing ProjectClosureReview record fields."""
     svc = ProjectClosureReviewService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_projectclosurereview(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ProjectClosureReview with ID {item_id} not found")
