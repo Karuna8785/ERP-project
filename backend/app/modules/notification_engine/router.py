@@ -88,7 +88,7 @@ def create_notificationtemplate(payload: NotificationTemplateCreateSchema):
 def update_notificationtemplate(item_id: int, payload: NotificationTemplateUpdateSchema):
     """Update existing NotificationTemplate record fields."""
     svc = NotificationTemplateService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_notificationtemplate(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"NotificationTemplate with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_dispatchmessagequeue(payload: DispatchMessageQueueCreateSchema):
 def update_dispatchmessagequeue(item_id: int, payload: DispatchMessageQueueUpdateSchema):
     """Update existing DispatchMessageQueue record fields."""
     svc = DispatchMessageQueueService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_dispatchmessagequeue(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DispatchMessageQueue with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_deliveryattemptlog(payload: DeliveryAttemptLogCreateSchema):
 def update_deliveryattemptlog(item_id: int, payload: DeliveryAttemptLogUpdateSchema):
     """Update existing DeliveryAttemptLog record fields."""
     svc = DeliveryAttemptLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_deliveryattemptlog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DeliveryAttemptLog with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_userchannelpreference(payload: UserChannelPreferenceCreateSchema):
 def update_userchannelpreference(item_id: int, payload: UserChannelPreferenceUpdateSchema):
     """Update existing UserChannelPreference record fields."""
     svc = UserChannelPreferenceService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_userchannelpreference(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"UserChannelPreference with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_emailtransportconfig(payload: EmailTransportConfigCreateSchema):
 def update_emailtransportconfig(item_id: int, payload: EmailTransportConfigUpdateSchema):
     """Update existing EmailTransportConfig record fields."""
     svc = EmailTransportConfigService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_emailtransportconfig(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"EmailTransportConfig with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_smsgatewayprovider(payload: SMSGatewayProviderCreateSchema):
 def update_smsgatewayprovider(item_id: int, payload: SMSGatewayProviderUpdateSchema):
     """Update existing SMSGatewayProvider record fields."""
     svc = SMSGatewayProviderService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_smsgatewayprovider(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SMSGatewayProvider with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_pushnotificationtoken(payload: PushNotificationTokenCreateSchema):
 def update_pushnotificationtoken(item_id: int, payload: PushNotificationTokenUpdateSchema):
     """Update existing PushNotificationToken record fields."""
     svc = PushNotificationTokenService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_pushnotificationtoken(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PushNotificationToken with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_inappnotificationfeed(payload: InAppNotificationFeedCreateSchema):
 def update_inappnotificationfeed(item_id: int, payload: InAppNotificationFeedUpdateSchema):
     """Update existing InAppNotificationFeed record fields."""
     svc = InAppNotificationFeedService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_inappnotificationfeed(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"InAppNotificationFeed with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_webhookdispatchtarget(payload: WebhookDispatchTargetCreateSchema):
 def update_webhookdispatchtarget(item_id: int, payload: WebhookDispatchTargetUpdateSchema):
     """Update existing WebhookDispatchTarget record fields."""
     svc = WebhookDispatchTargetService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_webhookdispatchtarget(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"WebhookDispatchTarget with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_notificationcategorygroup(payload: NotificationCategoryGroupCreateSch
 def update_notificationcategorygroup(item_id: int, payload: NotificationCategoryGroupUpdateSchema):
     """Update existing NotificationCategoryGroup record fields."""
     svc = NotificationCategoryGroupService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_notificationcategorygroup(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"NotificationCategoryGroup with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_ratelimitthrottlerule(payload: RateLimitThrottleRuleCreateSchema):
 def update_ratelimitthrottlerule(item_id: int, payload: RateLimitThrottleRuleUpdateSchema):
     """Update existing RateLimitThrottleRule record fields."""
     svc = RateLimitThrottleRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_ratelimitthrottlerule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RateLimitThrottleRule with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_optoutsubscriptionlist(payload: OptOutSubscriptionListCreateSchema):
 def update_optoutsubscriptionlist(item_id: int, payload: OptOutSubscriptionListUpdateSchema):
     """Update existing OptOutSubscriptionList record fields."""
     svc = OptOutSubscriptionListService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_optoutsubscriptionlist(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"OptOutSubscriptionList with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_templatelocalizationitem(payload: TemplateLocalizationItemCreateSchem
 def update_templatelocalizationitem(item_id: int, payload: TemplateLocalizationItemUpdateSchema):
     """Update existing TemplateLocalizationItem record fields."""
     svc = TemplateLocalizationItemService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_templatelocalizationitem(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TemplateLocalizationItem with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_digestaggregationschedule(payload: DigestAggregationScheduleCreateSch
 def update_digestaggregationschedule(item_id: int, payload: DigestAggregationScheduleUpdateSchema):
     """Update existing DigestAggregationSchedule record fields."""
     svc = DigestAggregationScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_digestaggregationschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DigestAggregationSchedule with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_bouncefailurereport(payload: BounceFailureReportCreateSchema):
 def update_bouncefailurereport(item_id: int, payload: BounceFailureReportUpdateSchema):
     """Update existing BounceFailureReport record fields."""
     svc = BounceFailureReportService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_bouncefailurereport(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BounceFailureReport with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_engagementclicktracker(payload: EngagementClickTrackerCreateSchema):
 def update_engagementclicktracker(item_id: int, payload: EngagementClickTrackerUpdateSchema):
     """Update existing EngagementClickTracker record fields."""
     svc = EngagementClickTrackerService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_engagementclicktracker(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"EngagementClickTracker with ID {item_id} not found")
