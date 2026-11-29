@@ -88,7 +88,7 @@ def create_shipment(payload: ShipmentCreateSchema):
 def update_shipment(item_id: int, payload: ShipmentUpdateSchema):
     """Update existing Shipment record fields."""
     svc = ShipmentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_shipment(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"Shipment with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_carrier(payload: CarrierCreateSchema):
 def update_carrier(item_id: int, payload: CarrierUpdateSchema):
     """Update existing Carrier record fields."""
     svc = CarrierService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_carrier(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"Carrier with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_route(payload: RouteCreateSchema):
 def update_route(item_id: int, payload: RouteUpdateSchema):
     """Update existing Route record fields."""
     svc = RouteService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_route(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"Route with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_vehicle(payload: VehicleCreateSchema):
 def update_vehicle(item_id: int, payload: VehicleUpdateSchema):
     """Update existing Vehicle record fields."""
     svc = VehicleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_vehicle(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"Vehicle with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_driver(payload: DriverCreateSchema):
 def update_driver(item_id: int, payload: DriverUpdateSchema):
     """Update existing Driver record fields."""
     svc = DriverService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_driver(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"Driver with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_deliverystop(payload: DeliveryStopCreateSchema):
 def update_deliverystop(item_id: int, payload: DeliveryStopUpdateSchema):
     """Update existing DeliveryStop record fields."""
     svc = DeliveryStopService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_deliverystop(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DeliveryStop with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_freightbill(payload: FreightBillCreateSchema):
 def update_freightbill(item_id: int, payload: FreightBillUpdateSchema):
     """Update existing FreightBill record fields."""
     svc = FreightBillService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_freightbill(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FreightBill with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_waybill(payload: WaybillCreateSchema):
 def update_waybill(item_id: int, payload: WaybillUpdateSchema):
     """Update existing Waybill record fields."""
     svc = WaybillService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_waybill(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"Waybill with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_container(payload: ContainerCreateSchema):
 def update_container(item_id: int, payload: ContainerUpdateSchema):
     """Update existing Container record fields."""
     svc = ContainerService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_container(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"Container with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_dispatchorder(payload: DispatchOrderCreateSchema):
 def update_dispatchorder(item_id: int, payload: DispatchOrderUpdateSchema):
     """Update existing DispatchOrder record fields."""
     svc = DispatchOrderService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_dispatchorder(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DispatchOrder with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_fuellog(payload: FuelLogCreateSchema):
 def update_fuellog(item_id: int, payload: FuelLogUpdateSchema):
     """Update existing FuelLog record fields."""
     svc = FuelLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_fuellog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FuelLog with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_tollreceipt(payload: TollReceiptCreateSchema):
 def update_tollreceipt(item_id: int, payload: TollReceiptUpdateSchema):
     """Update existing TollReceipt record fields."""
     svc = TollReceiptService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_tollreceipt(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TollReceipt with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_maintenancelog(payload: MaintenanceLogCreateSchema):
 def update_maintenancelog(item_id: int, payload: MaintenanceLogUpdateSchema):
     """Update existing MaintenanceLog record fields."""
     svc = MaintenanceLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_maintenancelog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MaintenanceLog with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_gpsping(payload: GPSPingCreateSchema):
 def update_gpsping(item_id: int, payload: GPSPingUpdateSchema):
     """Update existing GPSPing record fields."""
     svc = GPSPingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_gpsping(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"GPSPing with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_dockschedule(payload: DockScheduleCreateSchema):
 def update_dockschedule(item_id: int, payload: DockScheduleUpdateSchema):
     """Update existing DockSchedule record fields."""
     svc = DockScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_dockschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DockSchedule with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_customsdoc(payload: CustomsDocCreateSchema):
 def update_customsdoc(item_id: int, payload: CustomsDocUpdateSchema):
     """Update existing CustomsDoc record fields."""
     svc = CustomsDocService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customsdoc(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomsDoc with ID {item_id} not found")
