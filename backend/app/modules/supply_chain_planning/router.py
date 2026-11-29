@@ -88,7 +88,7 @@ def create_demandforecastplan(payload: DemandForecastPlanCreateSchema):
 def update_demandforecastplan(item_id: int, payload: DemandForecastPlanUpdateSchema):
     """Update existing DemandForecastPlan record fields."""
     svc = DemandForecastPlanService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_demandforecastplan(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DemandForecastPlan with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_supplyconstraintmodel(payload: SupplyConstraintModelCreateSchema):
 def update_supplyconstraintmodel(item_id: int, payload: SupplyConstraintModelUpdateSchema):
     """Update existing SupplyConstraintModel record fields."""
     svc = SupplyConstraintModelService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_supplyconstraintmodel(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SupplyConstraintModel with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_safetystockthreshold(payload: SafetyStockThresholdCreateSchema):
 def update_safetystockthreshold(item_id: int, payload: SafetyStockThresholdUpdateSchema):
     """Update existing SafetyStockThreshold record fields."""
     svc = SafetyStockThresholdService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_safetystockthreshold(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SafetyStockThreshold with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_productioncapacitylimit(payload: ProductionCapacityLimitCreateSchema)
 def update_productioncapacitylimit(item_id: int, payload: ProductionCapacityLimitUpdateSchema):
     """Update existing ProductionCapacityLimit record fields."""
     svc = ProductionCapacityLimitService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_productioncapacitylimit(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ProductionCapacityLimit with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_leadtimevariability(payload: LeadTimeVariabilityCreateSchema):
 def update_leadtimevariability(item_id: int, payload: LeadTimeVariabilityUpdateSchema):
     """Update existing LeadTimeVariability record fields."""
     svc = LeadTimeVariabilityService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_leadtimevariability(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LeadTimeVariability with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_materialrequirementplan(payload: MaterialRequirementPlanCreateSchema)
 def update_materialrequirementplan(item_id: int, payload: MaterialRequirementPlanUpdateSchema):
     """Update existing MaterialRequirementPlan record fields."""
     svc = MaterialRequirementPlanService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_materialrequirementplan(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MaterialRequirementPlan with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_distributionplan(payload: DistributionPlanCreateSchema):
 def update_distributionplan(item_id: int, payload: DistributionPlanUpdateSchema):
     """Update existing DistributionPlan record fields."""
     svc = DistributionPlanService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_distributionplan(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DistributionPlan with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_stockallocationrule(payload: StockAllocationRuleCreateSchema):
 def update_stockallocationrule(item_id: int, payload: StockAllocationRuleUpdateSchema):
     """Update existing StockAllocationRule record fields."""
     svc = StockAllocationRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_stockallocationrule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"StockAllocationRule with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_suppliercommitment(payload: SupplierCommitmentCreateSchema):
 def update_suppliercommitment(item_id: int, payload: SupplierCommitmentUpdateSchema):
     """Update existing SupplierCommitment record fields."""
     svc = SupplierCommitmentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_suppliercommitment(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SupplierCommitment with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_forecastaccuracymetric(payload: ForecastAccuracyMetricCreateSchema):
 def update_forecastaccuracymetric(item_id: int, payload: ForecastAccuracyMetricUpdateSchema):
     """Update existing ForecastAccuracyMetric record fields."""
     svc = ForecastAccuracyMetricService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_forecastaccuracymetric(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ForecastAccuracyMetric with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_inventorybufferzone(payload: InventoryBufferZoneCreateSchema):
 def update_inventorybufferzone(item_id: int, payload: InventoryBufferZoneUpdateSchema):
     """Update existing InventoryBufferZone record fields."""
     svc = InventoryBufferZoneService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_inventorybufferzone(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"InventoryBufferZone with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_masterproductionschedule(payload: MasterProductionScheduleCreateSchem
 def update_masterproductionschedule(item_id: int, payload: MasterProductionScheduleUpdateSchema):
     """Update existing MasterProductionSchedule record fields."""
     svc = MasterProductionScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_masterproductionschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MasterProductionSchedule with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_bottleneckworkstation(payload: BottleneckWorkstationCreateSchema):
 def update_bottleneckworkstation(item_id: int, payload: BottleneckWorkstationUpdateSchema):
     """Update existing BottleneckWorkstation record fields."""
     svc = BottleneckWorkstationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_bottleneckworkstation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BottleneckWorkstation with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_scenariocomparison(payload: ScenarioComparisonCreateSchema):
 def update_scenariocomparison(item_id: int, payload: ScenarioComparisonUpdateSchema):
     """Update existing ScenarioComparison record fields."""
     svc = ScenarioComparisonService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_scenariocomparison(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ScenarioComparison with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_expeditedshipmentorder(payload: ExpeditedShipmentOrderCreateSchema):
 def update_expeditedshipmentorder(item_id: int, payload: ExpeditedShipmentOrderUpdateSchema):
     """Update existing ExpeditedShipmentOrder record fields."""
     svc = ExpeditedShipmentOrderService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_expeditedshipmentorder(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ExpeditedShipmentOrder with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_executivesopconsensus(payload: ExecutiveSOPConsensusCreateSchema):
 def update_executivesopconsensus(item_id: int, payload: ExecutiveSOPConsensusUpdateSchema):
     """Update existing ExecutiveSOPConsensus record fields."""
     svc = ExecutiveSOPConsensusService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_executivesopconsensus(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ExecutiveSOPConsensus with ID {item_id} not found")
