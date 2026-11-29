@@ -88,7 +88,7 @@ def create_workorder(payload: WorkOrderCreateSchema):
 def update_workorder(item_id: int, payload: WorkOrderUpdateSchema):
     """Update existing WorkOrder record fields."""
     svc = WorkOrderService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_workorder(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"WorkOrder with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_billofmaterial(payload: BillOfMaterialCreateSchema):
 def update_billofmaterial(item_id: int, payload: BillOfMaterialUpdateSchema):
     """Update existing BillOfMaterial record fields."""
     svc = BillOfMaterialService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_billofmaterial(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BillOfMaterial with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_operation(payload: OperationCreateSchema):
 def update_operation(item_id: int, payload: OperationUpdateSchema):
     """Update existing Operation record fields."""
     svc = OperationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_operation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"Operation with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_workcenter(payload: WorkCenterCreateSchema):
 def update_workcenter(item_id: int, payload: WorkCenterUpdateSchema):
     """Update existing WorkCenter record fields."""
     svc = WorkCenterService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_workcenter(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"WorkCenter with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_routing(payload: RoutingCreateSchema):
 def update_routing(item_id: int, payload: RoutingUpdateSchema):
     """Update existing Routing record fields."""
     svc = RoutingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_routing(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"Routing with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_productionschedule(payload: ProductionScheduleCreateSchema):
 def update_productionschedule(item_id: int, payload: ProductionScheduleUpdateSchema):
     """Update existing ProductionSchedule record fields."""
     svc = ProductionScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_productionschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ProductionSchedule with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_scraprecord(payload: ScrapRecordCreateSchema):
 def update_scraprecord(item_id: int, payload: ScrapRecordUpdateSchema):
     """Update existing ScrapRecord record fields."""
     svc = ScrapRecordService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_scraprecord(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ScrapRecord with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_qualitycheck(payload: QualityCheckCreateSchema):
 def update_qualitycheck(item_id: int, payload: QualityCheckUpdateSchema):
     """Update existing QualityCheck record fields."""
     svc = QualityCheckService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_qualitycheck(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"QualityCheck with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_machinedowntime(payload: MachineDowntimeCreateSchema):
 def update_machinedowntime(item_id: int, payload: MachineDowntimeUpdateSchema):
     """Update existing MachineDowntime record fields."""
     svc = MachineDowntimeService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_machinedowntime(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MachineDowntime with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_toolingasset(payload: ToolingAssetCreateSchema):
 def update_toolingasset(item_id: int, payload: ToolingAssetUpdateSchema):
     """Update existing ToolingAsset record fields."""
     svc = ToolingAssetService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_toolingasset(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ToolingAsset with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_materialrequisition(payload: MaterialRequisitionCreateSchema):
 def update_materialrequisition(item_id: int, payload: MaterialRequisitionUpdateSchema):
     """Update existing MaterialRequisition record fields."""
     svc = MaterialRequisitionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_materialrequisition(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MaterialRequisition with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_eco(payload: ECOCreateSchema):
 def update_eco(item_id: int, payload: ECOUpdateSchema):
     """Update existing ECO record fields."""
     svc = ECOService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_eco(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ECO with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_standardcost(payload: StandardCostCreateSchema):
 def update_standardcost(item_id: int, payload: StandardCostUpdateSchema):
     """Update existing StandardCost record fields."""
     svc = StandardCostService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_standardcost(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"StandardCost with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_assemblyline(payload: AssemblyLineCreateSchema):
 def update_assemblyline(item_id: int, payload: AssemblyLineUpdateSchema):
     """Update existing AssemblyLine record fields."""
     svc = AssemblyLineService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_assemblyline(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AssemblyLine with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_shiftoutput(payload: ShiftOutputCreateSchema):
 def update_shiftoutput(item_id: int, payload: ShiftOutputUpdateSchema):
     """Update existing ShiftOutput record fields."""
     svc = ShiftOutputService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_shiftoutput(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ShiftOutput with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_wipstock(payload: WIPStockCreateSchema):
 def update_wipstock(item_id: int, payload: WIPStockUpdateSchema):
     """Update existing WIPStock record fields."""
     svc = WIPStockService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_wipstock(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"WIPStock with ID {item_id} not found")
