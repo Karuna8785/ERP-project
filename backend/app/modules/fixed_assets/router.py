@@ -88,7 +88,7 @@ def create_assetmaster(payload: AssetMasterCreateSchema):
 def update_assetmaster(item_id: int, payload: AssetMasterUpdateSchema):
     """Update existing AssetMaster record fields."""
     svc = AssetMasterService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_assetmaster(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AssetMaster with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_assetcategory(payload: AssetCategoryCreateSchema):
 def update_assetcategory(item_id: int, payload: AssetCategoryUpdateSchema):
     """Update existing AssetCategory record fields."""
     svc = AssetCategoryService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_assetcategory(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AssetCategory with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_depreciationschedule(payload: DepreciationScheduleCreateSchema):
 def update_depreciationschedule(item_id: int, payload: DepreciationScheduleUpdateSchema):
     """Update existing DepreciationSchedule record fields."""
     svc = DepreciationScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_depreciationschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DepreciationSchedule with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_depreciationrun(payload: DepreciationRunCreateSchema):
 def update_depreciationrun(item_id: int, payload: DepreciationRunUpdateSchema):
     """Update existing DepreciationRun record fields."""
     svc = DepreciationRunService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_depreciationrun(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DepreciationRun with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_assetrevaluation(payload: AssetRevaluationCreateSchema):
 def update_assetrevaluation(item_id: int, payload: AssetRevaluationUpdateSchema):
     """Update existing AssetRevaluation record fields."""
     svc = AssetRevaluationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_assetrevaluation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AssetRevaluation with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_assetimpairment(payload: AssetImpairmentCreateSchema):
 def update_assetimpairment(item_id: int, payload: AssetImpairmentUpdateSchema):
     """Update existing AssetImpairment record fields."""
     svc = AssetImpairmentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_assetimpairment(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AssetImpairment with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_maintenanceschedule(payload: MaintenanceScheduleCreateSchema):
 def update_maintenanceschedule(item_id: int, payload: MaintenanceScheduleUpdateSchema):
     """Update existing MaintenanceSchedule record fields."""
     svc = MaintenanceScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_maintenanceschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MaintenanceSchedule with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_workorderasset(payload: WorkOrderAssetCreateSchema):
 def update_workorderasset(item_id: int, payload: WorkOrderAssetUpdateSchema):
     """Update existing WorkOrderAsset record fields."""
     svc = WorkOrderAssetService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_workorderasset(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"WorkOrderAsset with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_assetdisposal(payload: AssetDisposalCreateSchema):
 def update_assetdisposal(item_id: int, payload: AssetDisposalUpdateSchema):
     """Update existing AssetDisposal record fields."""
     svc = AssetDisposalService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_assetdisposal(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AssetDisposal with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_assettransferlog(payload: AssetTransferLogCreateSchema):
 def update_assettransferlog(item_id: int, payload: AssetTransferLogUpdateSchema):
     """Update existing AssetTransferLog record fields."""
     svc = AssetTransferLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_assettransferlog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AssetTransferLog with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_physicalverification(payload: PhysicalVerificationCreateSchema):
 def update_physicalverification(item_id: int, payload: PhysicalVerificationUpdateSchema):
     """Update existing PhysicalVerification record fields."""
     svc = PhysicalVerificationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_physicalverification(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PhysicalVerification with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_warrantyagreement(payload: WarrantyAgreementCreateSchema):
 def update_warrantyagreement(item_id: int, payload: WarrantyAgreementUpdateSchema):
     """Update existing WarrantyAgreement record fields."""
     svc = WarrantyAgreementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_warrantyagreement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"WarrantyAgreement with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_insurancepolicy(payload: InsurancePolicyCreateSchema):
 def update_insurancepolicy(item_id: int, payload: InsurancePolicyUpdateSchema):
     """Update existing InsurancePolicy record fields."""
     svc = InsurancePolicyService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_insurancepolicy(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"InsurancePolicy with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_leaseschedule(payload: LeaseScheduleCreateSchema):
 def update_leaseschedule(item_id: int, payload: LeaseScheduleUpdateSchema):
     """Update existing LeaseSchedule record fields."""
     svc = LeaseScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_leaseschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LeaseSchedule with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_componentasset(payload: ComponentAssetCreateSchema):
 def update_componentasset(item_id: int, payload: ComponentAssetUpdateSchema):
     """Update existing ComponentAsset record fields."""
     svc = ComponentAssetService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_componentasset(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ComponentAsset with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_disposalproceeds(payload: DisposalProceedsCreateSchema):
 def update_disposalproceeds(item_id: int, payload: DisposalProceedsUpdateSchema):
     """Update existing DisposalProceeds record fields."""
     svc = DisposalProceedsService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_disposalproceeds(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DisposalProceeds with ID {item_id} not found")
