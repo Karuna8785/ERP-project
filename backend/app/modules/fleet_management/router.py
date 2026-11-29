@@ -88,7 +88,7 @@ def create_fleetvehicle(payload: FleetVehicleCreateSchema):
 def update_fleetvehicle(item_id: int, payload: FleetVehicleUpdateSchema):
     """Update existing FleetVehicle record fields."""
     svc = FleetVehicleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_fleetvehicle(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FleetVehicle with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_driverprofile(payload: DriverProfileCreateSchema):
 def update_driverprofile(item_id: int, payload: DriverProfileUpdateSchema):
     """Update existing DriverProfile record fields."""
     svc = DriverProfileService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_driverprofile(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DriverProfile with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_vehicletelematicslog(payload: VehicleTelematicsLogCreateSchema):
 def update_vehicletelematicslog(item_id: int, payload: VehicleTelematicsLogUpdateSchema):
     """Update existing VehicleTelematicsLog record fields."""
     svc = VehicleTelematicsLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_vehicletelematicslog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"VehicleTelematicsLog with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_odometerreading(payload: OdometerReadingCreateSchema):
 def update_odometerreading(item_id: int, payload: OdometerReadingUpdateSchema):
     """Update existing OdometerReading record fields."""
     svc = OdometerReadingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_odometerreading(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"OdometerReading with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_fuelconsumptionlog(payload: FuelConsumptionLogCreateSchema):
 def update_fuelconsumptionlog(item_id: int, payload: FuelConsumptionLogUpdateSchema):
     """Update existing FuelConsumptionLog record fields."""
     svc = FuelConsumptionLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_fuelconsumptionlog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FuelConsumptionLog with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_fleetserviceschedule(payload: FleetServiceScheduleCreateSchema):
 def update_fleetserviceschedule(item_id: int, payload: FleetServiceScheduleUpdateSchema):
     """Update existing FleetServiceSchedule record fields."""
     svc = FleetServiceScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_fleetserviceschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FleetServiceSchedule with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_repairworkorder(payload: RepairWorkOrderCreateSchema):
 def update_repairworkorder(item_id: int, payload: RepairWorkOrderUpdateSchema):
     """Update existing RepairWorkOrder record fields."""
     svc = RepairWorkOrderService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_repairworkorder(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RepairWorkOrder with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_tirewearlog(payload: TireWearLogCreateSchema):
 def update_tirewearlog(item_id: int, payload: TireWearLogUpdateSchema):
     """Update existing TireWearLog record fields."""
     svc = TireWearLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_tirewearlog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TireWearLog with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_inspectionpretrip(payload: InspectionPreTripCreateSchema):
 def update_inspectionpretrip(item_id: int, payload: InspectionPreTripUpdateSchema):
     """Update existing InspectionPreTrip record fields."""
     svc = InspectionPreTripService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_inspectionpretrip(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"InspectionPreTrip with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_routeoptimizationrun(payload: RouteOptimizationRunCreateSchema):
 def update_routeoptimizationrun(item_id: int, payload: RouteOptimizationRunUpdateSchema):
     """Update existing RouteOptimizationRun record fields."""
     svc = RouteOptimizationRunService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_routeoptimizationrun(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RouteOptimizationRun with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_geofencezone(payload: GeofenceZoneCreateSchema):
 def update_geofencezone(item_id: int, payload: GeofenceZoneUpdateSchema):
     """Update existing GeofenceZone record fields."""
     svc = GeofenceZoneService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_geofencezone(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"GeofenceZone with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_speedingviolation(payload: SpeedingViolationCreateSchema):
 def update_speedingviolation(item_id: int, payload: SpeedingViolationUpdateSchema):
     """Update existing SpeedingViolation record fields."""
     svc = SpeedingViolationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_speedingviolation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SpeedingViolation with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_accidentreport(payload: AccidentReportCreateSchema):
 def update_accidentreport(item_id: int, payload: AccidentReportUpdateSchema):
     """Update existing AccidentReport record fields."""
     svc = AccidentReportService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_accidentreport(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AccidentReport with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_fleetinsuranceclaim(payload: FleetInsuranceClaimCreateSchema):
 def update_fleetinsuranceclaim(item_id: int, payload: FleetInsuranceClaimUpdateSchema):
     """Update existing FleetInsuranceClaim record fields."""
     svc = FleetInsuranceClaimService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_fleetinsuranceclaim(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FleetInsuranceClaim with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_permitlicenserenewal(payload: PermitLicenseRenewalCreateSchema):
 def update_permitlicenserenewal(item_id: int, payload: PermitLicenseRenewalUpdateSchema):
     """Update existing PermitLicenseRenewal record fields."""
     svc = PermitLicenseRenewalService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_permitlicenserenewal(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PermitLicenseRenewal with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_depotstation(payload: DepotStationCreateSchema):
 def update_depotstation(item_id: int, payload: DepotStationUpdateSchema):
     """Update existing DepotStation record fields."""
     svc = DepotStationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_depotstation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DepotStation with ID {item_id} not found")
