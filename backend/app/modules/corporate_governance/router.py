@@ -88,7 +88,7 @@ def create_boardresolutionvote(payload: BoardResolutionVoteCreateSchema):
 def update_boardresolutionvote(item_id: int, payload: BoardResolutionVoteUpdateSchema):
     """Update existing BoardResolutionVote record fields."""
     svc = BoardResolutionVoteService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_boardresolutionvote(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BoardResolutionVote with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_shareholderproxyfiling(payload: ShareholderProxyFilingCreateSchema):
 def update_shareholderproxyfiling(item_id: int, payload: ShareholderProxyFilingUpdateSchema):
     """Update existing ShareholderProxyFiling record fields."""
     svc = ShareholderProxyFilingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_shareholderproxyfiling(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ShareholderProxyFiling with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_committeemeetingcharter(payload: CommitteeMeetingCharterCreateSchema)
 def update_committeemeetingcharter(item_id: int, payload: CommitteeMeetingCharterUpdateSchema):
     """Update existing CommitteeMeetingCharter record fields."""
     svc = CommitteeMeetingCharterService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_committeemeetingcharter(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CommitteeMeetingCharter with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_directorfiduciaryduty(payload: DirectorFiduciaryDutyCreateSchema):
 def update_directorfiduciaryduty(item_id: int, payload: DirectorFiduciaryDutyUpdateSchema):
     """Update existing DirectorFiduciaryDuty record fields."""
     svc = DirectorFiduciaryDutyService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_directorfiduciaryduty(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DirectorFiduciaryDuty with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_annualgeneralmeetingnotice(payload: AnnualGeneralMeetingNoticeCreateS
 def update_annualgeneralmeetingnotice(item_id: int, payload: AnnualGeneralMeetingNoticeUpdateSchema):
     """Update existing AnnualGeneralMeetingNotice record fields."""
     svc = AnnualGeneralMeetingNoticeService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_annualgeneralmeetingnotice(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AnnualGeneralMeetingNotice with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_executivesuccessionmatrix(payload: ExecutiveSuccessionMatrixCreateSch
 def update_executivesuccessionmatrix(item_id: int, payload: ExecutiveSuccessionMatrixUpdateSchema):
     """Update existing ExecutiveSuccessionMatrix record fields."""
     svc = ExecutiveSuccessionMatrixService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_executivesuccessionmatrix(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ExecutiveSuccessionMatrix with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_statutoryfilingdisclosure(payload: StatutoryFilingDisclosureCreateSch
 def update_statutoryfilingdisclosure(item_id: int, payload: StatutoryFilingDisclosureUpdateSchema):
     """Update existing StatutoryFilingDisclosure record fields."""
     svc = StatutoryFilingDisclosureService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_statutoryfilingdisclosure(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"StatutoryFilingDisclosure with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_conflictofinterestdeclaration(payload: ConflictOfInterestDeclarationC
 def update_conflictofinterestdeclaration(item_id: int, payload: ConflictOfInterestDeclarationUpdateSchema):
     """Update existing ConflictOfInterestDeclaration record fields."""
     svc = ConflictOfInterestDeclarationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_conflictofinterestdeclaration(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ConflictOfInterestDeclaration with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_shareholderproposalentry(payload: ShareholderProposalEntryCreateSchem
 def update_shareholderproposalentry(item_id: int, payload: ShareholderProposalEntryUpdateSchema):
     """Update existing ShareholderProposalEntry record fields."""
     svc = ShareholderProposalEntryService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_shareholderproposalentry(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ShareholderProposalEntry with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_minutesofmeetingdoc(payload: MinutesOfMeetingDocCreateSchema):
 def update_minutesofmeetingdoc(item_id: int, payload: MinutesOfMeetingDocUpdateSchema):
     """Update existing MinutesOfMeetingDoc record fields."""
     svc = MinutesOfMeetingDocService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_minutesofmeetingdoc(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MinutesOfMeetingDoc with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_boardmemberevaluation(payload: BoardMemberEvaluationCreateSchema):
 def update_boardmemberevaluation(item_id: int, payload: BoardMemberEvaluationUpdateSchema):
     """Update existing BoardMemberEvaluation record fields."""
     svc = BoardMemberEvaluationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_boardmemberevaluation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BoardMemberEvaluation with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_delegationofauthorityrule(payload: DelegationOfAuthorityRuleCreateSch
 def update_delegationofauthorityrule(item_id: int, payload: DelegationOfAuthorityRuleUpdateSchema):
     """Update existing DelegationOfAuthorityRule record fields."""
     svc = DelegationOfAuthorityRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_delegationofauthorityrule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DelegationOfAuthorityRule with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_whistleblowertriagecase(payload: WhistleblowerTriageCaseCreateSchema)
 def update_whistleblowertriagecase(item_id: int, payload: WhistleblowerTriageCaseUpdateSchema):
     """Update existing WhistleblowerTriageCase record fields."""
     svc = WhistleblowerTriageCaseService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_whistleblowertriagecase(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"WhistleblowerTriageCase with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_fiduciaryriskassessment(payload: FiduciaryRiskAssessmentCreateSchema)
 def update_fiduciaryriskassessment(item_id: int, payload: FiduciaryRiskAssessmentUpdateSchema):
     """Update existing FiduciaryRiskAssessment record fields."""
     svc = FiduciaryRiskAssessmentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_fiduciaryriskassessment(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FiduciaryRiskAssessment with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_investorrelationsrelease(payload: InvestorRelationsReleaseCreateSchem
 def update_investorrelationsrelease(item_id: int, payload: InvestorRelationsReleaseUpdateSchema):
     """Update existing InvestorRelationsRelease record fields."""
     svc = InvestorRelationsReleaseService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_investorrelationsrelease(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"InvestorRelationsRelease with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_corporatesealregister(payload: CorporateSealRegisterCreateSchema):
 def update_corporatesealregister(item_id: int, payload: CorporateSealRegisterUpdateSchema):
     """Update existing CorporateSealRegister record fields."""
     svc = CorporateSealRegisterService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_corporatesealregister(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CorporateSealRegister with ID {item_id} not found")
