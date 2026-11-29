@@ -88,7 +88,7 @@ def create_facilitybuilding(payload: FacilityBuildingCreateSchema):
 def update_facilitybuilding(item_id: int, payload: FacilityBuildingUpdateSchema):
     """Update existing FacilityBuilding record fields."""
     svc = FacilityBuildingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_facilitybuilding(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FacilityBuilding with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_officefloorwing(payload: OfficeFloorWingCreateSchema):
 def update_officefloorwing(item_id: int, payload: OfficeFloorWingUpdateSchema):
     """Update existing OfficeFloorWing record fields."""
     svc = OfficeFloorWingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_officefloorwing(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"OfficeFloorWing with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_roomdeskallocation(payload: RoomDeskAllocationCreateSchema):
 def update_roomdeskallocation(item_id: int, payload: RoomDeskAllocationUpdateSchema):
     """Update existing RoomDeskAllocation record fields."""
     svc = RoomDeskAllocationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_roomdeskallocation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RoomDeskAllocation with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_hvaccontrolschedule(payload: HVACControlScheduleCreateSchema):
 def update_hvaccontrolschedule(item_id: int, payload: HVACControlScheduleUpdateSchema):
     """Update existing HVACControlSchedule record fields."""
     svc = HVACControlScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_hvaccontrolschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"HVACControlSchedule with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_physicalbadgeaccesslog(payload: PhysicalBadgeAccessLogCreateSchema):
 def update_physicalbadgeaccesslog(item_id: int, payload: PhysicalBadgeAccessLogUpdateSchema):
     """Update existing PhysicalBadgeAccessLog record fields."""
     svc = PhysicalBadgeAccessLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_physicalbadgeaccesslog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PhysicalBadgeAccessLog with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_securityvisitorpass(payload: SecurityVisitorPassCreateSchema):
 def update_securityvisitorpass(item_id: int, payload: SecurityVisitorPassUpdateSchema):
     """Update existing SecurityVisitorPass record fields."""
     svc = SecurityVisitorPassService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_securityvisitorpass(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SecurityVisitorPass with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_janitorialtasklog(payload: JanitorialTaskLogCreateSchema):
 def update_janitorialtasklog(item_id: int, payload: JanitorialTaskLogUpdateSchema):
     """Update existing JanitorialTaskLog record fields."""
     svc = JanitorialTaskLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_janitorialtasklog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"JanitorialTaskLog with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_leasespacecontract(payload: LeaseSpaceContractCreateSchema):
 def update_leasespacecontract(item_id: int, payload: LeaseSpaceContractUpdateSchema):
     """Update existing LeaseSpaceContract record fields."""
     svc = LeaseSpaceContractService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_leasespacecontract(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LeaseSpaceContract with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_emergencyevacuationplan(payload: EmergencyEvacuationPlanCreateSchema)
 def update_emergencyevacuationplan(item_id: int, payload: EmergencyEvacuationPlanUpdateSchema):
     """Update existing EmergencyEvacuationPlan record fields."""
     svc = EmergencyEvacuationPlanService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_emergencyevacuationplan(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"EmergencyEvacuationPlan with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_utilitymeterrecord(payload: UtilityMeterRecordCreateSchema):
 def update_utilitymeterrecord(item_id: int, payload: UtilityMeterRecordUpdateSchema):
     """Update existing UtilityMeterRecord record fields."""
     svc = UtilityMeterRecordService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_utilitymeterrecord(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"UtilityMeterRecord with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_parkingslotallocation(payload: ParkingSlotAllocationCreateSchema):
 def update_parkingslotallocation(item_id: int, payload: ParkingSlotAllocationUpdateSchema):
     """Update existing ParkingSlotAllocation record fields."""
     svc = ParkingSlotAllocationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_parkingslotallocation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ParkingSlotAllocation with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_assettaglocation(payload: AssetTagLocationCreateSchema):
 def update_assettaglocation(item_id: int, payload: AssetTagLocationUpdateSchema):
     """Update existing AssetTagLocation record fields."""
     svc = AssetTagLocationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_assettaglocation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AssetTagLocation with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_incidenthazardnotice(payload: IncidentHazardNoticeCreateSchema):
 def update_incidenthazardnotice(item_id: int, payload: IncidentHazardNoticeUpdateSchema):
     """Update existing IncidentHazardNotice record fields."""
     svc = IncidentHazardNoticeService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_incidenthazardnotice(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"IncidentHazardNotice with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_mailroompackagelog(payload: MailroomPackageLogCreateSchema):
 def update_mailroompackagelog(item_id: int, payload: MailroomPackageLogUpdateSchema):
     """Update existing MailroomPackageLog record fields."""
     svc = MailroomPackageLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_mailroompackagelog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MailroomPackageLog with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_cateringrequestorder(payload: CateringRequestOrderCreateSchema):
 def update_cateringrequestorder(item_id: int, payload: CateringRequestOrderUpdateSchema):
     """Update existing CateringRequestOrder record fields."""
     svc = CateringRequestOrderService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_cateringrequestorder(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CateringRequestOrder with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_facilityexpensecharge(payload: FacilityExpenseChargeCreateSchema):
 def update_facilityexpensecharge(item_id: int, payload: FacilityExpenseChargeUpdateSchema):
     """Update existing FacilityExpenseCharge record fields."""
     svc = FacilityExpenseChargeService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_facilityexpensecharge(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FacilityExpenseCharge with ID {item_id} not found")
