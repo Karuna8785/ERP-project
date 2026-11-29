@@ -88,7 +88,7 @@ def create_datacube(payload: DataCubeCreateSchema):
 def update_datacube(item_id: int, payload: DataCubeUpdateSchema):
     """Update existing DataCube record fields."""
     svc = DataCubeService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_datacube(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DataCube with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_metricdefinition(payload: MetricDefinitionCreateSchema):
 def update_metricdefinition(item_id: int, payload: MetricDefinitionUpdateSchema):
     """Update existing MetricDefinition record fields."""
     svc = MetricDefinitionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_metricdefinition(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MetricDefinition with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_dimensionfilter(payload: DimensionFilterCreateSchema):
 def update_dimensionfilter(item_id: int, payload: DimensionFilterUpdateSchema):
     """Update existing DimensionFilter record fields."""
     svc = DimensionFilterService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_dimensionfilter(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DimensionFilter with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_dashboardwidget(payload: DashboardWidgetCreateSchema):
 def update_dashboardwidget(item_id: int, payload: DashboardWidgetUpdateSchema):
     """Update existing DashboardWidget record fields."""
     svc = DashboardWidgetService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_dashboardwidget(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DashboardWidget with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_cohortanalysis(payload: CohortAnalysisCreateSchema):
 def update_cohortanalysis(item_id: int, payload: CohortAnalysisUpdateSchema):
     """Update existing CohortAnalysis record fields."""
     svc = CohortAnalysisService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_cohortanalysis(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CohortAnalysis with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_forecastmodel(payload: ForecastModelCreateSchema):
 def update_forecastmodel(item_id: int, payload: ForecastModelUpdateSchema):
     """Update existing ForecastModel record fields."""
     svc = ForecastModelService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_forecastmodel(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ForecastModel with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_anomalyalert(payload: AnomalyAlertCreateSchema):
 def update_anomalyalert(item_id: int, payload: AnomalyAlertUpdateSchema):
     """Update existing AnomalyAlert record fields."""
     svc = AnomalyAlertService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_anomalyalert(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AnomalyAlert with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_executivekpi(payload: ExecutiveKPICreateSchema):
 def update_executivekpi(item_id: int, payload: ExecutiveKPIUpdateSchema):
     """Update existing ExecutiveKPI record fields."""
     svc = ExecutiveKPIService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_executivekpi(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ExecutiveKPI with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_reportschedule(payload: ReportScheduleCreateSchema):
 def update_reportschedule(item_id: int, payload: ReportScheduleUpdateSchema):
     """Update existing ReportSchedule record fields."""
     svc = ReportScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_reportschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ReportSchedule with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_userretention(payload: UserRetentionCreateSchema):
 def update_userretention(item_id: int, payload: UserRetentionUpdateSchema):
     """Update existing UserRetention record fields."""
     svc = UserRetentionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_userretention(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"UserRetention with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_ltvprojection(payload: LTVProjectionCreateSchema):
 def update_ltvprojection(item_id: int, payload: LTVProjectionUpdateSchema):
     """Update existing LTVProjection record fields."""
     svc = LTVProjectionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_ltvprojection(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LTVProjection with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_inventoryturnover(payload: InventoryTurnoverCreateSchema):
 def update_inventoryturnover(item_id: int, payload: InventoryTurnoverUpdateSchema):
     """Update existing InventoryTurnover record fields."""
     svc = InventoryTurnoverService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_inventoryturnover(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"InventoryTurnover with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_salesattainment(payload: SalesAttainmentCreateSchema):
 def update_salesattainment(item_id: int, payload: SalesAttainmentUpdateSchema):
     """Update existing SalesAttainment record fields."""
     svc = SalesAttainmentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_salesattainment(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SalesAttainment with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_financialspread(payload: FinancialSpreadCreateSchema):
 def update_financialspread(item_id: int, payload: FinancialSpreadUpdateSchema):
     """Update existing FinancialSpread record fields."""
     svc = FinancialSpreadService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_financialspread(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FinancialSpread with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_benchmarkcomparison(payload: BenchmarkComparisonCreateSchema):
 def update_benchmarkcomparison(item_id: int, payload: BenchmarkComparisonUpdateSchema):
     """Update existing BenchmarkComparison record fields."""
     svc = BenchmarkComparisonService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_benchmarkcomparison(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BenchmarkComparison with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_exportjob(payload: ExportJobCreateSchema):
 def update_exportjob(item_id: int, payload: ExportJobUpdateSchema):
     """Update existing ExportJob record fields."""
     svc = ExportJobService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_exportjob(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ExportJob with ID {item_id} not found")
