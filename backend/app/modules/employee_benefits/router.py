@@ -88,7 +88,7 @@ def create_benefitplandefinition(payload: BenefitPlanDefinitionCreateSchema):
 def update_benefitplandefinition(item_id: int, payload: BenefitPlanDefinitionUpdateSchema):
     """Update existing BenefitPlanDefinition record fields."""
     svc = BenefitPlanDefinitionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_benefitplandefinition(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BenefitPlanDefinition with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_employeeenrollmentrecord(payload: EmployeeEnrollmentRecordCreateSchem
 def update_employeeenrollmentrecord(item_id: int, payload: EmployeeEnrollmentRecordUpdateSchema):
     """Update existing EmployeeEnrollmentRecord record fields."""
     svc = EmployeeEnrollmentRecordService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_employeeenrollmentrecord(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"EmployeeEnrollmentRecord with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_healthinsurancepolicy(payload: HealthInsurancePolicyCreateSchema):
 def update_healthinsurancepolicy(item_id: int, payload: HealthInsurancePolicyUpdateSchema):
     """Update existing HealthInsurancePolicy record fields."""
     svc = HealthInsurancePolicyService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_healthinsurancepolicy(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"HealthInsurancePolicy with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_retirementpensionfund(payload: RetirementPensionFundCreateSchema):
 def update_retirementpensionfund(item_id: int, payload: RetirementPensionFundUpdateSchema):
     """Update existing RetirementPensionFund record fields."""
     svc = RetirementPensionFundService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_retirementpensionfund(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RetirementPensionFund with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_wellnessreimbursement(payload: WellnessReimbursementCreateSchema):
 def update_wellnessreimbursement(item_id: int, payload: WellnessReimbursementUpdateSchema):
     """Update existing WellnessReimbursement record fields."""
     svc = WellnessReimbursementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_wellnessreimbursement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"WellnessReimbursement with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_lifeinsurancecoverage(payload: LifeInsuranceCoverageCreateSchema):
 def update_lifeinsurancecoverage(item_id: int, payload: LifeInsuranceCoverageUpdateSchema):
     """Update existing LifeInsuranceCoverage record fields."""
     svc = LifeInsuranceCoverageService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_lifeinsurancecoverage(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LifeInsuranceCoverage with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_flexiblespendingaccount(payload: FlexibleSpendingAccountCreateSchema)
 def update_flexiblespendingaccount(item_id: int, payload: FlexibleSpendingAccountUpdateSchema):
     """Update existing FlexibleSpendingAccount record fields."""
     svc = FlexibleSpendingAccountService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_flexiblespendingaccount(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FlexibleSpendingAccount with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_dependentbeneficiary(payload: DependentBeneficiaryCreateSchema):
 def update_dependentbeneficiary(item_id: int, payload: DependentBeneficiaryUpdateSchema):
     """Update existing DependentBeneficiary record fields."""
     svc = DependentBeneficiaryService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_dependentbeneficiary(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DependentBeneficiary with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_benefitclaimsubmission(payload: BenefitClaimSubmissionCreateSchema):
 def update_benefitclaimsubmission(item_id: int, payload: BenefitClaimSubmissionUpdateSchema):
     """Update existing BenefitClaimSubmission record fields."""
     svc = BenefitClaimSubmissionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_benefitclaimsubmission(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BenefitClaimSubmission with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_deductionpayrollmap(payload: DeductionPayrollMapCreateSchema):
 def update_deductionpayrollmap(item_id: int, payload: DeductionPayrollMapUpdateSchema):
     """Update existing DeductionPayrollMap record fields."""
     svc = DeductionPayrollMapService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_deductionpayrollmap(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DeductionPayrollMap with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_openenrollmentwindow(payload: OpenEnrollmentWindowCreateSchema):
 def update_openenrollmentwindow(item_id: int, payload: OpenEnrollmentWindowUpdateSchema):
     """Update existing OpenEnrollmentWindow record fields."""
     svc = OpenEnrollmentWindowService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_openenrollmentwindow(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"OpenEnrollmentWindow with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_carrierbillingreconcile(payload: CarrierBillingReconcileCreateSchema)
 def update_carrierbillingreconcile(item_id: int, payload: CarrierBillingReconcileUpdateSchema):
     """Update existing CarrierBillingReconcile record fields."""
     svc = CarrierBillingReconcileService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_carrierbillingreconcile(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CarrierBillingReconcile with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_cobracontinuationlog(payload: COBRAContinuationLogCreateSchema):
 def update_cobracontinuationlog(item_id: int, payload: COBRAContinuationLogUpdateSchema):
     """Update existing COBRAContinuationLog record fields."""
     svc = COBRAContinuationLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_cobracontinuationlog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"COBRAContinuationLog with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_employeeassistanceprog(payload: EmployeeAssistanceProgCreateSchema):
 def update_employeeassistanceprog(item_id: int, payload: EmployeeAssistanceProgUpdateSchema):
     """Update existing EmployeeAssistanceProg record fields."""
     svc = EmployeeAssistanceProgService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_employeeassistanceprog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"EmployeeAssistanceProg with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_voluntarybenefitoption(payload: VoluntaryBenefitOptionCreateSchema):
 def update_voluntarybenefitoption(item_id: int, payload: VoluntaryBenefitOptionUpdateSchema):
     """Update existing VoluntaryBenefitOption record fields."""
     svc = VoluntaryBenefitOptionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_voluntarybenefitoption(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"VoluntaryBenefitOption with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_benefitcostanalytics(payload: BenefitCostAnalyticsCreateSchema):
 def update_benefitcostanalytics(item_id: int, payload: BenefitCostAnalyticsUpdateSchema):
     """Update existing BenefitCostAnalytics record fields."""
     svc = BenefitCostAnalyticsService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_benefitcostanalytics(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BenefitCostAnalytics with ID {item_id} not found")
