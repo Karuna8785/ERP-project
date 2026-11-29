@@ -88,7 +88,7 @@ def create_masterserviceagreement(payload: MasterServiceAgreementCreateSchema):
 def update_masterserviceagreement(item_id: int, payload: MasterServiceAgreementUpdateSchema):
     """Update existing MasterServiceAgreement record fields."""
     svc = MasterServiceAgreementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_masterserviceagreement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MasterServiceAgreement with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_nondisclosureagreement(payload: NonDisclosureAgreementCreateSchema):
 def update_nondisclosureagreement(item_id: int, payload: NonDisclosureAgreementUpdateSchema):
     """Update existing NonDisclosureAgreement record fields."""
     svc = NonDisclosureAgreementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_nondisclosureagreement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"NonDisclosureAgreement with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_statementofwork(payload: StatementOfWorkCreateSchema):
 def update_statementofwork(item_id: int, payload: StatementOfWorkUpdateSchema):
     """Update existing StatementOfWork record fields."""
     svc = StatementOfWorkService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_statementofwork(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"StatementOfWork with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_contractamendment(payload: ContractAmendmentCreateSchema):
 def update_contractamendment(item_id: int, payload: ContractAmendmentUpdateSchema):
     """Update existing ContractAmendment record fields."""
     svc = ContractAmendmentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_contractamendment(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ContractAmendment with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_clauselibraryitem(payload: ClauseLibraryItemCreateSchema):
 def update_clauselibraryitem(item_id: int, payload: ClauseLibraryItemUpdateSchema):
     """Update existing ClauseLibraryItem record fields."""
     svc = ClauseLibraryItemService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_clauselibraryitem(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ClauseLibraryItem with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_contractobligation(payload: ContractObligationCreateSchema):
 def update_contractobligation(item_id: int, payload: ContractObligationUpdateSchema):
     """Update existing ContractObligation record fields."""
     svc = ContractObligationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_contractobligation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ContractObligation with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_milestonepaymentterm(payload: MilestonePaymentTermCreateSchema):
 def update_milestonepaymentterm(item_id: int, payload: MilestonePaymentTermUpdateSchema):
     """Update existing MilestonePaymentTerm record fields."""
     svc = MilestonePaymentTermService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_milestonepaymentterm(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MilestonePaymentTerm with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_renewalnoticeevent(payload: RenewalNoticeEventCreateSchema):
 def update_renewalnoticeevent(item_id: int, payload: RenewalNoticeEventUpdateSchema):
     """Update existing RenewalNoticeEvent record fields."""
     svc = RenewalNoticeEventService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_renewalnoticeevent(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RenewalNoticeEvent with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_contractriskassessment(payload: ContractRiskAssessmentCreateSchema):
 def update_contractriskassessment(item_id: int, payload: ContractRiskAssessmentUpdateSchema):
     """Update existing ContractRiskAssessment record fields."""
     svc = ContractRiskAssessmentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_contractriskassessment(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ContractRiskAssessment with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_legalredlineversion(payload: LegalRedlineVersionCreateSchema):
 def update_legalredlineversion(item_id: int, payload: LegalRedlineVersionUpdateSchema):
     """Update existing LegalRedlineVersion record fields."""
     svc = LegalRedlineVersionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_legalredlineversion(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LegalRedlineVersion with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_signatoryapprovalmatrix(payload: SignatoryApprovalMatrixCreateSchema)
 def update_signatoryapprovalmatrix(item_id: int, payload: SignatoryApprovalMatrixUpdateSchema):
     """Update existing SignatoryApprovalMatrix record fields."""
     svc = SignatoryApprovalMatrixService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_signatoryapprovalmatrix(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SignatoryApprovalMatrix with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_terminationnotice(payload: TerminationNoticeCreateSchema):
 def update_terminationnotice(item_id: int, payload: TerminationNoticeUpdateSchema):
     """Update existing TerminationNotice record fields."""
     svc = TerminationNoticeService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_terminationnotice(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TerminationNotice with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_slacompliancecheck(payload: SLAComplianceCheckCreateSchema):
 def update_slacompliancecheck(item_id: int, payload: SLAComplianceCheckUpdateSchema):
     """Update existing SLAComplianceCheck record fields."""
     svc = SLAComplianceCheckService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_slacompliancecheck(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SLAComplianceCheck with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_contractrepositoryindex(payload: ContractRepositoryIndexCreateSchema)
 def update_contractrepositoryindex(item_id: int, payload: ContractRepositoryIndexUpdateSchema):
     """Update existing ContractRepositoryIndex record fields."""
     svc = ContractRepositoryIndexService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_contractrepositoryindex(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ContractRepositoryIndex with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_vendorcontractlink(payload: VendorContractLinkCreateSchema):
 def update_vendorcontractlink(item_id: int, payload: VendorContractLinkUpdateSchema):
     """Update existing VendorContractLink record fields."""
     svc = VendorContractLinkService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_vendorcontractlink(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"VendorContractLink with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_customercontractlink(payload: CustomerContractLinkCreateSchema):
 def update_customercontractlink(item_id: int, payload: CustomerContractLinkUpdateSchema):
     """Update existing CustomerContractLink record fields."""
     svc = CustomerContractLinkService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customercontractlink(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomerContractLink with ID {item_id} not found")
