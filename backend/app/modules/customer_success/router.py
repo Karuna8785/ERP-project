@@ -88,7 +88,7 @@ def create_customerhealthscore(payload: CustomerHealthScoreCreateSchema):
 def update_customerhealthscore(item_id: int, payload: CustomerHealthScoreUpdateSchema):
     """Update existing CustomerHealthScore record fields."""
     svc = CustomerHealthScoreService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customerhealthscore(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomerHealthScore with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_onboardingmilestoneplan(payload: OnboardingMilestonePlanCreateSchema)
 def update_onboardingmilestoneplan(item_id: int, payload: OnboardingMilestonePlanUpdateSchema):
     """Update existing OnboardingMilestonePlan record fields."""
     svc = OnboardingMilestonePlanService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_onboardingmilestoneplan(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"OnboardingMilestonePlan with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_quarterlybusinessreview(payload: QuarterlyBusinessReviewCreateSchema)
 def update_quarterlybusinessreview(item_id: int, payload: QuarterlyBusinessReviewUpdateSchema):
     """Update existing QuarterlyBusinessReview record fields."""
     svc = QuarterlyBusinessReviewService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_quarterlybusinessreview(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"QuarterlyBusinessReview with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_npsfeedbacksurvey(payload: NPSFeedbackSurveyCreateSchema):
 def update_npsfeedbacksurvey(item_id: int, payload: NPSFeedbackSurveyUpdateSchema):
     """Update existing NPSFeedbackSurvey record fields."""
     svc = NPSFeedbackSurveyService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_npsfeedbacksurvey(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"NPSFeedbackSurvey with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_churnearlywarningsignal(payload: ChurnEarlyWarningSignalCreateSchema)
 def update_churnearlywarningsignal(item_id: int, payload: ChurnEarlyWarningSignalUpdateSchema):
     """Update existing ChurnEarlyWarningSignal record fields."""
     svc = ChurnEarlyWarningSignalService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_churnearlywarningsignal(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ChurnEarlyWarningSignal with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_accountexpansiondeal(payload: AccountExpansionDealCreateSchema):
 def update_accountexpansiondeal(item_id: int, payload: AccountExpansionDealUpdateSchema):
     """Update existing AccountExpansionDeal record fields."""
     svc = AccountExpansionDealService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_accountexpansiondeal(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AccountExpansionDeal with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_productadoptionmetric(payload: ProductAdoptionMetricCreateSchema):
 def update_productadoptionmetric(item_id: int, payload: ProductAdoptionMetricUpdateSchema):
     """Update existing ProductAdoptionMetric record fields."""
     svc = ProductAdoptionMetricService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_productadoptionmetric(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ProductAdoptionMetric with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_customerjourneytouchpoint(payload: CustomerJourneyTouchpointCreateSch
 def update_customerjourneytouchpoint(item_id: int, payload: CustomerJourneyTouchpointUpdateSchema):
     """Update existing CustomerJourneyTouchpoint record fields."""
     svc = CustomerJourneyTouchpointService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customerjourneytouchpoint(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomerJourneyTouchpoint with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_supportescalationflag(payload: SupportEscalationFlagCreateSchema):
 def update_supportescalationflag(item_id: int, payload: SupportEscalationFlagUpdateSchema):
     """Update existing SupportEscalationFlag record fields."""
     svc = SupportEscalationFlagService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_supportescalationflag(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SupportEscalationFlag with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_successplanobjective(payload: SuccessPlanObjectiveCreateSchema):
 def update_successplanobjective(item_id: int, payload: SuccessPlanObjectiveUpdateSchema):
     """Update existing SuccessPlanObjective record fields."""
     svc = SuccessPlanObjectiveService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_successplanobjective(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SuccessPlanObjective with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_clientreferenceadvocate(payload: ClientReferenceAdvocateCreateSchema)
 def update_clientreferenceadvocate(item_id: int, payload: ClientReferenceAdvocateUpdateSchema):
     """Update existing ClientReferenceAdvocate record fields."""
     svc = ClientReferenceAdvocateService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_clientreferenceadvocate(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ClientReferenceAdvocate with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_renewalforecastpipeline(payload: RenewalForecastPipelineCreateSchema)
 def update_renewalforecastpipeline(item_id: int, payload: RenewalForecastPipelineUpdateSchema):
     """Update existing RenewalForecastPipeline record fields."""
     svc = RenewalForecastPipelineService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_renewalforecastpipeline(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RenewalForecastPipeline with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_productusageanalytics(payload: ProductUsageAnalyticsCreateSchema):
 def update_productusageanalytics(item_id: int, payload: ProductUsageAnalyticsUpdateSchema):
     """Update existing ProductUsageAnalytics record fields."""
     svc = ProductUsageAnalyticsService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_productusageanalytics(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ProductUsageAnalytics with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_customerengagementscore(payload: CustomerEngagementScoreCreateSchema)
 def update_customerengagementscore(item_id: int, payload: CustomerEngagementScoreUpdateSchema):
     """Update existing CustomerEngagementScore record fields."""
     svc = CustomerEngagementScoreService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customerengagementscore(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomerEngagementScore with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_voiceofcustomerfeedback(payload: VoiceOfCustomerFeedbackCreateSchema)
 def update_voiceofcustomerfeedback(item_id: int, payload: VoiceOfCustomerFeedbackUpdateSchema):
     """Update existing VoiceOfCustomerFeedback record fields."""
     svc = VoiceOfCustomerFeedbackService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_voiceofcustomerfeedback(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"VoiceOfCustomerFeedback with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_successexecutiveassignment(payload: SuccessExecutiveAssignmentCreateS
 def update_successexecutiveassignment(item_id: int, payload: SuccessExecutiveAssignmentUpdateSchema):
     """Update existing SuccessExecutiveAssignment record fields."""
     svc = SuccessExecutiveAssignmentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_successexecutiveassignment(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SuccessExecutiveAssignment with ID {item_id} not found")
