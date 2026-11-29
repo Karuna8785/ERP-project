@@ -88,7 +88,7 @@ def create_energymeterlog(payload: EnergyMeterLogCreateSchema):
 def update_energymeterlog(item_id: int, payload: EnergyMeterLogUpdateSchema):
     """Update existing EnergyMeterLog record fields."""
     svc = EnergyMeterLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_energymeterlog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"EnergyMeterLog with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_carbonemissionrecord(payload: CarbonEmissionRecordCreateSchema):
 def update_carbonemissionrecord(item_id: int, payload: CarbonEmissionRecordUpdateSchema):
     """Update existing CarbonEmissionRecord record fields."""
     svc = CarbonEmissionRecordService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_carbonemissionrecord(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CarbonEmissionRecord with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_renewablecredit(payload: RenewableCreditCreateSchema):
 def update_renewablecredit(item_id: int, payload: RenewableCreditUpdateSchema):
     """Update existing RenewableCredit record fields."""
     svc = RenewableCreditService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_renewablecredit(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RenewableCredit with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_waterconsumptionlog(payload: WaterConsumptionLogCreateSchema):
 def update_waterconsumptionlog(item_id: int, payload: WaterConsumptionLogUpdateSchema):
     """Update existing WaterConsumptionLog record fields."""
     svc = WaterConsumptionLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_waterconsumptionlog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"WaterConsumptionLog with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_wastedisposalmanifest(payload: WasteDisposalManifestCreateSchema):
 def update_wastedisposalmanifest(item_id: int, payload: WasteDisposalManifestUpdateSchema):
     """Update existing WasteDisposalManifest record fields."""
     svc = WasteDisposalManifestService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_wastedisposalmanifest(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"WasteDisposalManifest with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_hazardousmaterialtrack(payload: HazardousMaterialTrackCreateSchema):
 def update_hazardousmaterialtrack(item_id: int, payload: HazardousMaterialTrackUpdateSchema):
     """Update existing HazardousMaterialTrack record fields."""
     svc = HazardousMaterialTrackService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_hazardousmaterialtrack(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"HazardousMaterialTrack with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_esgcompliancemetric(payload: ESGComplianceMetricCreateSchema):
 def update_esgcompliancemetric(item_id: int, payload: ESGComplianceMetricUpdateSchema):
     """Update existing ESGComplianceMetric record fields."""
     svc = ESGComplianceMetricService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_esgcompliancemetric(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ESGComplianceMetric with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_sustainabilityinitiative(payload: SustainabilityInitiativeCreateSchem
 def update_sustainabilityinitiative(item_id: int, payload: SustainabilityInitiativeUpdateSchema):
     """Update existing SustainabilityInitiative record fields."""
     svc = SustainabilityInitiativeService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_sustainabilityinitiative(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SustainabilityInitiative with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_greenhousegasscope1(payload: GreenhouseGasScope1CreateSchema):
 def update_greenhousegasscope1(item_id: int, payload: GreenhouseGasScope1UpdateSchema):
     """Update existing GreenhouseGasScope1 record fields."""
     svc = GreenhouseGasScope1Service()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_greenhousegasscope1(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"GreenhouseGasScope1 with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_greenhousegasscope2(payload: GreenhouseGasScope2CreateSchema):
 def update_greenhousegasscope2(item_id: int, payload: GreenhouseGasScope2UpdateSchema):
     """Update existing GreenhouseGasScope2 record fields."""
     svc = GreenhouseGasScope2Service()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_greenhousegasscope2(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"GreenhouseGasScope2 with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_greenhousegasscope3(payload: GreenhouseGasScope3CreateSchema):
 def update_greenhousegasscope3(item_id: int, payload: GreenhouseGasScope3UpdateSchema):
     """Update existing GreenhouseGasScope3 record fields."""
     svc = GreenhouseGasScope3Service()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_greenhousegasscope3(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"GreenhouseGasScope3 with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_energyauditreport(payload: EnergyAuditReportCreateSchema):
 def update_energyauditreport(item_id: int, payload: EnergyAuditReportUpdateSchema):
     """Update existing EnergyAuditReport record fields."""
     svc = EnergyAuditReportService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_energyauditreport(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"EnergyAuditReport with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_vendoresgscorecard(payload: VendorESGScorecardCreateSchema):
 def update_vendoresgscorecard(item_id: int, payload: VendorESGScorecardUpdateSchema):
     """Update existing VendorESGScorecard record fields."""
     svc = VendorESGScorecardService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_vendoresgscorecard(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"VendorESGScorecard with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_regulatorycarbonfiling(payload: RegulatoryCarbonFilingCreateSchema):
 def update_regulatorycarbonfiling(item_id: int, payload: RegulatoryCarbonFilingUpdateSchema):
     """Update existing RegulatoryCarbonFiling record fields."""
     svc = RegulatoryCarbonFilingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_regulatorycarbonfiling(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RegulatoryCarbonFiling with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_offsetcertificate(payload: OffsetCertificateCreateSchema):
 def update_offsetcertificate(item_id: int, payload: OffsetCertificateUpdateSchema):
     """Update existing OffsetCertificate record fields."""
     svc = OffsetCertificateService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_offsetcertificate(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"OffsetCertificate with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_communityimpactproject(payload: CommunityImpactProjectCreateSchema):
 def update_communityimpactproject(item_id: int, payload: CommunityImpactProjectUpdateSchema):
     """Update existing CommunityImpactProject record fields."""
     svc = CommunityImpactProjectService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_communityimpactproject(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CommunityImpactProject with ID {item_id} not found")
