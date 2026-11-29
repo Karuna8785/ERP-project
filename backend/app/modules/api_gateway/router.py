@@ -88,7 +88,7 @@ def create_apiendpointdefinition(payload: APIEndpointDefinitionCreateSchema):
 def update_apiendpointdefinition(item_id: int, payload: APIEndpointDefinitionUpdateSchema):
     """Update existing APIEndpointDefinition record fields."""
     svc = APIEndpointDefinitionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_apiendpointdefinition(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"APIEndpointDefinition with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_apiconsumerapplication(payload: APIConsumerApplicationCreateSchema):
 def update_apiconsumerapplication(item_id: int, payload: APIConsumerApplicationUpdateSchema):
     """Update existing APIConsumerApplication record fields."""
     svc = APIConsumerApplicationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_apiconsumerapplication(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"APIConsumerApplication with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_apikeycredential(payload: APIKeyCredentialCreateSchema):
 def update_apikeycredential(item_id: int, payload: APIKeyCredentialUpdateSchema):
     """Update existing APIKeyCredential record fields."""
     svc = APIKeyCredentialService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_apikeycredential(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"APIKeyCredential with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_ratelimitquotarule(payload: RateLimitQuotaRuleCreateSchema):
 def update_ratelimitquotarule(item_id: int, payload: RateLimitQuotaRuleUpdateSchema):
     """Update existing RateLimitQuotaRule record fields."""
     svc = RateLimitQuotaRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_ratelimitquotarule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RateLimitQuotaRule with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_oauthscopepermission(payload: OAuthScopePermissionCreateSchema):
 def update_oauthscopepermission(item_id: int, payload: OAuthScopePermissionUpdateSchema):
     """Update existing OAuthScopePermission record fields."""
     svc = OAuthScopePermissionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_oauthscopepermission(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"OAuthScopePermission with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_webhooksubscriptiontarget(payload: WebhookSubscriptionTargetCreateSch
 def update_webhooksubscriptiontarget(item_id: int, payload: WebhookSubscriptionTargetUpdateSchema):
     """Update existing WebhookSubscriptionTarget record fields."""
     svc = WebhookSubscriptionTargetService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_webhooksubscriptiontarget(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"WebhookSubscriptionTarget with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_payloadtransformationmap(payload: PayloadTransformationMapCreateSchem
 def update_payloadtransformationmap(item_id: int, payload: PayloadTransformationMapUpdateSchema):
     """Update existing PayloadTransformationMap record fields."""
     svc = PayloadTransformationMapService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_payloadtransformationmap(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PayloadTransformationMap with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_gatewaytrafficmetric(payload: GatewayTrafficMetricCreateSchema):
 def update_gatewaytrafficmetric(item_id: int, payload: GatewayTrafficMetricUpdateSchema):
     """Update existing GatewayTrafficMetric record fields."""
     svc = GatewayTrafficMetricService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_gatewaytrafficmetric(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"GatewayTrafficMetric with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_securityfirewallrule(payload: SecurityFirewallRuleCreateSchema):
 def update_securityfirewallrule(item_id: int, payload: SecurityFirewallRuleUpdateSchema):
     """Update existing SecurityFirewallRule record fields."""
     svc = SecurityFirewallRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_securityfirewallrule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SecurityFirewallRule with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_ipallowlistentry(payload: IPAllowlistEntryCreateSchema):
 def update_ipallowlistentry(item_id: int, payload: IPAllowlistEntryUpdateSchema):
     """Update existing IPAllowlistEntry record fields."""
     svc = IPAllowlistEntryService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_ipallowlistentry(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"IPAllowlistEntry with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_circuitbreakerstate(payload: CircuitBreakerStateCreateSchema):
 def update_circuitbreakerstate(item_id: int, payload: CircuitBreakerStateUpdateSchema):
     """Update existing CircuitBreakerState record fields."""
     svc = CircuitBreakerStateService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_circuitbreakerstate(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CircuitBreakerState with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_apiversionrelease(payload: APIVersionReleaseCreateSchema):
 def update_apiversionrelease(item_id: int, payload: APIVersionReleaseUpdateSchema):
     """Update existing APIVersionRelease record fields."""
     svc = APIVersionReleaseService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_apiversionrelease(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"APIVersionRelease with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_requestresponseauditlog(payload: RequestResponseAuditLogCreateSchema)
 def update_requestresponseauditlog(item_id: int, payload: RequestResponseAuditLogUpdateSchema):
     """Update existing RequestResponseAuditLog record fields."""
     svc = RequestResponseAuditLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_requestresponseauditlog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RequestResponseAuditLog with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_mockresponsetemplate(payload: MockResponseTemplateCreateSchema):
 def update_mockresponsetemplate(item_id: int, payload: MockResponseTemplateUpdateSchema):
     """Update existing MockResponseTemplate record fields."""
     svc = MockResponseTemplateService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_mockresponsetemplate(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MockResponseTemplate with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_integrationconnector(payload: IntegrationConnectorCreateSchema):
 def update_integrationconnector(item_id: int, payload: IntegrationConnectorUpdateSchema):
     """Update existing IntegrationConnector record fields."""
     svc = IntegrationConnectorService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_integrationconnector(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"IntegrationConnector with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_servicemeshproxy(payload: ServiceMeshProxyCreateSchema):
 def update_servicemeshproxy(item_id: int, payload: ServiceMeshProxyUpdateSchema):
     """Update existing ServiceMeshProxy record fields."""
     svc = ServiceMeshProxyService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_servicemeshproxy(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ServiceMeshProxy with ID {item_id} not found")
