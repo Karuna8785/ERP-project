@@ -2,7 +2,7 @@
 Enterprise Knowledge Base & Standard Operations - Enterprise Business Rule Validators
 """
 import re
-from typing import Optional, List, Dict, Any
+from typing import Optional, List, Dict, Any, Tuple
 
 class KnowledgeBaseValidator:
     """Validation engine ensuring compliance with business integrity constraints."""
