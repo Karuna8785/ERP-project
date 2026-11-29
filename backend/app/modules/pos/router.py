@@ -88,7 +88,7 @@ def create_posregister(payload: POSRegisterCreateSchema):
 def update_posregister(item_id: int, payload: POSRegisterUpdateSchema):
     """Update existing POSRegister record fields."""
     svc = POSRegisterService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_posregister(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"POSRegister with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_postransaction(payload: POSTransactionCreateSchema):
 def update_postransaction(item_id: int, payload: POSTransactionUpdateSchema):
     """Update existing POSTransaction record fields."""
     svc = POSTransactionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_postransaction(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"POSTransaction with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_cashdrawer(payload: CashDrawerCreateSchema):
 def update_cashdrawer(item_id: int, payload: CashDrawerUpdateSchema):
     """Update existing CashDrawer record fields."""
     svc = CashDrawerService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_cashdrawer(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CashDrawer with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_tendersplit(payload: TenderSplitCreateSchema):
 def update_tendersplit(item_id: int, payload: TenderSplitUpdateSchema):
     """Update existing TenderSplit record fields."""
     svc = TenderSplitService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_tendersplit(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TenderSplit with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_giftcard(payload: GiftCardCreateSchema):
 def update_giftcard(item_id: int, payload: GiftCardUpdateSchema):
     """Update existing GiftCard record fields."""
     svc = GiftCardService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_giftcard(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"GiftCard with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_couponvoucher(payload: CouponVoucherCreateSchema):
 def update_couponvoucher(item_id: int, payload: CouponVoucherUpdateSchema):
     """Update existing CouponVoucher record fields."""
     svc = CouponVoucherService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_couponvoucher(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CouponVoucher with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_promotionrule(payload: PromotionRuleCreateSchema):
 def update_promotionrule(item_id: int, payload: PromotionRuleUpdateSchema):
     """Update existing PromotionRule record fields."""
     svc = PromotionRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_promotionrule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PromotionRule with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_returnexchange(payload: ReturnExchangeCreateSchema):
 def update_returnexchange(item_id: int, payload: ReturnExchangeUpdateSchema):
     """Update existing ReturnExchange record fields."""
     svc = ReturnExchangeService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_returnexchange(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ReturnExchange with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_terminalsession(payload: TerminalSessionCreateSchema):
 def update_terminalsession(item_id: int, payload: TerminalSessionUpdateSchema):
     """Update existing TerminalSession record fields."""
     svc = TerminalSessionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_terminalsession(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TerminalSession with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_zreport(payload: ZReportCreateSchema):
 def update_zreport(item_id: int, payload: ZReportUpdateSchema):
     """Update existing ZReport record fields."""
     svc = ZReportService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_zreport(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ZReport with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_offlinereceipt(payload: OfflineReceiptCreateSchema):
 def update_offlinereceipt(item_id: int, payload: OfflineReceiptUpdateSchema):
     """Update existing OfflineReceipt record fields."""
     svc = OfflineReceiptService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_offlinereceipt(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"OfflineReceipt with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_hardwaredevice(payload: HardwareDeviceCreateSchema):
 def update_hardwaredevice(item_id: int, payload: HardwareDeviceUpdateSchema):
     """Update existing HardwareDevice record fields."""
     svc = HardwareDeviceService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_hardwaredevice(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"HardwareDevice with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_priceoverride(payload: PriceOverrideCreateSchema):
 def update_priceoverride(item_id: int, payload: PriceOverrideUpdateSchema):
     """Update existing PriceOverride record fields."""
     svc = PriceOverrideService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_priceoverride(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PriceOverride with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_customerloyalty(payload: CustomerLoyaltyCreateSchema):
 def update_customerloyalty(item_id: int, payload: CustomerLoyaltyUpdateSchema):
     """Update existing CustomerLoyalty record fields."""
     svc = CustomerLoyaltyService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customerloyalty(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomerLoyalty with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_layawayorder(payload: LayawayOrderCreateSchema):
 def update_layawayorder(item_id: int, payload: LayawayOrderUpdateSchema):
     """Update existing LayawayOrder record fields."""
     svc = LayawayOrderService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_layawayorder(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LayawayOrder with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_stockreservation(payload: StockReservationCreateSchema):
 def update_stockreservation(item_id: int, payload: StockReservationUpdateSchema):
     """Update existing StockReservation record fields."""
     svc = StockReservationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_stockreservation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"StockReservation with ID {item_id} not found")
