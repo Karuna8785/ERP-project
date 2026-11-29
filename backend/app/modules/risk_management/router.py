@@ -88,7 +88,7 @@ def create_riskcategorydefinition(payload: RiskCategoryDefinitionCreateSchema):
 def update_riskcategorydefinition(item_id: int, payload: RiskCategoryDefinitionUpdateSchema):
     """Update existing RiskCategoryDefinition record fields."""
     svc = RiskCategoryDefinitionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_riskcategorydefinition(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RiskCategoryDefinition with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_riskregisteritem(payload: RiskRegisterItemCreateSchema):
 def update_riskregisteritem(item_id: int, payload: RiskRegisterItemUpdateSchema):
     """Update existing RiskRegisterItem record fields."""
     svc = RiskRegisterItemService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_riskregisteritem(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RiskRegisterItem with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_riskassessmentscore(payload: RiskAssessmentScoreCreateSchema):
 def update_riskassessmentscore(item_id: int, payload: RiskAssessmentScoreUpdateSchema):
     """Update existing RiskAssessmentScore record fields."""
     svc = RiskAssessmentScoreService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_riskassessmentscore(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RiskAssessmentScore with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_keyriskindicator(payload: KeyRiskIndicatorCreateSchema):
 def update_keyriskindicator(item_id: int, payload: KeyRiskIndicatorUpdateSchema):
     """Update existing KeyRiskIndicator record fields."""
     svc = KeyRiskIndicatorService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_keyriskindicator(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"KeyRiskIndicator with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_krithresholdalert(payload: KRIThresholdAlertCreateSchema):
 def update_krithresholdalert(item_id: int, payload: KRIThresholdAlertUpdateSchema):
     """Update existing KRIThresholdAlert record fields."""
     svc = KRIThresholdAlertService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_krithresholdalert(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"KRIThresholdAlert with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_riskmitigationstrategy(payload: RiskMitigationStrategyCreateSchema):
 def update_riskmitigationstrategy(item_id: int, payload: RiskMitigationStrategyUpdateSchema):
     """Update existing RiskMitigationStrategy record fields."""
     svc = RiskMitigationStrategyService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_riskmitigationstrategy(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RiskMitigationStrategy with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_actionownerassignment(payload: ActionOwnerAssignmentCreateSchema):
 def update_actionownerassignment(item_id: int, payload: ActionOwnerAssignmentUpdateSchema):
     """Update existing ActionOwnerAssignment record fields."""
     svc = ActionOwnerAssignmentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_actionownerassignment(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ActionOwnerAssignment with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_scenariostresstest(payload: ScenarioStressTestCreateSchema):
 def update_scenariostresstest(item_id: int, payload: ScenarioStressTestUpdateSchema):
     """Update existing ScenarioStressTest record fields."""
     svc = ScenarioStressTestService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_scenariostresstest(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ScenarioStressTest with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_losseventincident(payload: LossEventIncidentCreateSchema):
 def update_losseventincident(item_id: int, payload: LossEventIncidentUpdateSchema):
     """Update existing LossEventIncident record fields."""
     svc = LossEventIncidentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_losseventincident(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LossEventIncident with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_businesscontinuityplan(payload: BusinessContinuityPlanCreateSchema):
 def update_businesscontinuityplan(item_id: int, payload: BusinessContinuityPlanUpdateSchema):
     """Update existing BusinessContinuityPlan record fields."""
     svc = BusinessContinuityPlanService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_businesscontinuityplan(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BusinessContinuityPlan with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_disasterrecoveryscenario(payload: DisasterRecoveryScenarioCreateSchem
 def update_disasterrecoveryscenario(item_id: int, payload: DisasterRecoveryScenarioUpdateSchema):
     """Update existing DisasterRecoveryScenario record fields."""
     svc = DisasterRecoveryScenarioService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_disasterrecoveryscenario(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DisasterRecoveryScenario with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_residualriskevaluation(payload: ResidualRiskEvaluationCreateSchema):
 def update_residualriskevaluation(item_id: int, payload: ResidualRiskEvaluationUpdateSchema):
     """Update existing ResidualRiskEvaluation record fields."""
     svc = ResidualRiskEvaluationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_residualriskevaluation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ResidualRiskEvaluation with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_riskappetitestatement(payload: RiskAppetiteStatementCreateSchema):
 def update_riskappetitestatement(item_id: int, payload: RiskAppetiteStatementUpdateSchema):
     """Update existing RiskAppetiteStatement record fields."""
     svc = RiskAppetiteStatementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_riskappetitestatement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RiskAppetiteStatement with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_insurancecoveragelink(payload: InsuranceCoverageLinkCreateSchema):
 def update_insurancecoveragelink(item_id: int, payload: InsuranceCoverageLinkUpdateSchema):
     """Update existing InsuranceCoverageLink record fields."""
     svc = InsuranceCoverageLinkService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_insurancecoveragelink(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"InsuranceCoverageLink with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_riskcommitteereport(payload: RiskCommitteeReportCreateSchema):
 def update_riskcommitteereport(item_id: int, payload: RiskCommitteeReportUpdateSchema):
     """Update existing RiskCommitteeReport record fields."""
     svc = RiskCommitteeReportService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_riskcommitteereport(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RiskCommitteeReport with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_auditrecommendation(payload: AuditRecommendationCreateSchema):
 def update_auditrecommendation(item_id: int, payload: AuditRecommendationUpdateSchema):
     """Update existing AuditRecommendation record fields."""
     svc = AuditRecommendationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_auditrecommendation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AuditRecommendation with ID {item_id} not found")
