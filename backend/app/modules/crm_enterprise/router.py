@@ -88,7 +88,7 @@ def create_leadaccount(payload: LeadAccountCreateSchema):
 def update_leadaccount(item_id: int, payload: LeadAccountUpdateSchema):
     """Update existing LeadAccount record fields."""
     svc = LeadAccountService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_leadaccount(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LeadAccount with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_contactperson(payload: ContactPersonCreateSchema):
 def update_contactperson(item_id: int, payload: ContactPersonUpdateSchema):
     """Update existing ContactPerson record fields."""
     svc = ContactPersonService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_contactperson(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ContactPerson with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_opportunitydeal(payload: OpportunityDealCreateSchema):
 def update_opportunitydeal(item_id: int, payload: OpportunityDealUpdateSchema):
     """Update existing OpportunityDeal record fields."""
     svc = OpportunityDealService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_opportunitydeal(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"OpportunityDeal with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_salespipelinestage(payload: SalesPipelineStageCreateSchema):
 def update_salespipelinestage(item_id: int, payload: SalesPipelineStageUpdateSchema):
     """Update existing SalesPipelineStage record fields."""
     svc = SalesPipelineStageService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_salespipelinestage(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SalesPipelineStage with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_quoteproposal(payload: QuoteProposalCreateSchema):
 def update_quoteproposal(item_id: int, payload: QuoteProposalUpdateSchema):
     """Update existing QuoteProposal record fields."""
     svc = QuoteProposalService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_quoteproposal(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"QuoteProposal with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_territoryregion(payload: TerritoryRegionCreateSchema):
 def update_territoryregion(item_id: int, payload: TerritoryRegionUpdateSchema):
     """Update existing TerritoryRegion record fields."""
     svc = TerritoryRegionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_territoryregion(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TerritoryRegion with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_salesquotatarget(payload: SalesQuotaTargetCreateSchema):
 def update_salesquotatarget(item_id: int, payload: SalesQuotaTargetUpdateSchema):
     """Update existing SalesQuotaTarget record fields."""
     svc = SalesQuotaTargetService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_salesquotatarget(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SalesQuotaTarget with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_competitoranalysis(payload: CompetitorAnalysisCreateSchema):
 def update_competitoranalysis(item_id: int, payload: CompetitorAnalysisUpdateSchema):
     """Update existing CompetitorAnalysis record fields."""
     svc = CompetitorAnalysisService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_competitoranalysis(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CompetitorAnalysis with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_customertouchpoint(payload: CustomerTouchpointCreateSchema):
 def update_customertouchpoint(item_id: int, payload: CustomerTouchpointUpdateSchema):
     """Update existing CustomerTouchpoint record fields."""
     svc = CustomerTouchpointService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customertouchpoint(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomerTouchpoint with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_campaigntracking(payload: CampaignTrackingCreateSchema):
 def update_campaigntracking(item_id: int, payload: CampaignTrackingUpdateSchema):
     """Update existing CampaignTracking record fields."""
     svc = CampaignTrackingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_campaigntracking(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CampaignTracking with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_leadscoremetric(payload: LeadScoreMetricCreateSchema):
 def update_leadscoremetric(item_id: int, payload: LeadScoreMetricUpdateSchema):
     """Update existing LeadScoreMetric record fields."""
     svc = LeadScoreMetricService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_leadscoremetric(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LeadScoreMetric with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_dealcommission(payload: DealCommissionCreateSchema):
 def update_dealcommission(item_id: int, payload: DealCommissionUpdateSchema):
     """Update existing DealCommission record fields."""
     svc = DealCommissionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_dealcommission(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DealCommission with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_customerchurnrisk(payload: CustomerChurnRiskCreateSchema):
 def update_customerchurnrisk(item_id: int, payload: CustomerChurnRiskUpdateSchema):
     """Update existing CustomerChurnRisk record fields."""
     svc = CustomerChurnRiskService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customerchurnrisk(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomerChurnRisk with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_meetingtranscript(payload: MeetingTranscriptCreateSchema):
 def update_meetingtranscript(item_id: int, payload: MeetingTranscriptUpdateSchema):
     """Update existing MeetingTranscript record fields."""
     svc = MeetingTranscriptService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_meetingtranscript(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MeetingTranscript with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_referralsource(payload: ReferralSourceCreateSchema):
 def update_referralsource(item_id: int, payload: ReferralSourceUpdateSchema):
     """Update existing ReferralSource record fields."""
     svc = ReferralSourceService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_referralsource(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ReferralSource with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_partnerchannel(payload: PartnerChannelCreateSchema):
 def update_partnerchannel(item_id: int, payload: PartnerChannelUpdateSchema):
     """Update existing PartnerChannel record fields."""
     svc = PartnerChannelService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_partnerchannel(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PartnerChannel with ID {item_id} not found")
