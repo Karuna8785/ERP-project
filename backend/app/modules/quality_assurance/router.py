@@ -88,7 +88,7 @@ def create_inspectionplantemplate(payload: InspectionPlanTemplateCreateSchema):
 def update_inspectionplantemplate(item_id: int, payload: InspectionPlanTemplateUpdateSchema):
     """Update existing InspectionPlanTemplate record fields."""
     svc = InspectionPlanTemplateService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_inspectionplantemplate(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"InspectionPlanTemplate with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_incominginspectionrecord(payload: IncomingInspectionRecordCreateSchem
 def update_incominginspectionrecord(item_id: int, payload: IncomingInspectionRecordUpdateSchema):
     """Update existing IncomingInspectionRecord record fields."""
     svc = IncomingInspectionRecordService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_incominginspectionrecord(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"IncomingInspectionRecord with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_inprocessaudit(payload: InProcessAuditCreateSchema):
 def update_inprocessaudit(item_id: int, payload: InProcessAuditUpdateSchema):
     """Update existing InProcessAudit record fields."""
     svc = InProcessAuditService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_inprocessaudit(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"InProcessAudit with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_finalreleaseinspection(payload: FinalReleaseInspectionCreateSchema):
 def update_finalreleaseinspection(item_id: int, payload: FinalReleaseInspectionUpdateSchema):
     """Update existing FinalReleaseInspection record fields."""
     svc = FinalReleaseInspectionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_finalreleaseinspection(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FinalReleaseInspection with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_nonconformancereport(payload: NonConformanceReportCreateSchema):
 def update_nonconformancereport(item_id: int, payload: NonConformanceReportUpdateSchema):
     """Update existing NonConformanceReport record fields."""
     svc = NonConformanceReportService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_nonconformancereport(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"NonConformanceReport with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_correctiveactionplan(payload: CorrectiveActionPlanCreateSchema):
 def update_correctiveactionplan(item_id: int, payload: CorrectiveActionPlanUpdateSchema):
     """Update existing CorrectiveActionPlan record fields."""
     svc = CorrectiveActionPlanService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_correctiveactionplan(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CorrectiveActionPlan with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_preventiveactionitem(payload: PreventiveActionItemCreateSchema):
 def update_preventiveactionitem(item_id: int, payload: PreventiveActionItemUpdateSchema):
     """Update existing PreventiveActionItem record fields."""
     svc = PreventiveActionItemService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_preventiveactionitem(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PreventiveActionItem with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_rootcauseanalysis(payload: RootCauseAnalysisCreateSchema):
 def update_rootcauseanalysis(item_id: int, payload: RootCauseAnalysisUpdateSchema):
     """Update existing RootCauseAnalysis record fields."""
     svc = RootCauseAnalysisService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_rootcauseanalysis(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RootCauseAnalysis with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_calibrationschedule(payload: CalibrationScheduleCreateSchema):
 def update_calibrationschedule(item_id: int, payload: CalibrationScheduleUpdateSchema):
     """Update existing CalibrationSchedule record fields."""
     svc = CalibrationScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_calibrationschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CalibrationSchedule with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_gaugetool(payload: GaugeToolCreateSchema):
 def update_gaugetool(item_id: int, payload: GaugeToolUpdateSchema):
     """Update existing GaugeTool record fields."""
     svc = GaugeToolService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_gaugetool(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"GaugeTool with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_samplingstandardrule(payload: SamplingStandardRuleCreateSchema):
 def update_samplingstandardrule(item_id: int, payload: SamplingStandardRuleUpdateSchema):
     """Update existing SamplingStandardRule record fields."""
     svc = SamplingStandardRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_samplingstandardrule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SamplingStandardRule with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_supplierqualityaudit(payload: SupplierQualityAuditCreateSchema):
 def update_supplierqualityaudit(item_id: int, payload: SupplierQualityAuditUpdateSchema):
     """Update existing SupplierQualityAudit record fields."""
     svc = SupplierQualityAuditService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_supplierqualityaudit(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SupplierQualityAudit with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_customercomplaintqa(payload: CustomerComplaintQACreateSchema):
 def update_customercomplaintqa(item_id: int, payload: CustomerComplaintQAUpdateSchema):
     """Update existing CustomerComplaintQA record fields."""
     svc = CustomerComplaintQAService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customercomplaintqa(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomerComplaintQA with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_certificateofanalysis(payload: CertificateOfAnalysisCreateSchema):
 def update_certificateofanalysis(item_id: int, payload: CertificateOfAnalysisUpdateSchema):
     """Update existing CertificateOfAnalysis record fields."""
     svc = CertificateOfAnalysisService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_certificateofanalysis(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CertificateOfAnalysis with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_stabilitystudy(payload: StabilityStudyCreateSchema):
 def update_stabilitystudy(item_id: int, payload: StabilityStudyUpdateSchema):
     """Update existing StabilityStudy record fields."""
     svc = StabilityStudyService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_stabilitystudy(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"StabilityStudy with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_regulatoryauditinspection(payload: RegulatoryAuditInspectionCreateSch
 def update_regulatoryauditinspection(item_id: int, payload: RegulatoryAuditInspectionUpdateSchema):
     """Update existing RegulatoryAuditInspection record fields."""
     svc = RegulatoryAuditInspectionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_regulatoryauditinspection(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RegulatoryAuditInspection with ID {item_id} not found")
