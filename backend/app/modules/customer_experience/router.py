@@ -88,7 +88,7 @@ def create_customerjourneymapstage(payload: CustomerJourneyMapStageCreateSchema)
 def update_customerjourneymapstage(item_id: int, payload: CustomerJourneyMapStageUpdateSchema):
     """Update existing CustomerJourneyMapStage record fields."""
     svc = CustomerJourneyMapStageService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customerjourneymapstage(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomerJourneyMapStage with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_csatsurveysubmission(payload: CSATSurveySubmissionCreateSchema):
 def update_csatsurveysubmission(item_id: int, payload: CSATSurveySubmissionUpdateSchema):
     """Update existing CSATSurveySubmission record fields."""
     svc = CSATSurveySubmissionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_csatsurveysubmission(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CSATSurveySubmission with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_npsscorecardmetric(payload: NPSScorecardMetricCreateSchema):
 def update_npsscorecardmetric(item_id: int, payload: NPSScorecardMetricUpdateSchema):
     """Update existing NPSScorecardMetric record fields."""
     svc = NPSScorecardMetricService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_npsscorecardmetric(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"NPSScorecardMetric with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_sentimentnlpanalysis(payload: SentimentNLPAnalysisCreateSchema):
 def update_sentimentnlpanalysis(item_id: int, payload: SentimentNLPAnalysisUpdateSchema):
     """Update existing SentimentNLPAnalysis record fields."""
     svc = SentimentNLPAnalysisService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_sentimentnlpanalysis(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SentimentNLPAnalysis with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_customereffortscoreces(payload: CustomerEffortScoreCESCreateSchema):
 def update_customereffortscoreces(item_id: int, payload: CustomerEffortScoreCESUpdateSchema):
     """Update existing CustomerEffortScoreCES record fields."""
     svc = CustomerEffortScoreCESService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customereffortscoreces(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomerEffortScoreCES with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_voiceofcustomerfeedback(payload: VoiceOfCustomerFeedbackCreateSchema)
 def update_voiceofcustomerfeedback(item_id: int, payload: VoiceOfCustomerFeedbackUpdateSchema):
     """Update existing VoiceOfCustomerFeedback record fields."""
     svc = VoiceOfCustomerFeedbackService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_voiceofcustomerfeedback(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"VoiceOfCustomerFeedback with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_omnichanneltouchpointevent(payload: OmnichannelTouchpointEventCreateS
 def update_omnichanneltouchpointevent(item_id: int, payload: OmnichannelTouchpointEventUpdateSchema):
     """Update existing OmnichannelTouchpointEvent record fields."""
     svc = OmnichannelTouchpointEventService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_omnichanneltouchpointevent(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"OmnichannelTouchpointEvent with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_customerchurnprediction(payload: CustomerChurnPredictionCreateSchema)
 def update_customerchurnprediction(item_id: int, payload: CustomerChurnPredictionUpdateSchema):
     """Update existing CustomerChurnPrediction record fields."""
     svc = CustomerChurnPredictionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customerchurnprediction(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomerChurnPrediction with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_supportresolutiontimekpi(payload: SupportResolutionTimeKPICreateSchem
 def update_supportresolutiontimekpi(item_id: int, payload: SupportResolutionTimeKPIUpdateSchema):
     """Update existing SupportResolutionTimeKPI record fields."""
     svc = SupportResolutionTimeKPIService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_supportresolutiontimekpi(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SupportResolutionTimeKPI with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_personalizationprofile(payload: PersonalizationProfileCreateSchema):
 def update_personalizationprofile(item_id: int, payload: PersonalizationProfileUpdateSchema):
     """Update existing PersonalizationProfile record fields."""
     svc = PersonalizationProfileService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_personalizationprofile(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PersonalizationProfile with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_experiencegapincident(payload: ExperienceGapIncidentCreateSchema):
 def update_experiencegapincident(item_id: int, payload: ExperienceGapIncidentUpdateSchema):
     """Update existing ExperienceGapIncident record fields."""
     svc = ExperienceGapIncidentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_experiencegapincident(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ExperienceGapIncident with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_advocatereferralrecord(payload: AdvocateReferralRecordCreateSchema):
 def update_advocatereferralrecord(item_id: int, payload: AdvocateReferralRecordUpdateSchema):
     """Update existing AdvocateReferralRecord record fields."""
     svc = AdvocateReferralRecordService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_advocatereferralrecord(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AdvocateReferralRecord with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_retentioncampaigntrigger(payload: RetentionCampaignTriggerCreateSchem
 def update_retentioncampaigntrigger(item_id: int, payload: RetentionCampaignTriggerUpdateSchema):
     """Update existing RetentionCampaignTrigger record fields."""
     svc = RetentionCampaignTriggerService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_retentioncampaigntrigger(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RetentionCampaignTrigger with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_feedbackcategorizationrule(payload: FeedbackCategorizationRuleCreateS
 def update_feedbackcategorizationrule(item_id: int, payload: FeedbackCategorizationRuleUpdateSchema):
     """Update existing FeedbackCategorizationRule record fields."""
     svc = FeedbackCategorizationRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_feedbackcategorizationrule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FeedbackCategorizationRule with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_customerdelightaction(payload: CustomerDelightActionCreateSchema):
 def update_customerdelightaction(item_id: int, payload: CustomerDelightActionUpdateSchema):
     """Update existing CustomerDelightAction record fields."""
     svc = CustomerDelightActionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customerdelightaction(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomerDelightAction with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_executivecxscorecard(payload: ExecutiveCXScorecardCreateSchema):
 def update_executivecxscorecard(item_id: int, payload: ExecutiveCXScorecardUpdateSchema):
     """Update existing ExecutiveCXScorecard record fields."""
     svc = ExecutiveCXScorecardService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_executivecxscorecard(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ExecutiveCXScorecard with ID {item_id} not found")
