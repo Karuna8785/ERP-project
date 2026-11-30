@@ -88,7 +88,7 @@ def create_consolidationentitygroup(payload: ConsolidationEntityGroupCreateSchem
 def update_consolidationentitygroup(item_id: int, payload: ConsolidationEntityGroupUpdateSchema):
     """Update existing ConsolidationEntityGroup record fields."""
     svc = ConsolidationEntityGroupService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_consolidationentitygroup(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ConsolidationEntityGroup with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_intercompanyeliminationentry(payload: IntercompanyEliminationEntryCre
 def update_intercompanyeliminationentry(item_id: int, payload: IntercompanyEliminationEntryUpdateSchema):
     """Update existing IntercompanyEliminationEntry record fields."""
     svc = IntercompanyEliminationEntryService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_intercompanyeliminationentry(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"IntercompanyEliminationEntry with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_consolidatedtrialbalance(payload: ConsolidatedTrialBalanceCreateSchem
 def update_consolidatedtrialbalance(item_id: int, payload: ConsolidatedTrialBalanceUpdateSchema):
     """Update existing ConsolidatedTrialBalance record fields."""
     svc = ConsolidatedTrialBalanceService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_consolidatedtrialbalance(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ConsolidatedTrialBalance with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_currencytranslationrate(payload: CurrencyTranslationRateCreateSchema)
 def update_currencytranslationrate(item_id: int, payload: CurrencyTranslationRateUpdateSchema):
     """Update existing CurrencyTranslationRate record fields."""
     svc = CurrencyTranslationRateService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_currencytranslationrate(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CurrencyTranslationRate with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_minorityinterestshare(payload: MinorityInterestShareCreateSchema):
 def update_minorityinterestshare(item_id: int, payload: MinorityInterestShareUpdateSchema):
     """Update existing MinorityInterestShare record fields."""
     svc = MinorityInterestShareService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_minorityinterestshare(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MinorityInterestShare with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_jointventureequityshare(payload: JointVentureEquityShareCreateSchema)
 def update_jointventureequityshare(item_id: int, payload: JointVentureEquityShareUpdateSchema):
     """Update existing JointVentureEquityShare record fields."""
     svc = JointVentureEquityShareService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_jointventureequityshare(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"JointVentureEquityShare with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_financialadjustmentvoucher(payload: FinancialAdjustmentVoucherCreateS
 def update_financialadjustmentvoucher(item_id: int, payload: FinancialAdjustmentVoucherUpdateSchema):
     """Update existing FinancialAdjustmentVoucher record fields."""
     svc = FinancialAdjustmentVoucherService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_financialadjustmentvoucher(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FinancialAdjustmentVoucher with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_goodwillimpairmentschedule(payload: GoodwillImpairmentScheduleCreateS
 def update_goodwillimpairmentschedule(item_id: int, payload: GoodwillImpairmentScheduleUpdateSchema):
     """Update existing GoodwillImpairmentSchedule record fields."""
     svc = GoodwillImpairmentScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_goodwillimpairmentschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"GoodwillImpairmentSchedule with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_segmentalreportingunit(payload: SegmentalReportingUnitCreateSchema):
 def update_segmentalreportingunit(item_id: int, payload: SegmentalReportingUnitUpdateSchema):
     """Update existing SegmentalReportingUnit record fields."""
     svc = SegmentalReportingUnitService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_segmentalreportingunit(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SegmentalReportingUnit with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_consolidatedcashflow(payload: ConsolidatedCashFlowCreateSchema):
 def update_consolidatedcashflow(item_id: int, payload: ConsolidatedCashFlowUpdateSchema):
     """Update existing ConsolidatedCashFlow record fields."""
     svc = ConsolidatedCashFlowService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_consolidatedcashflow(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ConsolidatedCashFlow with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_statutorybalancesheet(payload: StatutoryBalanceSheetCreateSchema):
 def update_statutorybalancesheet(item_id: int, payload: StatutoryBalanceSheetUpdateSchema):
     """Update existing StatutoryBalanceSheet record fields."""
     svc = StatutoryBalanceSheetService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_statutorybalancesheet(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"StatutoryBalanceSheet with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_consolidatedincomestatement(payload: ConsolidatedIncomeStatementCreat
 def update_consolidatedincomestatement(item_id: int, payload: ConsolidatedIncomeStatementUpdateSchema):
     """Update existing ConsolidatedIncomeStatement record fields."""
     svc = ConsolidatedIncomeStatementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_consolidatedincomestatement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ConsolidatedIncomeStatement with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_audittrailelimination(payload: AuditTrailEliminationCreateSchema):
 def update_audittrailelimination(item_id: int, payload: AuditTrailEliminationUpdateSchema):
     """Update existing AuditTrailElimination record fields."""
     svc = AuditTrailEliminationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_audittrailelimination(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AuditTrailElimination with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_taxprovisioningconsolidated(payload: TaxProvisioningConsolidatedCreat
 def update_taxprovisioningconsolidated(item_id: int, payload: TaxProvisioningConsolidatedUpdateSchema):
     """Update existing TaxProvisioningConsolidated record fields."""
     svc = TaxProvisioningConsolidatedService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_taxprovisioningconsolidated(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TaxProvisioningConsolidated with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_financialclosingchecklist(payload: FinancialClosingChecklistCreateSch
 def update_financialclosingchecklist(item_id: int, payload: FinancialClosingChecklistUpdateSchema):
     """Update existing FinancialClosingChecklist record fields."""
     svc = FinancialClosingChecklistService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_financialclosingchecklist(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FinancialClosingChecklist with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_executiveboardfinancialreport(payload: ExecutiveBoardFinancialReportC
 def update_executiveboardfinancialreport(item_id: int, payload: ExecutiveBoardFinancialReportUpdateSchema):
     """Update existing ExecutiveBoardFinancialReport record fields."""
     svc = ExecutiveBoardFinancialReportService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_executiveboardfinancialreport(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ExecutiveBoardFinancialReport with ID {item_id} not found")
