@@ -88,7 +88,7 @@ def create_segregationofdutiesrule(payload: SegregationOfDutiesRuleCreateSchema)
 def update_segregationofdutiesrule(item_id: int, payload: SegregationOfDutiesRuleUpdateSchema):
     """Update existing SegregationOfDutiesRule record fields."""
     svc = SegregationOfDutiesRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_segregationofdutiesrule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SegregationOfDutiesRule with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_sodviolationdetection(payload: SoDViolationDetectionCreateSchema):
 def update_sodviolationdetection(item_id: int, payload: SoDViolationDetectionUpdateSchema):
     """Update existing SoDViolationDetection record fields."""
     svc = SoDViolationDetectionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_sodviolationdetection(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SoDViolationDetection with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_userrolematrix(payload: UserRoleMatrixCreateSchema):
 def update_userrolematrix(item_id: int, payload: UserRoleMatrixUpdateSchema):
     """Update existing UserRoleMatrix record fields."""
     svc = UserRoleMatrixService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_userrolematrix(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"UserRoleMatrix with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_permissionentitlement(payload: PermissionEntitlementCreateSchema):
 def update_permissionentitlement(item_id: int, payload: PermissionEntitlementUpdateSchema):
     """Update existing PermissionEntitlement record fields."""
     svc = PermissionEntitlementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_permissionentitlement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PermissionEntitlement with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_periodicaccessreviewcampaign(payload: PeriodicAccessReviewCampaignCre
 def update_periodicaccessreviewcampaign(item_id: int, payload: PeriodicAccessReviewCampaignUpdateSchema):
     """Update existing PeriodicAccessReviewCampaign record fields."""
     svc = PeriodicAccessReviewCampaignService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_periodicaccessreviewcampaign(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PeriodicAccessReviewCampaign with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_privilegedaccessrequest(payload: PrivilegedAccessRequestCreateSchema)
 def update_privilegedaccessrequest(item_id: int, payload: PrivilegedAccessRequestUpdateSchema):
     """Update existing PrivilegedAccessRequest record fields."""
     svc = PrivilegedAccessRequestService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_privilegedaccessrequest(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PrivilegedAccessRequest with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_emergencyfirefighteraccess(payload: EmergencyFirefighterAccessCreateS
 def update_emergencyfirefighteraccess(item_id: int, payload: EmergencyFirefighterAccessUpdateSchema):
     """Update existing EmergencyFirefighterAccess record fields."""
     svc = EmergencyFirefighterAccessService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_emergencyfirefighteraccess(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"EmergencyFirefighterAccess with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_immutablesystemauditlog(payload: ImmutableSystemAuditLogCreateSchema)
 def update_immutablesystemauditlog(item_id: int, payload: ImmutableSystemAuditLogUpdateSchema):
     """Update existing ImmutableSystemAuditLog record fields."""
     svc = ImmutableSystemAuditLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_immutablesystemauditlog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ImmutableSystemAuditLog with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_datachangecaptureevent(payload: DataChangeCaptureEventCreateSchema):
 def update_datachangecaptureevent(item_id: int, payload: DataChangeCaptureEventUpdateSchema):
     """Update existing DataChangeCaptureEvent record fields."""
     svc = DataChangeCaptureEventService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_datachangecaptureevent(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DataChangeCaptureEvent with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_securitypolicydefinition(payload: SecurityPolicyDefinitionCreateSchem
 def update_securitypolicydefinition(item_id: int, payload: SecurityPolicyDefinitionUpdateSchema):
     """Update existing SecurityPolicyDefinition record fields."""
     svc = SecurityPolicyDefinitionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_securitypolicydefinition(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SecurityPolicyDefinition with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_sessionauthenticationlog(payload: SessionAuthenticationLogCreateSchem
 def update_sessionauthenticationlog(item_id: int, payload: SessionAuthenticationLogUpdateSchema):
     """Update existing SessionAuthenticationLog record fields."""
     svc = SessionAuthenticationLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_sessionauthenticationlog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SessionAuthenticationLog with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_databasequeryauditlog(payload: DatabaseQueryAuditLogCreateSchema):
 def update_databasequeryauditlog(item_id: int, payload: DatabaseQueryAuditLogUpdateSchema):
     """Update existing DatabaseQueryAuditLog record fields."""
     svc = DatabaseQueryAuditLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_databasequeryauditlog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DatabaseQueryAuditLog with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_exportactivitylog(payload: ExportActivityLogCreateSchema):
 def update_exportactivitylog(item_id: int, payload: ExportActivityLogUpdateSchema):
     """Update existing ExportActivityLog record fields."""
     svc = ExportActivityLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_exportactivitylog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ExportActivityLog with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_adminactionlog(payload: AdminActionLogCreateSchema):
 def update_adminactionlog(item_id: int, payload: AdminActionLogUpdateSchema):
     """Update existing AdminActionLog record fields."""
     svc = AdminActionLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_adminactionlog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AdminActionLog with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_certificationsignoff(payload: CertificationSignoffCreateSchema):
 def update_certificationsignoff(item_id: int, payload: CertificationSignoffUpdateSchema):
     """Update existing CertificationSignoff record fields."""
     svc = CertificationSignoffService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_certificationsignoff(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CertificationSignoff with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_complianceexceptionwaiver(payload: ComplianceExceptionWaiverCreateSch
 def update_complianceexceptionwaiver(item_id: int, payload: ComplianceExceptionWaiverUpdateSchema):
     """Update existing ComplianceExceptionWaiver record fields."""
     svc = ComplianceExceptionWaiverService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_complianceexceptionwaiver(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ComplianceExceptionWaiver with ID {item_id} not found")
