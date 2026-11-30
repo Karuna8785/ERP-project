@@ -88,7 +88,7 @@ def create_sourcingrequest(payload: SourcingRequestCreateSchema):
 def update_sourcingrequest(item_id: int, payload: SourcingRequestUpdateSchema):
     """Update existing SourcingRequest record fields."""
     svc = SourcingRequestService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_sourcingrequest(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SourcingRequest with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_vendorquote(payload: VendorQuoteCreateSchema):
 def update_vendorquote(item_id: int, payload: VendorQuoteUpdateSchema):
     """Update existing VendorQuote record fields."""
     svc = VendorQuoteService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_vendorquote(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"VendorQuote with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_bidcomparison(payload: BidComparisonCreateSchema):
 def update_bidcomparison(item_id: int, payload: BidComparisonUpdateSchema):
     """Update existing BidComparison record fields."""
     svc = BidComparisonService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_bidcomparison(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BidComparison with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_contractagreement(payload: ContractAgreementCreateSchema):
 def update_contractagreement(item_id: int, payload: ContractAgreementUpdateSchema):
     """Update existing ContractAgreement record fields."""
     svc = ContractAgreementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_contractagreement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ContractAgreement with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_purchaserequisition(payload: PurchaseRequisitionCreateSchema):
 def update_purchaserequisition(item_id: int, payload: PurchaseRequisitionUpdateSchema):
     """Update existing PurchaseRequisition record fields."""
     svc = PurchaseRequisitionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_purchaserequisition(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PurchaseRequisition with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_blanketpo(payload: BlanketPOCreateSchema):
 def update_blanketpo(item_id: int, payload: BlanketPOUpdateSchema):
     """Update existing BlanketPO record fields."""
     svc = BlanketPOService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_blanketpo(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BlanketPO with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_vendorscorecard(payload: VendorScorecardCreateSchema):
 def update_vendorscorecard(item_id: int, payload: VendorScorecardUpdateSchema):
     """Update existing VendorScorecard record fields."""
     svc = VendorScorecardService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_vendorscorecard(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"VendorScorecard with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_spendcategory(payload: SpendCategoryCreateSchema):
 def update_spendcategory(item_id: int, payload: SpendCategoryUpdateSchema):
     """Update existing SpendCategory record fields."""
     svc = SpendCategoryService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_spendcategory(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SpendCategory with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_procurementpolicy(payload: ProcurementPolicyCreateSchema):
 def update_procurementpolicy(item_id: int, payload: ProcurementPolicyUpdateSchema):
     """Update existing ProcurementPolicy record fields."""
     svc = ProcurementPolicyService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_procurementpolicy(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ProcurementPolicy with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_catalogitem(payload: CatalogItemCreateSchema):
 def update_catalogitem(item_id: int, payload: CatalogItemUpdateSchema):
     """Update existing CatalogItem record fields."""
     svc = CatalogItemService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_catalogitem(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CatalogItem with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_suppliertier(payload: SupplierTierCreateSchema):
 def update_suppliertier(item_id: int, payload: SupplierTierUpdateSchema):
     """Update existing SupplierTier record fields."""
     svc = SupplierTierService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_suppliertier(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SupplierTier with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_rebateprogram(payload: RebateProgramCreateSchema):
 def update_rebateprogram(item_id: int, payload: RebateProgramUpdateSchema):
     """Update existing RebateProgram record fields."""
     svc = RebateProgramService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_rebateprogram(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RebateProgram with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_freightrateagreement(payload: FreightRateAgreementCreateSchema):
 def update_freightrateagreement(item_id: int, payload: FreightRateAgreementUpdateSchema):
     """Update existing FreightRateAgreement record fields."""
     svc = FreightRateAgreementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_freightrateagreement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FreightRateAgreement with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_importpermit(payload: ImportPermitCreateSchema):
 def update_importpermit(item_id: int, payload: ImportPermitUpdateSchema):
     """Update existing ImportPermit record fields."""
     svc = ImportPermitService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_importpermit(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ImportPermit with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_purchasereturn(payload: PurchaseReturnCreateSchema):
 def update_purchasereturn(item_id: int, payload: PurchaseReturnUpdateSchema):
     """Update existing PurchaseReturn record fields."""
     svc = PurchaseReturnService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_purchasereturn(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PurchaseReturn with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_paymentschedule(payload: PaymentScheduleCreateSchema):
 def update_paymentschedule(item_id: int, payload: PaymentScheduleUpdateSchema):
     """Update existing PaymentSchedule record fields."""
     svc = PaymentScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_paymentschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PaymentSchedule with ID {item_id} not found")
