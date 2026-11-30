@@ -88,7 +88,7 @@ def create_marketresearchreport(payload: MarketResearchReportCreateSchema):
 def update_marketresearchreport(item_id: int, payload: MarketResearchReportUpdateSchema):
     """Update existing MarketResearchReport record fields."""
     svc = MarketResearchReportService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_marketresearchreport(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MarketResearchReport with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_competitorproductbenchmark(payload: CompetitorProductBenchmarkCreateS
 def update_competitorproductbenchmark(item_id: int, payload: CompetitorProductBenchmarkUpdateSchema):
     """Update existing CompetitorProductBenchmark record fields."""
     svc = CompetitorProductBenchmarkService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_competitorproductbenchmark(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CompetitorProductBenchmark with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_swotanalysismatrix(payload: SWOTAnalysisMatrixCreateSchema):
 def update_swotanalysismatrix(item_id: int, payload: SWOTAnalysisMatrixUpdateSchema):
     """Update existing SWOTAnalysisMatrix record fields."""
     svc = SWOTAnalysisMatrixService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_swotanalysismatrix(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SWOTAnalysisMatrix with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_industrytrendsignal(payload: IndustryTrendSignalCreateSchema):
 def update_industrytrendsignal(item_id: int, payload: IndustryTrendSignalUpdateSchema):
     """Update existing IndustryTrendSignal record fields."""
     svc = IndustryTrendSignalService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_industrytrendsignal(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"IndustryTrendSignal with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_patentlandscapestudy(payload: PatentLandscapeStudyCreateSchema):
 def update_patentlandscapestudy(item_id: int, payload: PatentLandscapeStudyUpdateSchema):
     """Update existing PatentLandscapeStudy record fields."""
     svc = PatentLandscapeStudyService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_patentlandscapestudy(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PatentLandscapeStudy with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_pricingintelligencedata(payload: PricingIntelligenceDataCreateSchema)
 def update_pricingintelligencedata(item_id: int, payload: PricingIntelligenceDataUpdateSchema):
     """Update existing PricingIntelligenceData record fields."""
     svc = PricingIntelligenceDataService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_pricingintelligencedata(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PricingIntelligenceData with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_customerwinlossinterview(payload: CustomerWinLossInterviewCreateSchem
 def update_customerwinlossinterview(item_id: int, payload: CustomerWinLossInterviewUpdateSchema):
     """Update existing CustomerWinLossInterview record fields."""
     svc = CustomerWinLossInterviewService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customerwinlossinterview(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomerWinLossInterview with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_marketshareestimate(payload: MarketShareEstimateCreateSchema):
 def update_marketshareestimate(item_id: int, payload: MarketShareEstimateUpdateSchema):
     """Update existing MarketShareEstimate record fields."""
     svc = MarketShareEstimateService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_marketshareestimate(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MarketShareEstimate with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_strategicpartnershipopp(payload: StrategicPartnershipOppCreateSchema)
 def update_strategicpartnershipopp(item_id: int, payload: StrategicPartnershipOppUpdateSchema):
     """Update existing StrategicPartnershipOpp record fields."""
     svc = StrategicPartnershipOppService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_strategicpartnershipopp(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"StrategicPartnershipOpp with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_macroeconomicindicator(payload: MacroeconomicIndicatorCreateSchema):
 def update_macroeconomicindicator(item_id: int, payload: MacroeconomicIndicatorUpdateSchema):
     """Update existing MacroeconomicIndicator record fields."""
     svc = MacroeconomicIndicatorService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_macroeconomicindicator(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MacroeconomicIndicator with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_disruptivethreatalert(payload: DisruptiveThreatAlertCreateSchema):
 def update_disruptivethreatalert(item_id: int, payload: DisruptiveThreatAlertUpdateSchema):
     """Update existing DisruptiveThreatAlert record fields."""
     svc = DisruptiveThreatAlertService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_disruptivethreatalert(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DisruptiveThreatAlert with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_acquisitiontargetprofile(payload: AcquisitionTargetProfileCreateSchem
 def update_acquisitiontargetprofile(item_id: int, payload: AcquisitionTargetProfileUpdateSchema):
     """Update existing AcquisitionTargetProfile record fields."""
     svc = AcquisitionTargetProfileService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_acquisitiontargetprofile(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AcquisitionTargetProfile with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_brandperceptionindex(payload: BrandPerceptionIndexCreateSchema):
 def update_brandperceptionindex(item_id: int, payload: BrandPerceptionIndexUpdateSchema):
     """Update existing BrandPerceptionIndex record fields."""
     svc = BrandPerceptionIndexService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_brandperceptionindex(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BrandPerceptionIndex with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_valuechainmapping(payload: ValueChainMappingCreateSchema):
 def update_valuechainmapping(item_id: int, payload: ValueChainMappingUpdateSchema):
     """Update existing ValueChainMapping record fields."""
     svc = ValueChainMappingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_valuechainmapping(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ValueChainMapping with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_scenariosimulationmodel(payload: ScenarioSimulationModelCreateSchema)
 def update_scenariosimulationmodel(item_id: int, payload: ScenarioSimulationModelUpdateSchema):
     """Update existing ScenarioSimulationModel record fields."""
     svc = ScenarioSimulationModelService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_scenariosimulationmodel(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ScenarioSimulationModel with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_executivebriefingbrief(payload: ExecutiveBriefingBriefCreateSchema):
 def update_executivebriefingbrief(item_id: int, payload: ExecutiveBriefingBriefUpdateSchema):
     """Update existing ExecutiveBriefingBrief record fields."""
     svc = ExecutiveBriefingBriefService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_executivebriefingbrief(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ExecutiveBriefingBrief with ID {item_id} not found")
