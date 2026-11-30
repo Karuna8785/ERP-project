@@ -88,7 +88,7 @@ def create_datapipelinedefinition(payload: DataPipelineDefinitionCreateSchema):
 def update_datapipelinedefinition(item_id: int, payload: DataPipelineDefinitionUpdateSchema):
     """Update existing DataPipelineDefinition record fields."""
     svc = DataPipelineDefinitionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_datapipelinedefinition(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DataPipelineDefinition with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_etljobexecutionrun(payload: ETLJobExecutionRunCreateSchema):
 def update_etljobexecutionrun(item_id: int, payload: ETLJobExecutionRunUpdateSchema):
     """Update existing ETLJobExecutionRun record fields."""
     svc = ETLJobExecutionRunService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_etljobexecutionrun(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ETLJobExecutionRun with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_datasourceconnection(payload: DataSourceConnectionCreateSchema):
 def update_datasourceconnection(item_id: int, payload: DataSourceConnectionUpdateSchema):
     """Update existing DataSourceConnection record fields."""
     svc = DataSourceConnectionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_datasourceconnection(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DataSourceConnection with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_datasinkdestination(payload: DataSinkDestinationCreateSchema):
 def update_datasinkdestination(item_id: int, payload: DataSinkDestinationUpdateSchema):
     """Update existing DataSinkDestination record fields."""
     svc = DataSinkDestinationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_datasinkdestination(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DataSinkDestination with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_schemaregistrycontract(payload: SchemaRegistryContractCreateSchema):
 def update_schemaregistrycontract(item_id: int, payload: SchemaRegistryContractUpdateSchema):
     """Update existing SchemaRegistryContract record fields."""
     svc = SchemaRegistryContractService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_schemaregistrycontract(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SchemaRegistryContract with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_partitioningstrategyrule(payload: PartitioningStrategyRuleCreateSchem
 def update_partitioningstrategyrule(item_id: int, payload: PartitioningStrategyRuleUpdateSchema):
     """Update existing PartitioningStrategyRule record fields."""
     svc = PartitioningStrategyRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_partitioningstrategyrule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PartitioningStrategyRule with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_dataqualitycheckrule(payload: DataQualityCheckRuleCreateSchema):
 def update_dataqualitycheckrule(item_id: int, payload: DataQualityCheckRuleUpdateSchema):
     """Update existing DataQualityCheckRule record fields."""
     svc = DataQualityCheckRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_dataqualitycheckrule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DataQualityCheckRule with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_transformationdataflow(payload: TransformationDataflowCreateSchema):
 def update_transformationdataflow(item_id: int, payload: TransformationDataflowUpdateSchema):
     """Update existing TransformationDataflow record fields."""
     svc = TransformationDataflowService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_transformationdataflow(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TransformationDataflow with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_incrementalsyncwatermark(payload: IncrementalSyncWatermarkCreateSchem
 def update_incrementalsyncwatermark(item_id: int, payload: IncrementalSyncWatermarkUpdateSchema):
     """Update existing IncrementalSyncWatermark record fields."""
     svc = IncrementalSyncWatermarkService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_incrementalsyncwatermark(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"IncrementalSyncWatermark with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_pipelinealertnotification(payload: PipelineAlertNotificationCreateSch
 def update_pipelinealertnotification(item_id: int, payload: PipelineAlertNotificationUpdateSchema):
     """Update existing PipelineAlertNotification record fields."""
     svc = PipelineAlertNotificationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_pipelinealertnotification(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PipelineAlertNotification with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_datalakestoragebucket(payload: DataLakeStorageBucketCreateSchema):
 def update_datalakestoragebucket(item_id: int, payload: DataLakeStorageBucketUpdateSchema):
     """Update existing DataLakeStorageBucket record fields."""
     svc = DataLakeStorageBucketService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_datalakestoragebucket(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DataLakeStorageBucket with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_columnmaskingpolicy(payload: ColumnMaskingPolicyCreateSchema):
 def update_columnmaskingpolicy(item_id: int, payload: ColumnMaskingPolicyUpdateSchema):
     """Update existing ColumnMaskingPolicy record fields."""
     svc = ColumnMaskingPolicyService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_columnmaskingpolicy(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ColumnMaskingPolicy with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_datalineageedge(payload: DataLineageEdgeCreateSchema):
 def update_datalineageedge(item_id: int, payload: DataLineageEdgeUpdateSchema):
     """Update existing DataLineageEdge record fields."""
     svc = DataLineageEdgeService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_datalineageedge(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DataLineageEdge with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_backfillexecutionjob(payload: BackfillExecutionJobCreateSchema):
 def update_backfillexecutionjob(item_id: int, payload: BackfillExecutionJobUpdateSchema):
     """Update existing BackfillExecutionJob record fields."""
     svc = BackfillExecutionJobService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_backfillexecutionjob(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BackfillExecutionJob with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_pipelinethroughputmetric(payload: PipelineThroughputMetricCreateSchem
 def update_pipelinethroughputmetric(item_id: int, payload: PipelineThroughputMetricUpdateSchema):
     """Update existing PipelineThroughputMetric record fields."""
     svc = PipelineThroughputMetricService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_pipelinethroughputmetric(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PipelineThroughputMetric with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_streamingtopicoffset(payload: StreamingTopicOffsetCreateSchema):
 def update_streamingtopicoffset(item_id: int, payload: StreamingTopicOffsetUpdateSchema):
     """Update existing StreamingTopicOffset record fields."""
     svc = StreamingTopicOffsetService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_streamingtopicoffset(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"StreamingTopicOffset with ID {item_id} not found")
