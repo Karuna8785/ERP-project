@@ -88,7 +88,7 @@ def create_useridentityprofile(payload: UserIdentityProfileCreateSchema):
 def update_useridentityprofile(item_id: int, payload: UserIdentityProfileUpdateSchema):
     """Update existing UserIdentityProfile record fields."""
     svc = UserIdentityProfileService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_useridentityprofile(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"UserIdentityProfile with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_directoryservicegroup(payload: DirectoryServiceGroupCreateSchema):
 def update_directoryservicegroup(item_id: int, payload: DirectoryServiceGroupUpdateSchema):
     """Update existing DirectoryServiceGroup record fields."""
     svc = DirectoryServiceGroupService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_directoryservicegroup(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DirectoryServiceGroup with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_ssoidentityprovider(payload: SSOIdentityProviderCreateSchema):
 def update_ssoidentityprovider(item_id: int, payload: SSOIdentityProviderUpdateSchema):
     """Update existing SSOIdentityProvider record fields."""
     svc = SSOIdentityProviderService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_ssoidentityprovider(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SSOIdentityProvider with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_samlmetadataconfig(payload: SAMLMetadataConfigCreateSchema):
 def update_samlmetadataconfig(item_id: int, payload: SAMLMetadataConfigUpdateSchema):
     """Update existing SAMLMetadataConfig record fields."""
     svc = SAMLMetadataConfigService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_samlmetadataconfig(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SAMLMetadataConfig with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_scimprovisioningrule(payload: SCIMProvisioningRuleCreateSchema):
 def update_scimprovisioningrule(item_id: int, payload: SCIMProvisioningRuleUpdateSchema):
     """Update existing SCIMProvisioningRule record fields."""
     svc = SCIMProvisioningRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_scimprovisioningrule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SCIMProvisioningRule with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_mfatokendevice(payload: MFATokenDeviceCreateSchema):
 def update_mfatokendevice(item_id: int, payload: MFATokenDeviceUpdateSchema):
     """Update existing MFATokenDevice record fields."""
     svc = MFATokenDeviceService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_mfatokendevice(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"MFATokenDevice with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_passwordpolicyrule(payload: PasswordPolicyRuleCreateSchema):
 def update_passwordpolicyrule(item_id: int, payload: PasswordPolicyRuleUpdateSchema):
     """Update existing PasswordPolicyRule record fields."""
     svc = PasswordPolicyRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_passwordpolicyrule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PasswordPolicyRule with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_sessiontokenregistry(payload: SessionTokenRegistryCreateSchema):
 def update_sessiontokenregistry(item_id: int, payload: SessionTokenRegistryUpdateSchema):
     """Update existing SessionTokenRegistry record fields."""
     svc = SessionTokenRegistryService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_sessiontokenregistry(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SessionTokenRegistry with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_roleassignmentscope(payload: RoleAssignmentScopeCreateSchema):
 def update_roleassignmentscope(item_id: int, payload: RoleAssignmentScopeUpdateSchema):
     """Update existing RoleAssignmentScope record fields."""
     svc = RoleAssignmentScopeService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_roleassignmentscope(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RoleAssignmentScope with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_emergencyaccountbreakglass(payload: EmergencyAccountBreakGlassCreateS
 def update_emergencyaccountbreakglass(item_id: int, payload: EmergencyAccountBreakGlassUpdateSchema):
     """Update existing EmergencyAccountBreakGlass record fields."""
     svc = EmergencyAccountBreakGlassService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_emergencyaccountbreakglass(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"EmergencyAccountBreakGlass with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_oauthclientapplication(payload: OAuthClientApplicationCreateSchema):
 def update_oauthclientapplication(item_id: int, payload: OAuthClientApplicationUpdateSchema):
     """Update existing OAuthClientApplication record fields."""
     svc = OAuthClientApplicationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_oauthclientapplication(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"OAuthClientApplication with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_userconsentrecord(payload: UserConsentRecordCreateSchema):
 def update_userconsentrecord(item_id: int, payload: UserConsentRecordUpdateSchema):
     """Update existing UserConsentRecord record fields."""
     svc = UserConsentRecordService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_userconsentrecord(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"UserConsentRecord with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_accessreviewattestation(payload: AccessReviewAttestationCreateSchema)
 def update_accessreviewattestation(item_id: int, payload: AccessReviewAttestationUpdateSchema):
     """Update existing AccessReviewAttestation record fields."""
     svc = AccessReviewAttestationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_accessreviewattestation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AccessReviewAttestation with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_authenticationauditlog(payload: AuthenticationAuditLogCreateSchema):
 def update_authenticationauditlog(item_id: int, payload: AuthenticationAuditLogUpdateSchema):
     """Update existing AuthenticationAuditLog record fields."""
     svc = AuthenticationAuditLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_authenticationauditlog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AuthenticationAuditLog with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_securitykeywebauthn(payload: SecurityKeyWebAuthnCreateSchema):
 def update_securitykeywebauthn(item_id: int, payload: SecurityKeyWebAuthnUpdateSchema):
     """Update existing SecurityKeyWebAuthn record fields."""
     svc = SecurityKeyWebAuthnService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_securitykeywebauthn(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SecurityKeyWebAuthn with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_tenantdomainmapping(payload: TenantDomainMappingCreateSchema):
 def update_tenantdomainmapping(item_id: int, payload: TenantDomainMappingUpdateSchema):
     """Update existing TenantDomainMapping record fields."""
     svc = TenantDomainMappingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_tenantdomainmapping(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"TenantDomainMapping with ID {item_id} not found")
