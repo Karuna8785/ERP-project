@@ -88,7 +88,7 @@ def create_equityplanscheme(payload: EquityPlanSchemeCreateSchema):
 def update_equityplanscheme(item_id: int, payload: EquityPlanSchemeUpdateSchema):
     """Update existing EquityPlanScheme record fields."""
     svc = EquityPlanSchemeService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_equityplanscheme(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"EquityPlanScheme with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_optiongrantagreement(payload: OptionGrantAgreementCreateSchema):
 def update_optiongrantagreement(item_id: int, payload: OptionGrantAgreementUpdateSchema):
     """Update existing OptionGrantAgreement record fields."""
     svc = OptionGrantAgreementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_optiongrantagreement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"OptionGrantAgreement with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_vestingschedulerule(payload: VestingScheduleRuleCreateSchema):
 def update_vestingschedulerule(item_id: int, payload: VestingScheduleRuleUpdateSchema):
     """Update existing VestingScheduleRule record fields."""
     svc = VestingScheduleRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_vestingschedulerule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"VestingScheduleRule with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_exercisenoticeorder(payload: ExerciseNoticeOrderCreateSchema):
 def update_exercisenoticeorder(item_id: int, payload: ExerciseNoticeOrderUpdateSchema):
     """Update existing ExerciseNoticeOrder record fields."""
     svc = ExerciseNoticeOrderService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_exercisenoticeorder(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ExerciseNoticeOrder with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_captableshareholder(payload: CapTableShareholderCreateSchema):
 def update_captableshareholder(item_id: int, payload: CapTableShareholderUpdateSchema):
     """Update existing CapTableShareholder record fields."""
     svc = CapTableShareholderService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_captableshareholder(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CapTableShareholder with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_sharerepurchasebuyback(payload: ShareRepurchaseBuybackCreateSchema):
 def update_sharerepurchasebuyback(item_id: int, payload: ShareRepurchaseBuybackUpdateSchema):
     """Update existing ShareRepurchaseBuyback record fields."""
     svc = ShareRepurchaseBuybackService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_sharerepurchasebuyback(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ShareRepurchaseBuyback with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_annualbonuspool(payload: AnnualBonusPoolCreateSchema):
 def update_annualbonuspool(item_id: int, payload: AnnualBonusPoolUpdateSchema):
     """Update existing AnnualBonusPool record fields."""
     svc = AnnualBonusPoolService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_annualbonuspool(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AnnualBonusPool with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_longtermincentiveplan(payload: LongTermIncentivePlanCreateSchema):
 def update_longtermincentiveplan(item_id: int, payload: LongTermIncentivePlanUpdateSchema):
     """Update existing LongTermIncentivePlan record fields."""
     svc = LongTermIncentivePlanService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_longtermincentiveplan(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LongTermIncentivePlan with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_salarybenchmarksurvey(payload: SalaryBenchmarkSurveyCreateSchema):
 def update_salarybenchmarksurvey(item_id: int, payload: SalaryBenchmarkSurveyUpdateSchema):
     """Update existing SalaryBenchmarkSurvey record fields."""
     svc = SalaryBenchmarkSurveyService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_salarybenchmarksurvey(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SalaryBenchmarkSurvey with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_fairmarketvaluation409a(payload: FairMarketValuation409ACreateSchema)
 def update_fairmarketvaluation409a(item_id: int, payload: FairMarketValuation409AUpdateSchema):
     """Update existing FairMarketValuation409A record fields."""
     svc = FairMarketValuation409AService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_fairmarketvaluation409a(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FairMarketValuation409A with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_dividendsdistribution(payload: DividendsDistributionCreateSchema):
 def update_dividendsdistribution(item_id: int, payload: DividendsDistributionUpdateSchema):
     """Update existing DividendsDistribution record fields."""
     svc = DividendsDistributionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_dividendsdistribution(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DividendsDistribution with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_stockoptioncancellation(payload: StockOptionCancellationCreateSchema)
 def update_stockoptioncancellation(item_id: int, payload: StockOptionCancellationUpdateSchema):
     """Update existing StockOptionCancellation record fields."""
     svc = StockOptionCancellationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_stockoptioncancellation(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"StockOptionCancellation with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_form16statutoryfiling(payload: Form16StatutoryFilingCreateSchema):
 def update_form16statutoryfiling(item_id: int, payload: Form16StatutoryFilingUpdateSchema):
     """Update existing Form16StatutoryFiling record fields."""
     svc = Form16StatutoryFilingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_form16statutoryfiling(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"Form16StatutoryFiling with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_executiveperformancescore(payload: ExecutivePerformanceScoreCreateSch
 def update_executiveperformancescore(item_id: int, payload: ExecutivePerformanceScoreUpdateSchema):
     """Update existing ExecutivePerformanceScore record fields."""
     svc = ExecutivePerformanceScoreService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_executiveperformancescore(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ExecutivePerformanceScore with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_equityclawbackrule(payload: EquityClawbackRuleCreateSchema):
 def update_equityclawbackrule(item_id: int, payload: EquityClawbackRuleUpdateSchema):
     """Update existing EquityClawbackRule record fields."""
     svc = EquityClawbackRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_equityclawbackrule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"EquityClawbackRule with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_secondarysalewindow(payload: SecondarySaleWindowCreateSchema):
 def update_secondarysalewindow(item_id: int, payload: SecondarySaleWindowUpdateSchema):
     """Update existing SecondarySaleWindow record fields."""
     svc = SecondarySaleWindowService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_secondarysalewindow(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SecondarySaleWindow with ID {item_id} not found")
