@@ -88,7 +88,7 @@ def create_legalmattercase(payload: LegalMatterCaseCreateSchema):
 def update_legalmattercase(item_id: int, payload: LegalMatterCaseUpdateSchema):
     """Update existing LegalMatterCase record fields."""
     svc = LegalMatterCaseService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_legalmattercase(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LegalMatterCase with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_litigationdocket(payload: LitigationDocketCreateSchema):
 def update_litigationdocket(item_id: int, payload: LitigationDocketUpdateSchema):
     """Update existing LitigationDocket record fields."""
     svc = LitigationDocketService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_litigationdocket(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LitigationDocket with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_outsidecounselbilling(payload: OutsideCounselBillingCreateSchema):
 def update_outsidecounselbilling(item_id: int, payload: OutsideCounselBillingUpdateSchema):
     """Update existing OutsideCounselBilling record fields."""
     svc = OutsideCounselBillingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_outsidecounselbilling(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"OutsideCounselBilling with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_legalholdorder(payload: LegalHoldOrderCreateSchema):
 def update_legalholdorder(item_id: int, payload: LegalHoldOrderUpdateSchema):
     """Update existing LegalHoldOrder record fields."""
     svc = LegalHoldOrderService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_legalholdorder(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LegalHoldOrder with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_discoveryrequestesi(payload: DiscoveryRequestEsiCreateSchema):
 def update_discoveryrequestesi(item_id: int, payload: DiscoveryRequestEsiUpdateSchema):
     """Update existing DiscoveryRequestEsi record fields."""
     svc = DiscoveryRequestEsiService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_discoveryrequestesi(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DiscoveryRequestEsi with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_depositionschedule(payload: DepositionScheduleCreateSchema):
 def update_depositionschedule(item_id: int, payload: DepositionScheduleUpdateSchema):
     """Update existing DepositionSchedule record fields."""
     svc = DepositionScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_depositionschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DepositionSchedule with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_subpoenaresponse(payload: SubpoenaResponseCreateSchema):
 def update_subpoenaresponse(item_id: int, payload: SubpoenaResponseUpdateSchema):
     """Update existing SubpoenaResponse record fields."""
     svc = SubpoenaResponseService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_subpoenaresponse(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SubpoenaResponse with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_settlementagreement(payload: SettlementAgreementCreateSchema):
 def update_settlementagreement(item_id: int, payload: SettlementAgreementUpdateSchema):
     """Update existing SettlementAgreement record fields."""
     svc = SettlementAgreementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_settlementagreement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SettlementAgreement with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_regulatoryinquirycase(payload: RegulatoryInquiryCaseCreateSchema):
 def update_regulatoryinquirycase(item_id: int, payload: RegulatoryInquiryCaseUpdateSchema):
     """Update existing RegulatoryInquiryCase record fields."""
     svc = RegulatoryInquiryCaseService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_regulatoryinquirycase(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RegulatoryInquiryCase with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_courtfilingdoc(payload: CourtFilingDocCreateSchema):
 def update_courtfilingdoc(item_id: int, payload: CourtFilingDocUpdateSchema):
     """Update existing CourtFilingDoc record fields."""
     svc = CourtFilingDocService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_courtfilingdoc(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CourtFilingDoc with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_legalbudgetforecast(payload: LegalBudgetForecastCreateSchema):
 def update_legalbudgetforecast(item_id: int, payload: LegalBudgetForecastUpdateSchema):
     """Update existing LegalBudgetForecast record fields."""
     svc = LegalBudgetForecastService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_legalbudgetforecast(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LegalBudgetForecast with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_legalspendinvoice(payload: LegalSpendInvoiceCreateSchema):
 def update_legalspendinvoice(item_id: int, payload: LegalSpendInvoiceUpdateSchema):
     """Update existing LegalSpendInvoice record fields."""
     svc = LegalSpendInvoiceService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_legalspendinvoice(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LegalSpendInvoice with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_expertwitnessretainer(payload: ExpertWitnessRetainerCreateSchema):
 def update_expertwitnessretainer(item_id: int, payload: ExpertWitnessRetainerUpdateSchema):
     """Update existing ExpertWitnessRetainer record fields."""
     svc = ExpertWitnessRetainerService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_expertwitnessretainer(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ExpertWitnessRetainer with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_privilegelogdocument(payload: PrivilegeLogDocumentCreateSchema):
 def update_privilegelogdocument(item_id: int, payload: PrivilegeLogDocumentUpdateSchema):
     """Update existing PrivilegeLogDocument record fields."""
     svc = PrivilegeLogDocumentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_privilegelogdocument(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PrivilegeLogDocument with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_arbitrationproceeding(payload: ArbitrationProceedingCreateSchema):
 def update_arbitrationproceeding(item_id: int, payload: ArbitrationProceedingUpdateSchema):
     """Update existing ArbitrationProceeding record fields."""
     svc = ArbitrationProceedingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_arbitrationproceeding(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ArbitrationProceeding with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_corporateresolution(payload: CorporateResolutionCreateSchema):
 def update_corporateresolution(item_id: int, payload: CorporateResolutionUpdateSchema):
     """Update existing CorporateResolution record fields."""
     svc = CorporateResolutionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_corporateresolution(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CorporateResolution with ID {item_id} not found")
