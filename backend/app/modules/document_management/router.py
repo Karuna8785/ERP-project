@@ -88,7 +88,7 @@ def create_documentfolder(payload: DocumentFolderCreateSchema):
 def update_documentfolder(item_id: int, payload: DocumentFolderUpdateSchema):
     """Update existing DocumentFolder record fields."""
     svc = DocumentFolderService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_documentfolder(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DocumentFolder with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_documentfile(payload: DocumentFileCreateSchema):
 def update_documentfile(item_id: int, payload: DocumentFileUpdateSchema):
     """Update existing DocumentFile record fields."""
     svc = DocumentFileService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_documentfile(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DocumentFile with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_documentversion(payload: DocumentVersionCreateSchema):
 def update_documentversion(item_id: int, payload: DocumentVersionUpdateSchema):
     """Update existing DocumentVersion record fields."""
     svc = DocumentVersionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_documentversion(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DocumentVersion with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_documentmetadataschema(payload: DocumentMetadataSchemaCreateSchema):
 def update_documentmetadataschema(item_id: int, payload: DocumentMetadataSchemaUpdateSchema):
     """Update existing DocumentMetadataSchema record fields."""
     svc = DocumentMetadataSchemaService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_documentmetadataschema(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DocumentMetadataSchema with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_accesscontrolacl(payload: AccessControlACLCreateSchema):
 def update_accesscontrolacl(item_id: int, payload: AccessControlACLUpdateSchema):
     """Update existing AccessControlACL record fields."""
     svc = AccessControlACLService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_accesscontrolacl(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AccessControlACL with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_documenttagtaxonomy(payload: DocumentTagTaxonomyCreateSchema):
 def update_documenttagtaxonomy(item_id: int, payload: DocumentTagTaxonomyUpdateSchema):
     """Update existing DocumentTagTaxonomy record fields."""
     svc = DocumentTagTaxonomyService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_documenttagtaxonomy(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DocumentTagTaxonomy with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_ocrtextextraction(payload: OCRTextExtractionCreateSchema):
 def update_ocrtextextraction(item_id: int, payload: OCRTextExtractionUpdateSchema):
     """Update existing OCRTextExtraction record fields."""
     svc = OCRTextExtractionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_ocrtextextraction(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"OCRTextExtraction with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_documentsignaturerequest(payload: DocumentSignatureRequestCreateSchem
 def update_documentsignaturerequest(item_id: int, payload: DocumentSignatureRequestUpdateSchema):
     """Update existing DocumentSignatureRequest record fields."""
     svc = DocumentSignatureRequestService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_documentsignaturerequest(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DocumentSignatureRequest with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_auditlogdocument(payload: AuditLogDocumentCreateSchema):
 def update_auditlogdocument(item_id: int, payload: AuditLogDocumentUpdateSchema):
     """Update existing AuditLogDocument record fields."""
     svc = AuditLogDocumentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_auditlogdocument(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AuditLogDocument with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_retentionschedulepolicy(payload: RetentionSchedulePolicyCreateSchema)
 def update_retentionschedulepolicy(item_id: int, payload: RetentionSchedulePolicyUpdateSchema):
     """Update existing RetentionSchedulePolicy record fields."""
     svc = RetentionSchedulePolicyService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_retentionschedulepolicy(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RetentionSchedulePolicy with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_legalholdnotice(payload: LegalHoldNoticeCreateSchema):
 def update_legalholdnotice(item_id: int, payload: LegalHoldNoticeUpdateSchema):
     """Update existing LegalHoldNotice record fields."""
     svc = LegalHoldNoticeService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_legalholdnotice(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LegalHoldNotice with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_archivalvault(payload: ArchivalVaultCreateSchema):
 def update_archivalvault(item_id: int, payload: ArchivalVaultUpdateSchema):
     """Update existing ArchivalVault record fields."""
     svc = ArchivalVaultService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_archivalvault(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ArchivalVault with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_documentsharelink(payload: DocumentShareLinkCreateSchema):
 def update_documentsharelink(item_id: int, payload: DocumentShareLinkUpdateSchema):
     """Update existing DocumentShareLink record fields."""
     svc = DocumentShareLinkService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_documentsharelink(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DocumentShareLink with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_watermarktemplate(payload: WatermarkTemplateCreateSchema):
 def update_watermarktemplate(item_id: int, payload: WatermarkTemplateUpdateSchema):
     """Update existing WatermarkTemplate record fields."""
     svc = WatermarkTemplateService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_watermarktemplate(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"WatermarkTemplate with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_approvalsignoffflow(payload: ApprovalSignoffFlowCreateSchema):
 def update_approvalsignoffflow(item_id: int, payload: ApprovalSignoffFlowUpdateSchema):
     """Update existing ApprovalSignoffFlow record fields."""
     svc = ApprovalSignoffFlowService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_approvalsignoffflow(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ApprovalSignoffFlow with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_batchscanningjob(payload: BatchScanningJobCreateSchema):
 def update_batchscanningjob(item_id: int, payload: BatchScanningJobUpdateSchema):
     """Update existing BatchScanningJob record fields."""
     svc = BatchScanningJobService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_batchscanningjob(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"BatchScanningJob with ID {item_id} not found")
