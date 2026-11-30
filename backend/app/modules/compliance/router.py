@@ -88,7 +88,7 @@ def create_auditfinding(payload: AuditFindingCreateSchema):
 def update_auditfinding(item_id: int, payload: AuditFindingUpdateSchema):
     """Update existing AuditFinding record fields."""
     svc = AuditFindingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_auditfinding(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AuditFinding with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_riskregister(payload: RiskRegisterCreateSchema):
 def update_riskregister(item_id: int, payload: RiskRegisterUpdateSchema):
     """Update existing RiskRegister record fields."""
     svc = RiskRegisterService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_riskregister(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RiskRegister with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_controlactivity(payload: ControlActivityCreateSchema):
 def update_controlactivity(item_id: int, payload: ControlActivityUpdateSchema):
     """Update existing ControlActivity record fields."""
     svc = ControlActivityService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_controlactivity(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ControlActivity with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_compliancepolicy(payload: CompliancePolicyCreateSchema):
 def update_compliancepolicy(item_id: int, payload: CompliancePolicyUpdateSchema):
     """Update existing CompliancePolicy record fields."""
     svc = CompliancePolicyService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_compliancepolicy(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CompliancePolicy with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_accessreview(payload: AccessReviewCreateSchema):
 def update_accessreview(item_id: int, payload: AccessReviewUpdateSchema):
     """Update existing AccessReview record fields."""
     svc = AccessReviewService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_accessreview(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AccessReview with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_dataretentionschedule(payload: DataRetentionScheduleCreateSchema):
 def update_dataretentionschedule(item_id: int, payload: DataRetentionScheduleUpdateSchema):
     """Update existing DataRetentionSchedule record fields."""
     svc = DataRetentionScheduleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_dataretentionschedule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DataRetentionSchedule with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_gdprrequest(payload: GDPRRequestCreateSchema):
 def update_gdprrequest(item_id: int, payload: GDPRRequestUpdateSchema):
     """Update existing GDPRRequest record fields."""
     svc = GDPRRequestService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_gdprrequest(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"GDPRRequest with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_soxcontrol(payload: SOXControlCreateSchema):
 def update_soxcontrol(item_id: int, payload: SOXControlUpdateSchema):
     """Update existing SOXControl record fields."""
     svc = SOXControlService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_soxcontrol(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SOXControl with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_isorequirement(payload: ISORequirementCreateSchema):
 def update_isorequirement(item_id: int, payload: ISORequirementUpdateSchema):
     """Update existing ISORequirement record fields."""
     svc = ISORequirementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_isorequirement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ISORequirement with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_vendorassessment(payload: VendorAssessmentCreateSchema):
 def update_vendorassessment(item_id: int, payload: VendorAssessmentUpdateSchema):
     """Update existing VendorAssessment record fields."""
     svc = VendorAssessmentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_vendorassessment(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"VendorAssessment with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_policyacknowledgement(payload: PolicyAcknowledgementCreateSchema):
 def update_policyacknowledgement(item_id: int, payload: PolicyAcknowledgementUpdateSchema):
     """Update existing PolicyAcknowledgement record fields."""
     svc = PolicyAcknowledgementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_policyacknowledgement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PolicyAcknowledgement with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_whistleblowerreport(payload: WhistleblowerReportCreateSchema):
 def update_whistleblowerreport(item_id: int, payload: WhistleblowerReportUpdateSchema):
     """Update existing WhistleblowerReport record fields."""
     svc = WhistleblowerReportService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_whistleblowerreport(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"WhistleblowerReport with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_securityincident(payload: SecurityIncidentCreateSchema):
 def update_securityincident(item_id: int, payload: SecurityIncidentUpdateSchema):
     """Update existing SecurityIncident record fields."""
     svc = SecurityIncidentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_securityincident(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SecurityIncident with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_correctiveaction(payload: CorrectiveActionCreateSchema):
 def update_correctiveaction(item_id: int, payload: CorrectiveActionUpdateSchema):
     """Update existing CorrectiveAction record fields."""
     svc = CorrectiveActionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_correctiveaction(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CorrectiveAction with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_evidenceattachment(payload: EvidenceAttachmentCreateSchema):
 def update_evidenceattachment(item_id: int, payload: EvidenceAttachmentUpdateSchema):
     """Update existing EvidenceAttachment record fields."""
     svc = EvidenceAttachmentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_evidenceattachment(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"EvidenceAttachment with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_regulatoryfiling(payload: RegulatoryFilingCreateSchema):
 def update_regulatoryfiling(item_id: int, payload: RegulatoryFilingUpdateSchema):
     """Update existing RegulatoryFiling record fields."""
     svc = RegulatoryFilingService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_regulatoryfiling(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RegulatoryFiling with ID {item_id} not found")
