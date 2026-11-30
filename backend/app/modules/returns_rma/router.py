@@ -88,7 +88,7 @@ def create_returnmerchandiseauth(payload: ReturnMerchandiseAuthCreateSchema):
 def update_returnmerchandiseauth(item_id: int, payload: ReturnMerchandiseAuthUpdateSchema):
     """Update existing ReturnMerchandiseAuth record fields."""
     svc = ReturnMerchandiseAuthService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_returnmerchandiseauth(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ReturnMerchandiseAuth with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_receivinginspectionqa(payload: ReceivingInspectionQACreateSchema):
 def update_receivinginspectionqa(item_id: int, payload: ReceivingInspectionQAUpdateSchema):
     """Update existing ReceivingInspectionQA record fields."""
     svc = ReceivingInspectionQAService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_receivinginspectionqa(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ReceivingInspectionQA with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_restockingfeerule(payload: RestockingFeeRuleCreateSchema):
 def update_restockingfeerule(item_id: int, payload: RestockingFeeRuleUpdateSchema):
     """Update existing RestockingFeeRule record fields."""
     svc = RestockingFeeRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_restockingfeerule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RestockingFeeRule with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_customerrefundcreditnote(payload: CustomerRefundCreditNoteCreateSchem
 def update_customerrefundcreditnote(item_id: int, payload: CustomerRefundCreditNoteUpdateSchema):
     """Update existing CustomerRefundCreditNote record fields."""
     svc = CustomerRefundCreditNoteService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customerrefundcreditnote(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomerRefundCreditNote with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_quarantinedisposition(payload: QuarantineDispositionCreateSchema):
 def update_quarantinedisposition(item_id: int, payload: QuarantineDispositionUpdateSchema):
     """Update existing QuarantineDisposition record fields."""
     svc = QuarantineDispositionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_quarantinedisposition(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"QuarantineDisposition with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_warrantyverification(payload: WarrantyVerificationCreateSchema):
 def update_warrantyverification(item_id: int, payload: WarrantyVerificationUpdateSchema):
     """Update existing WarrantyVerification record fields."""
     svc = WarrantyVerificationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_warrantyverification(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"WarrantyVerification with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_refurbishmentworkorder(payload: RefurbishmentWorkOrderCreateSchema):
 def update_refurbishmentworkorder(item_id: int, payload: RefurbishmentWorkOrderUpdateSchema):
     """Update existing RefurbishmentWorkOrder record fields."""
     svc = RefurbishmentWorkOrderService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_refurbishmentworkorder(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RefurbishmentWorkOrder with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_scrapauthorization(payload: ScrapAuthorizationCreateSchema):
 def update_scrapauthorization(item_id: int, payload: ScrapAuthorizationUpdateSchema):
     """Update existing ScrapAuthorization record fields."""
     svc = ScrapAuthorizationService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_scrapauthorization(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ScrapAuthorization with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_carrierreturnwaybill(payload: CarrierReturnWaybillCreateSchema):
 def update_carrierreturnwaybill(item_id: int, payload: CarrierReturnWaybillUpdateSchema):
     """Update existing CarrierReturnWaybill record fields."""
     svc = CarrierReturnWaybillService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_carrierreturnwaybill(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CarrierReturnWaybill with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_customerreturnreason(payload: CustomerReturnReasonCreateSchema):
 def update_customerreturnreason(item_id: int, payload: CustomerReturnReasonUpdateSchema):
     """Update existing CustomerReturnReason record fields."""
     svc = CustomerReturnReasonService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customerreturnreason(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomerReturnReason with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_replacementshipment(payload: ReplacementShipmentCreateSchema):
 def update_replacementshipment(item_id: int, payload: ReplacementShipmentUpdateSchema):
     """Update existing ReplacementShipment record fields."""
     svc = ReplacementShipmentService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_replacementshipment(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ReplacementShipment with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_returnanalyticsmetric(payload: ReturnAnalyticsMetricCreateSchema):
 def update_returnanalyticsmetric(item_id: int, payload: ReturnAnalyticsMetricUpdateSchema):
     """Update existing ReturnAnalyticsMetric record fields."""
     svc = ReturnAnalyticsMetricService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_returnanalyticsmetric(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ReturnAnalyticsMetric with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_vendorchargebackclaim(payload: VendorChargebackClaimCreateSchema):
 def update_vendorchargebackclaim(item_id: int, payload: VendorChargebackClaimUpdateSchema):
     """Update existing VendorChargebackClaim record fields."""
     svc = VendorChargebackClaimService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_vendorchargebackclaim(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"VendorChargebackClaim with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_packagingconditionlog(payload: PackagingConditionLogCreateSchema):
 def update_packagingconditionlog(item_id: int, payload: PackagingConditionLogUpdateSchema):
     """Update existing PackagingConditionLog record fields."""
     svc = PackagingConditionLogService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_packagingconditionlog(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PackagingConditionLog with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_returnpolicyrule(payload: ReturnPolicyRuleCreateSchema):
 def update_returnpolicyrule(item_id: int, payload: ReturnPolicyRuleUpdateSchema):
     """Update existing ReturnPolicyRule record fields."""
     svc = ReturnPolicyRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_returnpolicyrule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ReturnPolicyRule with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_depotrepairstatus(payload: DepotRepairStatusCreateSchema):
 def update_depotrepairstatus(item_id: int, payload: DepotRepairStatusUpdateSchema):
     """Update existing DepotRepairStatus record fields."""
     svc = DepotRepairStatusService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_depotrepairstatus(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DepotRepairStatus with ID {item_id} not found")
