@@ -88,7 +88,7 @@ def create_customerportalaccount(payload: CustomerPortalAccountCreateSchema):
 def update_customerportalaccount(item_id: int, payload: CustomerPortalAccountUpdateSchema):
     """Update existing CustomerPortalAccount record fields."""
     svc = CustomerPortalAccountService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_customerportalaccount(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CustomerPortalAccount with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_selfserviceorder(payload: SelfServiceOrderCreateSchema):
 def update_selfserviceorder(item_id: int, payload: SelfServiceOrderUpdateSchema):
     """Update existing SelfServiceOrder record fields."""
     svc = SelfServiceOrderService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_selfserviceorder(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SelfServiceOrder with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_portalinvoiceview(payload: PortalInvoiceViewCreateSchema):
 def update_portalinvoiceview(item_id: int, payload: PortalInvoiceViewUpdateSchema):
     """Update existing PortalInvoiceView record fields."""
     svc = PortalInvoiceViewService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_portalinvoiceview(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PortalInvoiceView with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_statementofaccountrequest(payload: StatementOfAccountRequestCreateSch
 def update_statementofaccountrequest(item_id: int, payload: StatementOfAccountRequestUpdateSchema):
     """Update existing StatementOfAccountRequest record fields."""
     svc = StatementOfAccountRequestService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_statementofaccountrequest(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"StatementOfAccountRequest with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_onlinepaymenttransaction(payload: OnlinePaymentTransactionCreateSchem
 def update_onlinepaymenttransaction(item_id: int, payload: OnlinePaymentTransactionUpdateSchema):
     """Update existing OnlinePaymentTransaction record fields."""
     svc = OnlinePaymentTransactionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_onlinepaymenttransaction(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"OnlinePaymentTransaction with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_supportticketsubmission(payload: SupportTicketSubmissionCreateSchema)
 def update_supportticketsubmission(item_id: int, payload: SupportTicketSubmissionUpdateSchema):
     """Update existing SupportTicketSubmission record fields."""
     svc = SupportTicketSubmissionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_supportticketsubmission(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SupportTicketSubmission with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_productcatalogbrowser(payload: ProductCatalogBrowserCreateSchema):
 def update_productcatalogbrowser(item_id: int, payload: ProductCatalogBrowserUpdateSchema):
     """Update existing ProductCatalogBrowser record fields."""
     svc = ProductCatalogBrowserService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_productcatalogbrowser(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ProductCatalogBrowser with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_savedordertemplate(payload: SavedOrderTemplateCreateSchema):
 def update_savedordertemplate(item_id: int, payload: SavedOrderTemplateUpdateSchema):
     """Update existing SavedOrderTemplate record fields."""
     svc = SavedOrderTemplateService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_savedordertemplate(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SavedOrderTemplate with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_pricequoterequest(payload: PriceQuoteRequestCreateSchema):
 def update_pricequoterequest(item_id: int, payload: PriceQuoteRequestUpdateSchema):
     """Update existing PriceQuoteRequest record fields."""
     svc = PriceQuoteRequestService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_pricequoterequest(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"PriceQuoteRequest with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_shipmenttrackinglookup(payload: ShipmentTrackingLookupCreateSchema):
 def update_shipmenttrackinglookup(item_id: int, payload: ShipmentTrackingLookupUpdateSchema):
     """Update existing ShipmentTrackingLookup record fields."""
     svc = ShipmentTrackingLookupService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_shipmenttrackinglookup(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ShipmentTrackingLookup with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_documentdownloadhistory(payload: DocumentDownloadHistoryCreateSchema)
 def update_documentdownloadhistory(item_id: int, payload: DocumentDownloadHistoryUpdateSchema):
     """Update existing DocumentDownloadHistory record fields."""
     svc = DocumentDownloadHistoryService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_documentdownloadhistory(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"DocumentDownloadHistory with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_returnrmarequest(payload: ReturnRMARequestCreateSchema):
 def update_returnrmarequest(item_id: int, payload: ReturnRMARequestUpdateSchema):
     """Update existing ReturnRMARequest record fields."""
     svc = ReturnRMARequestService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_returnrmarequest(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ReturnRMARequest with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_feedbackreviewsubmission(payload: FeedbackReviewSubmissionCreateSchem
 def update_feedbackreviewsubmission(item_id: int, payload: FeedbackReviewSubmissionUpdateSchema):
     """Update existing FeedbackReviewSubmission record fields."""
     svc = FeedbackReviewSubmissionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_feedbackreviewsubmission(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FeedbackReviewSubmission with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_loyaltyrewardredemption(payload: LoyaltyRewardRedemptionCreateSchema)
 def update_loyaltyrewardredemption(item_id: int, payload: LoyaltyRewardRedemptionUpdateSchema):
     """Update existing LoyaltyRewardRedemption record fields."""
     svc = LoyaltyRewardRedemptionService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_loyaltyrewardredemption(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"LoyaltyRewardRedemption with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_accountmanagercontact(payload: AccountManagerContactCreateSchema):
 def update_accountmanagercontact(item_id: int, payload: AccountManagerContactUpdateSchema):
     """Update existing AccountManagerContact record fields."""
     svc = AccountManagerContactService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_accountmanagercontact(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"AccountManagerContact with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_subscriptionselfmanagement(payload: SubscriptionSelfManagementCreateS
 def update_subscriptionselfmanagement(item_id: int, payload: SubscriptionSelfManagementUpdateSchema):
     """Update existing SubscriptionSelfManagement record fields."""
     svc = SubscriptionSelfManagementService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_subscriptionselfmanagement(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SubscriptionSelfManagement with ID {item_id} not found")
