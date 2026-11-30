@@ -88,7 +88,7 @@ def create_servicecatalogitem(payload: ServiceCatalogItemCreateSchema):
 def update_servicecatalogitem(item_id: int, payload: ServiceCatalogItemUpdateSchema):
     """Update existing ServiceCatalogItem record fields."""
     svc = ServiceCatalogItemService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_servicecatalogitem(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ServiceCatalogItem with ID {item_id} not found")
@@ -155,7 +155,7 @@ def create_servicecategorygroup(payload: ServiceCategoryGroupCreateSchema):
 def update_servicecategorygroup(item_id: int, payload: ServiceCategoryGroupUpdateSchema):
     """Update existing ServiceCategoryGroup record fields."""
     svc = ServiceCategoryGroupService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_servicecategorygroup(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ServiceCategoryGroup with ID {item_id} not found")
@@ -222,7 +222,7 @@ def create_serviceorderrequest(payload: ServiceOrderRequestCreateSchema):
 def update_serviceorderrequest(item_id: int, payload: ServiceOrderRequestUpdateSchema):
     """Update existing ServiceOrderRequest record fields."""
     svc = ServiceOrderRequestService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_serviceorderrequest(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ServiceOrderRequest with ID {item_id} not found")
@@ -289,7 +289,7 @@ def create_approvalhierarchypath(payload: ApprovalHierarchyPathCreateSchema):
 def update_approvalhierarchypath(item_id: int, payload: ApprovalHierarchyPathUpdateSchema):
     """Update existing ApprovalHierarchyPath record fields."""
     svc = ApprovalHierarchyPathService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_approvalhierarchypath(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ApprovalHierarchyPath with ID {item_id} not found")
@@ -356,7 +356,7 @@ def create_fulfillmenttaskstep(payload: FulfillmentTaskStepCreateSchema):
 def update_fulfillmenttaskstep(item_id: int, payload: FulfillmentTaskStepUpdateSchema):
     """Update existing FulfillmentTaskStep record fields."""
     svc = FulfillmentTaskStepService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_fulfillmenttaskstep(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"FulfillmentTaskStep with ID {item_id} not found")
@@ -423,7 +423,7 @@ def create_slacommitmenttarget(payload: SLACommitmentTargetCreateSchema):
 def update_slacommitmenttarget(item_id: int, payload: SLACommitmentTargetUpdateSchema):
     """Update existing SLACommitmentTarget record fields."""
     svc = SLACommitmentTargetService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_slacommitmenttarget(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SLACommitmentTarget with ID {item_id} not found")
@@ -490,7 +490,7 @@ def create_hardwareprovisioningorder(payload: HardwareProvisioningOrderCreateSch
 def update_hardwareprovisioningorder(item_id: int, payload: HardwareProvisioningOrderUpdateSchema):
     """Update existing HardwareProvisioningOrder record fields."""
     svc = HardwareProvisioningOrderService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_hardwareprovisioningorder(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"HardwareProvisioningOrder with ID {item_id} not found")
@@ -557,7 +557,7 @@ def create_softwarelicenserequest(payload: SoftwareLicenseRequestCreateSchema):
 def update_softwarelicenserequest(item_id: int, payload: SoftwareLicenseRequestUpdateSchema):
     """Update existing SoftwareLicenseRequest record fields."""
     svc = SoftwareLicenseRequestService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_softwarelicenserequest(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"SoftwareLicenseRequest with ID {item_id} not found")
@@ -624,7 +624,7 @@ def create_cloudresourcequota(payload: CloudResourceQuotaCreateSchema):
 def update_cloudresourcequota(item_id: int, payload: CloudResourceQuotaUpdateSchema):
     """Update existing CloudResourceQuota record fields."""
     svc = CloudResourceQuotaService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_cloudresourcequota(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CloudResourceQuota with ID {item_id} not found")
@@ -691,7 +691,7 @@ def create_employeeaccessrequest(payload: EmployeeAccessRequestCreateSchema):
 def update_employeeaccessrequest(item_id: int, payload: EmployeeAccessRequestUpdateSchema):
     """Update existing EmployeeAccessRequest record fields."""
     svc = EmployeeAccessRequestService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_employeeaccessrequest(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"EmployeeAccessRequest with ID {item_id} not found")
@@ -758,7 +758,7 @@ def create_costcenterchargeback(payload: CostCenterChargebackCreateSchema):
 def update_costcenterchargeback(item_id: int, payload: CostCenterChargebackUpdateSchema):
     """Update existing CostCenterChargeback record fields."""
     svc = CostCenterChargebackService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_costcenterchargeback(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CostCenterChargeback with ID {item_id} not found")
@@ -825,7 +825,7 @@ def create_servicedeskticketlink(payload: ServiceDeskTicketLinkCreateSchema):
 def update_servicedeskticketlink(item_id: int, payload: ServiceDeskTicketLinkUpdateSchema):
     """Update existing ServiceDeskTicketLink record fields."""
     svc = ServiceDeskTicketLinkService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_servicedeskticketlink(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"ServiceDeskTicketLink with ID {item_id} not found")
@@ -892,7 +892,7 @@ def create_catalogitemdependency(payload: CatalogItemDependencyCreateSchema):
 def update_catalogitemdependency(item_id: int, payload: CatalogItemDependencyUpdateSchema):
     """Update existing CatalogItemDependency record fields."""
     svc = CatalogItemDependencyService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_catalogitemdependency(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"CatalogItemDependency with ID {item_id} not found")
@@ -959,7 +959,7 @@ def create_userentitlementrule(payload: UserEntitlementRuleCreateSchema):
 def update_userentitlementrule(item_id: int, payload: UserEntitlementRuleUpdateSchema):
     """Update existing UserEntitlementRule record fields."""
     svc = UserEntitlementRuleService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_userentitlementrule(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"UserEntitlementRule with ID {item_id} not found")
@@ -1026,7 +1026,7 @@ def create_requestsatisfactionscore(payload: RequestSatisfactionScoreCreateSchem
 def update_requestsatisfactionscore(item_id: int, payload: RequestSatisfactionScoreUpdateSchema):
     """Update existing RequestSatisfactionScore record fields."""
     svc = RequestSatisfactionScoreService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_requestsatisfactionscore(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RequestSatisfactionScore with ID {item_id} not found")
@@ -1093,7 +1093,7 @@ def create_recurringserviceorder(payload: RecurringServiceOrderCreateSchema):
 def update_recurringserviceorder(item_id: int, payload: RecurringServiceOrderUpdateSchema):
     """Update existing RecurringServiceOrder record fields."""
     svc = RecurringServiceOrderService()
-    updates = payload.dict(exclude_unset=True)
+    updates = payload.model_dump(exclude_unset=True)
     updated = svc.update_recurringserviceorder(item_id, updates)
     if not updated:
         raise HTTPException(status_code=404, detail=f"RecurringServiceOrder with ID {item_id} not found")
